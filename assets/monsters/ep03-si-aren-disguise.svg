@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Aren — Wajah Menyamar (Kopi Susu Gula Aren)">
+  <defs>
+    <radialGradient id="bg-aren-d" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FEFDF9"/>
+      <stop offset="70%" stop-color="#FCEBD1"/>
+      <stop offset="100%" stop-color="#EED1B1"/>
+    </radialGradient>
+    <linearGradient id="coffee-milk" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9A623E"/>
+      <stop offset="32%" stop-color="#E8C9A8"/>
+      <stop offset="72%" stop-color="#FCEBD1"/>
+      <stop offset="100%" stop-color="#B86B2B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-aren-d)"/>
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="3.5">
+    <circle cx="96" cy="148" r="9"/>
+    <circle cx="386" cy="170" r="10" fill="#DA934B"/>
+    <circle cx="382" cy="316" r="8" fill="#F6B0B0"/>
+  </g>
+  <ellipse cx="240" cy="422" rx="108" ry="17" fill="#311832" opacity="0.16"/>
+
+  <!-- Trendy slim straw -->
+  <path d="M236 52 L258 52 L254 166 L232 166 Z" fill="#311832" stroke="#311832" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M242 58 L242 152" stroke="#FCEBD1" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Friendly arms -->
+  <path d="M140 286 C104 282 90 264 98 248 C106 234 126 248 142 262" fill="#E8C9A8" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+  <path d="M340 286 C376 282 390 264 382 248 C374 234 354 248 338 262" fill="#E8C9A8" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Iced Coffee Cup -->
+  <path d="M138 164 L342 164 L318 402 C315 414 300 420 240 420 C180 420 165 414 162 402 Z" fill="url(#coffee-milk)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Palm sugar swirl layer at bottom -->
+  <path d="M158 352 Q196 332 238 354 Q282 376 322 346 L316 402 C313 414 298 420 240 420 C182 420 167 414 164 402 Z" fill="#DA934B" stroke="#311832" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Coffee foam top -->
+  <path d="M142 184 Q174 202 204 188 Q242 206 278 188 Q312 204 338 184 L342 164 L138 164 Z" fill="#8B5333" stroke="#311832" stroke-width="5"/>
+
+  <!-- Flat cafe lid -->
+  <rect x="122" y="148" width="236" height="24" rx="12" fill="#FEFDF9" stroke="#311832" stroke-width="7"/>
+
+  <!-- Cute sleepy-sweet kawaii face -->
+  <ellipse cx="186" cy="300" rx="18" ry="10" fill="#F6B0B0"/>
+  <ellipse cx="294" cy="300" rx="18" ry="10" fill="#F6B0B0"/>
+  <circle cx="204" cy="268" r="22" fill="#311832"/>
+  <circle cx="197" cy="260" r="8" fill="#FEFDF9"/>
+  <circle cx="212" cy="276" r="4" fill="#FEFDF9"/>
+  <circle cx="276" cy="268" r="22" fill="#311832"/>
+  <circle cx="269" cy="260" r="8" fill="#FEFDF9"/>
+  <circle cx="284" cy="276" r="4" fill="#FEFDF9"/>
+  <path d="M224 290 Q240 306 256 290" fill="none" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+</svg>

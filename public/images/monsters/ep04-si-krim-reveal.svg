@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Krim — Wajah Asli Monster Gula">
+  <defs>
+    <radialGradient id="bg-krim-r" cx="50%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#6D4467"/>
+      <stop offset="65%" stop-color="#452348"/>
+      <stop offset="100%" stop-color="#311832"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-krim-r)"/>
+  <circle cx="240" cy="252" r="184" fill="none" stroke="#E75B62" stroke-width="4" stroke-dasharray="14 14" opacity="0.34"/>
+
+  <!-- Floating sugar cubes & sprinkles -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="5">
+    <rect x="66" y="142" width="26" height="26" rx="6" transform="rotate(-16 79 155)"/>
+    <rect x="384" y="140" width="26" height="26" rx="6" transform="rotate(20 397 153)"/>
+  </g>
+
+  <!-- Melting pink & caramel syrup arms -->
+  <path d="M138 294 C88 282 72 234 94 210 C108 194 128 214 114 232 C106 244 120 264 144 268" fill="#F6B0B0" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+  <path d="M342 294 C392 282 408 234 386 210 C372 194 352 214 366 232 C374 244 360 264 336 268" fill="#DA934B" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Melting monster ice-cream dome splitting open -->
+  <path d="M240 62 C276 86 336 124 342 224 L138 224 C144 124 204 86 240 62 Z" fill="#6D4467" stroke="#FEFDF9" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M240 62 C276 86 336 124 342 224 L138 224 C144 124 204 86 240 62 Z" fill="#6D4467" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Glowing cherry horn on top -->
+  <path d="M240 46 L262 104 L218 104 Z" fill="#E75B62" stroke="#311832" stroke-width="6.5" stroke-linejoin="round"/>
+
+  <!-- Dripping melted frosting peel -->
+  <path d="M138 180 Q158 228 176 228 Q194 228 198 188 Q216 212 234 212 Q254 212 260 186 Q278 230 296 230 Q316 230 322 194 L342 182 L338 144 Q240 120 142 144 Z" fill="#F6B0B0" stroke="#311832" stroke-width="6.5" stroke-linejoin="round"/>
+
+  <!-- Monster Cup Base -->
+  <path d="M134 228 L346 228 L316 406 C313 418 298 424 240 424 C182 424 167 418 164 406 Z" fill="#6D4467" stroke="#FEFDF9" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M134 228 L346 228 L316 406 C313 418 298 424 240 424 C182 424 167 418 164 406 Z" fill="#6D4467" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Caramel syrup drips across cup rim -->
+  <path d="M126 222 H354 C354 238 340 248 328 248 C316 248 312 276 298 276 C284 276 280 244 264 244 C248 244 244 264 230 264 C216 264 212 242 194 242 C176 242 174 274 160 274 C146 274 142 242 126 238 Z" fill="#DA934B" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Sneaky glowing mint eyes -->
+  <g stroke="#311832" stroke-width="7" stroke-linejoin="round">
+    <path d="M170 284 L228 300 C220 324 184 326 170 306 Z" fill="#7EC499"/>
+    <path d="M310 284 L252 300 C260 324 296 326 310 306 Z" fill="#7EC499"/>
+  </g>
+  <circle cx="202" cy="304" r="8.5" fill="#311832"/>
+  <circle cx="278" cy="304" r="8.5" fill="#311832"/>
+
+  <!-- Wide jagged candy-tooth grin -->
+  <path d="M176 340 Q240 326 304 340 Q296 398 240 398 Q184 398 176 340 Z" fill="#311832" stroke="#311832" stroke-width="6"/>
+  <path d="M186 341 L200 366 L216 339 L232 368 L248 339 L264 368 L280 340 L294 364 L300 341 Z" fill="#FEFDF9" stroke="#311832" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M210 390 Q240 374 270 390 Z" fill="#E75B62"/>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Jumbo — Wajah Asli Monster Gula">
+  <defs>
+    <radialGradient id="bg-jumbo-r" cx="50%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#6D4467"/>
+      <stop offset="60%" stop-color="#452348"/>
+      <stop offset="100%" stop-color="#311832"/>
+    </radialGradient>
+    <linearGradient id="monster-tea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8A4B7C"/>
+      <stop offset="48%" stop-color="#6D4467"/>
+      <stop offset="100%" stop-color="#47224A"/>
+    </linearGradient>
+    <linearGradient id="syrup-drip" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6C36B"/>
+      <stop offset="100%" stop-color="#DA934B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-jumbo-r)"/>
+
+  <!-- Energy aura rings -->
+  <circle cx="240" cy="252" r="182" fill="none" stroke="#7EC499" stroke-width="4" stroke-dasharray="14 14" opacity="0.32"/>
+  <circle cx="240" cy="252" r="146" fill="#7EC499" opacity="0.08"/>
+
+  <!-- Flying sugar cubes & sparkles -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="5" stroke-linejoin="round">
+    <rect x="64" y="138" width="28" height="28" rx="6" transform="rotate(-18 78 152)"/>
+    <rect x="382" y="118" width="26" height="26" rx="6" transform="rotate(20 395 131)"/>
+    <rect x="394" y="294" width="22" height="22" rx="5" transform="rotate(-12 405 305)"/>
+    <rect x="66" y="314" width="24" height="24" rx="5" transform="rotate(14 78 326)"/>
+  </g>
+
+  <!-- Sticky caramel syrup tentacles -->
+  <path d="M140 282 C88 268 74 218 96 196 C110 182 128 202 114 218 C106 228 118 248 144 252" fill="url(#syrup-drip)" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M340 282 C392 268 408 214 384 192 C370 178 352 198 366 216 C374 226 362 248 336 252" fill="url(#syrup-drip)" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Oversized silver teaspoon held by right tentacle -->
+  <g transform="translate(360 156) rotate(26)">
+    <rect x="-6" y="28" width="12" height="62" rx="6" fill="#FCEBD1" stroke="#311832" stroke-width="5"/>
+    <ellipse cx="0" cy="14" rx="22" ry="15" fill="#FEFDF9" stroke="#311832" stroke-width="5"/>
+    <path d="M-16 10 Q0 -12 16 10 Z" fill="#FEFDF9" stroke="#311832" stroke-width="4"/>
+  </g>
+
+  <!-- Ice-cube jagged horns bursting out of cracked lid -->
+  <g fill="#7EC499" stroke="#311832" stroke-width="7" stroke-linejoin="round">
+    <path d="M158 172 L134 84 L204 134 Z"/>
+    <path d="M322 172 L346 84 L276 134 Z"/>
+  </g>
+  <g fill="#FEFDF9" opacity="0.5">
+    <path d="M156 144 L145 102 L176 126 Z"/>
+    <path d="M324 144 L335 102 L304 126 Z"/>
+  </g>
+
+  <!-- Bent coral straw -->
+  <path d="M244 50 L272 58 L254 148 L228 144 Z" fill="#E75B62" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Cracked dome lid halves -->
+  <path d="M124 186 C126 126 168 96 216 96 L204 138 L224 160 L198 186 Z" fill="#FCEBD1" fill-opacity="0.82" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M356 186 C354 126 312 96 264 96 L276 138 L256 160 L282 186 Z" fill="#FCEBD1" fill-opacity="0.82" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Monster Cup Body with cream sticker rim highlight -->
+  <path d="M134 190 L346 190 L318 408 C314 420 300 426 240 426 C180 426 166 420 162 408 Z" fill="url(#monster-tea)" stroke="#FEFDF9" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M134 190 L346 190 L318 408 C314 420 300 426 240 426 C180 426 166 420 162 408 Z" fill="url(#monster-tea)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Dripping caramel crown along rim -->
+  <path d="M126 186 H354 C354 202 344 210 334 210 C324 210 322 238 310 238 C298 238 298 208 282 208 C266 208 264 226 250 226 C236 226 234 206 216 206 C198 206 194 242 180 242 C166 242 164 208 148 208 C134 208 126 200 126 186 Z" fill="url(#syrup-drip)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Sneaky glowing mint monster eyes -->
+  <g stroke="#311832" stroke-width="7" stroke-linejoin="round">
+    <path d="M168 258 L226 278 C218 302 184 304 168 282 Z" fill="#7EC499"/>
+    <path d="M312 258 L254 278 C262 302 296 304 312 282 Z" fill="#7EC499"/>
+  </g>
+  <circle cx="200" cy="280" r="9" fill="#311832"/>
+  <circle cx="280" cy="280" r="9" fill="#311832"/>
+  <circle cx="196" cy="276" r="3.5" fill="#FEFDF9"/>
+  <circle cx="276" cy="276" r="3.5" fill="#FEFDF9"/>
+
+  <!-- Jagged sugar-crystal grin -->
+  <path d="M168 326 Q240 308 312 326 Q304 396 240 396 Q176 396 168 326 Z" fill="#311832" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Upper sharp white sugar teeth -->
+  <path d="M178 327 L194 354 L210 324 L228 356 L246 323 L264 356 L282 325 L298 352 L306 328 Z" fill="#FEFDF9" stroke="#311832" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Lower teeth & coral tongue -->
+  <path d="M204 386 Q240 364 276 386 Q240 396 204 386 Z" fill="#E75B62"/>
+  <path d="M188 378 L202 358 L216 384 M264 384 L278 358 L292 378" fill="#FEFDF9" stroke="#311832" stroke-width="4.5" stroke-linejoin="round"/>
+</svg>

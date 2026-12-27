@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Krim — Wajah Menyamar (Es Krim dan Minuman Kekinian)">
+  <defs>
+    <radialGradient id="bg-krim-d" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FEFDF9"/>
+      <stop offset="68%" stop-color="#FCEBD1"/>
+      <stop offset="100%" stop-color="#F6B0B0"/>
+    </radialGradient>
+    <linearGradient id="cup-blush" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6B0B0"/>
+      <stop offset="100%" stop-color="#E75B62"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-krim-d)"/>
+  <g stroke="#311832" stroke-width="3.5">
+    <circle cx="96" cy="154" r="10" fill="#7EC499"/>
+    <circle cx="384" cy="146" r="10" fill="#FEFDF9"/>
+    <circle cx="386" cy="296" r="9" fill="#DA934B"/>
+  </g>
+  <ellipse cx="240" cy="422" rx="112" ry="17" fill="#311832" opacity="0.16"/>
+
+  <!-- Cute soft-serve swirl tower -->
+  <path d="M240 62 C256 84 284 96 296 124 C318 134 334 156 334 186 C352 200 356 232 338 250 L142 250 C124 232 128 200 146 186 C146 156 162 134 184 124 C196 96 224 84 240 62 Z" fill="#FEFDF9" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Pink swirl ribbon -->
+  <path d="M168 182 Q240 206 312 182 Q328 208 318 232 Q240 250 162 232 Q152 208 168 182 Z" fill="#F6B0B0" stroke="#311832" stroke-width="5.5"/>
+
+  <!-- Glossy coral cherry on top -->
+  <path d="M258 76 Q274 44 294 52" fill="none" stroke="#311832" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="250" cy="88" r="24" fill="#E75B62" stroke="#311832" stroke-width="6.5"/>
+  <circle cx="242" cy="80" r="6" fill="#FEFDF9"/>
+
+  <!-- Colorful sprinkles -->
+  <g stroke="#311832" stroke-width="3" stroke-linecap="round">
+    <rect x="184" y="144" width="16" height="7" rx="3.5" transform="rotate(-24 192 147)" fill="#7EC499"/>
+    <rect x="276" y="142" width="16" height="7" rx="3.5" transform="rotate(28 284 145)" fill="#DA934B"/>
+    <rect x="226" y="160" width="16" height="7" rx="3.5" transform="rotate(10 234 163)" fill="#E75B62"/>
+  </g>
+
+  <!-- Cute waving arms -->
+  <path d="M148 310 C108 304 94 282 104 268 C114 256 132 272 146 286" fill="#FEFDF9" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+  <path d="M332 310 C372 304 386 282 376 268 C366 256 348 272 334 286" fill="#FEFDF9" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Dessert cup base -->
+  <path d="M134 246 L346 246 L316 402 C313 414 298 420 240 420 C182 420 167 414 164 402 Z" fill="url(#cup-blush)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="122" y="232" width="236" height="24" rx="12" fill="#FCEBD1" stroke="#311832" stroke-width="7"/>
+
+  <!-- Kawaii face on cup -->
+  <ellipse cx="186" cy="348" rx="18" ry="10" fill="#FCEBD1" opacity="0.85"/>
+  <ellipse cx="294" cy="348" rx="18" ry="10" fill="#FCEBD1" opacity="0.85"/>
+  <circle cx="204" cy="318" r="22" fill="#311832"/>
+  <circle cx="197" cy="310" r="8" fill="#FEFDF9"/>
+  <circle cx="276" cy="318" r="22" fill="#311832"/>
+  <circle cx="269" cy="310" r="8" fill="#FEFDF9"/>
+  <path d="M224 338 Q240 356 256 338" fill="none" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+</svg>

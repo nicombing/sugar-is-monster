@@ -1,0 +1,61 @@
+{
+  "brand": {
+    "name": "Sugar Is Monster",
+    "handle": "@sugarismonster",
+    "tagline": "Bongkar gulanya, lindungi cerianya.",
+    "language": "id-ID",
+    "logoPath": "assets/logo/sugar-is-monster-logo.jpg"
+  },
+  "color": {
+    "primitive": {
+      "plumInk": "#311832",
+      "monsterPlum": "#6D4467",
+      "canvasCream": "#FEFDF9",
+      "sugarCream": "#FCEBD1",
+      "candyBlush": "#F6B0B0",
+      "wrapperCoral": "#E75B62",
+      "wrapperCoralDark": "#B93840",
+      "caramelDrip": "#DA934B",
+      "mintGlow": "#7EC499"
+    },
+    "semantic": {
+      "bgLight": "#FEFDF9",
+      "bgCard": "#FCEBD1",
+      "bgMonster": "#311832",
+      "bgMonsterSurface": "#6D4467",
+      "textPrimary": "#311832",
+      "textInverse": "#FEFDF9",
+      "outline": "#311832",
+      "baitAccent": "#F6B0B0",
+      "drinkAccent": "#DA934B",
+      "danger": "#E75B62",
+      "dangerText": "#B93840",
+      "swapSafe": "#7EC499"
+    }
+  },
+  "typography": {
+    "display": "'Fredoka', system-ui, sans-serif",
+    "body": "'Plus Jakarta Sans', system-ui, sans-serif",
+    "shortsSubtitle": {
+      "fontFamily": "'Fredoka', sans-serif",
+      "fontWeight": 700,
+      "sizePx": 68,
+      "fill": "#FEFDF9",
+      "strokeColor": "#311832",
+      "strokePx": 9
+    }
+  },
+  "video": {
+    "shorts": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "safeZone": {
+        "topPx": 180,
+        "bottomPx": 400,
+        "rightPx": 160,
+        "leftPx": 80
+      }
+    }
+  }
+}

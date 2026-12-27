@@ -1,0 +1,41 @@
+/* Sugar Is Monster — Brand Design Tokens (v1.0)
+ * Synced from docs/brand-guidelines.md and sampled from assets/logo/sugar-is-monster-logo.jpg
+ */
+
+:root {
+  /* Primitive Colors */
+  --sim-plum-ink: #311832;
+  --sim-monster-plum: #6D4467;
+  --sim-canvas-cream: #FEFDF9;
+  --sim-sugar-cream: #FCEBD1;
+  --sim-candy-blush: #F6B0B0;
+  --sim-wrapper-coral: #E75B62;
+  --sim-wrapper-coral-dark: #B93840;
+  --sim-caramel-drip: #DA934B;
+  --sim-mint-glow: #7EC499;
+
+  /* Semantic Tokens */
+  --sim-bg-light: var(--sim-canvas-cream);
+  --sim-bg-card: var(--sim-sugar-cream);
+  --sim-bg-monster: var(--sim-plum-ink);
+  --sim-bg-monster-surface: var(--sim-monster-plum);
+  --sim-text-primary: var(--sim-plum-ink);
+  --sim-text-inverse: var(--sim-canvas-cream);
+  --sim-outline: var(--sim-plum-ink);
+  --sim-bait: var(--sim-candy-blush);
+  --sim-drink: var(--sim-caramel-drip);
+  --sim-danger: var(--sim-wrapper-coral);
+  --sim-danger-text: var(--sim-wrapper-coral-dark);
+  --sim-safe: var(--sim-mint-glow);
+
+  /* Typography */
+  --sim-font-display: 'Fredoka', system-ui, -apple-system, sans-serif;
+  --sim-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Radii & Cartoon Border Style */
+  --sim-radius-sm: 10px;
+  --sim-radius-md: 18px;
+  --sim-radius-lg: 28px;
+  --sim-border-cartoon: 3px solid var(--sim-plum-ink);
+  --sim-shadow-cartoon: 0 6px 0 var(--sim-plum-ink);
+}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Boba — Wajah Menyamar (Boba Milk Tea)">
+  <defs>
+    <radialGradient id="bg-boba-d" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FEFDF9"/>
+      <stop offset="70%" stop-color="#FCEBD1"/>
+      <stop offset="100%" stop-color="#F6B0B0"/>
+    </radialGradient>
+    <linearGradient id="milk-tea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCEBD1"/>
+      <stop offset="52%" stop-color="#E7BA8C"/>
+      <stop offset="100%" stop-color="#C98A54"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-boba-d)"/>
+  <!-- Floating hearts/sparkles -->
+  <g fill="#F6B0B0" stroke="#311832" stroke-width="4">
+    <circle cx="96" cy="144" r="10"/>
+    <circle cx="386" cy="158" r="12" fill="#FEFDF9"/>
+    <circle cx="378" cy="290" r="8" fill="#DA934B"/>
+  </g>
+  <ellipse cx="240" cy="422" rx="108" ry="17" fill="#311832" opacity="0.16"/>
+
+  <!-- Fat coral boba straw -->
+  <path d="M224 44 L260 44 L254 166 L218 166 Z" fill="#E75B62" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <ellipse cx="242" cy="44" rx="18" ry="7" fill="#F6B0B0" stroke="#311832" stroke-width="5"/>
+
+  <!-- Cute little paws -->
+  <path d="M138 282 C104 276 92 252 104 238 C114 226 132 242 142 256" fill="#FCEBD1" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+  <path d="M342 282 C376 276 388 252 376 238 C366 226 348 242 338 256" fill="#FCEBD1" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Rounded U-bottom Boba Cup -->
+  <path d="M134 164 L346 164 L334 338 C330 392 292 420 240 420 C188 420 150 392 146 338 Z" fill="url(#milk-tea)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Brown sugar tiger stripes inside cup -->
+  <path d="M148 220 Q176 236 164 268 Q186 278 162 308" fill="none" stroke="#9C5725" stroke-width="11" stroke-linecap="round" opacity="0.45"/>
+  <path d="M332 226 Q304 246 318 278 Q298 292 316 320" fill="none" stroke="#9C5725" stroke-width="11" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Glossy boba pearls at bottom -->
+  <g fill="#311832" stroke="#311832" stroke-width="4">
+    <circle cx="182" cy="366" r="18"/><circle cx="220" cy="378" r="19"/><circle cx="262" cy="378" r="19"/><circle cx="300" cy="364" r="18"/>
+    <circle cx="202" cy="396" r="16"/><circle cx="242" cy="400" r="17"/><circle cx="282" cy="395" r="16"/>
+  </g>
+  <g fill="#FCEBD1" opacity="0.75">
+    <circle cx="176" cy="360" r="4.5"/><circle cx="214" cy="372" r="4.5"/><circle cx="256" cy="372" r="4.5"/><circle cx="294" cy="358" r="4.5"/>
+  </g>
+
+  <!-- Sealed top lid -->
+  <rect x="118" y="148" width="244" height="28" rx="14" fill="#F6B0B0" stroke="#311832" stroke-width="7"/>
+  <path d="M140 162 H340" stroke="#FEFDF9" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Kawaii face -->
+  <ellipse cx="184" cy="288" rx="18" ry="10" fill="#F6B0B0"/>
+  <ellipse cx="296" cy="288" rx="18" ry="10" fill="#F6B0B0"/>
+  <circle cx="202" cy="256" r="23" fill="#311832"/>
+  <circle cx="195" cy="248" r="8" fill="#FEFDF9"/>
+  <circle cx="210" cy="264" r="4" fill="#FEFDF9"/>
+  <circle cx="278" cy="256" r="23" fill="#311832"/>
+  <circle cx="271" cy="248" r="8" fill="#FEFDF9"/>
+  <circle cx="286" cy="264" r="4" fill="#FEFDF9"/>
+  <path d="M226 278 Q240 292 254 278" fill="none" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+</svg>

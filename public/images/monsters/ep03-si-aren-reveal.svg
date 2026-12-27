@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Aren — Wajah Asli Monster Gula">
+  <defs>
+    <radialGradient id="bg-aren-r" cx="50%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#6D4467"/>
+      <stop offset="65%" stop-color="#452348"/>
+      <stop offset="100%" stop-color="#311832"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-aren-r)"/>
+  <circle cx="240" cy="252" r="184" fill="none" stroke="#DA934B" stroke-width="4" stroke-dasharray="14 14" opacity="0.34"/>
+
+  <!-- Flying sugar cubes -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="5">
+    <rect x="66" y="138" width="26" height="26" rx="6" transform="rotate(-22 79 151)"/>
+    <rect x="384" y="150" width="26" height="26" rx="6" transform="rotate(16 397 163)"/>
+    <rect x="378" y="308" width="22" height="22" rx="5" transform="rotate(-10 389 319)"/>
+  </g>
+
+  <!-- Sticky palm-sugar tentacles bursting upward -->
+  <path d="M148 344 C92 324 72 260 100 220 C116 198 138 220 124 242 C114 256 126 286 156 296" fill="#DA934B" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+  <path d="M332 344 C388 324 408 260 380 220 C364 198 342 220 356 242 C366 256 354 286 324 296" fill="#DA934B" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Hyperactive foam splash crown -->
+  <path d="M132 162 Q150 96 196 122 Q238 72 282 120 Q332 96 348 162 Z" fill="#FCEBD1" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Crooked straw -->
+  <path d="M254 50 L278 58 L254 142 L232 136 Z" fill="#E75B62" stroke="#311832" stroke-width="6.5" stroke-linejoin="round"/>
+
+  <!-- Monster Coffee Cup Body -->
+  <path d="M136 164 L344 164 L318 404 C314 418 298 424 240 424 C182 424 166 418 162 404 Z" fill="#6D4467" stroke="#FEFDF9" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M136 164 L344 164 L318 404 C314 418 298 424 240 424 C182 424 166 418 162 404 Z" fill="#6D4467" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Thick dripping palm-sugar lava layer -->
+  <path d="M148 342 Q188 310 236 336 Q284 362 332 328 L318 404 C314 418 298 424 240 424 C182 424 166 418 162 404 Z" fill="#DA934B" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Hyperactive swirly glowing eyes -->
+  <circle cx="198" cy="244" r="30" fill="#7EC499" stroke="#311832" stroke-width="7"/>
+  <circle cx="282" cy="244" r="24" fill="#7EC499" stroke="#311832" stroke-width="7"/>
+  <circle cx="202" cy="244" r="10" fill="#311832"/>
+  <circle cx="278" cy="244" r="8" fill="#311832"/>
+  <path d="M164 210 L226 226 M316 210 L254 226" stroke="#311832" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Sugar-cube fang grin -->
+  <path d="M174 294 Q240 282 306 294 Q298 352 240 352 Q182 352 174 294 Z" fill="#311832" stroke="#311832" stroke-width="6"/>
+  <rect x="190" y="294" width="22" height="22" rx="4" fill="#FEFDF9" stroke="#311832" stroke-width="4"/>
+  <rect x="229" y="292" width="22" height="24" rx="4" fill="#FEFDF9" stroke="#311832" stroke-width="4"/>
+  <rect x="268" y="294" width="22" height="22" rx="4" fill="#FEFDF9" stroke="#311832" stroke-width="4"/>
+  <path d="M210 344 Q240 326 270 344 Z" fill="#E75B62"/>
+</svg>

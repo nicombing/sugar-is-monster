@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Ikon Permen Monster Sugar Is Monster">
+  <!-- Cream circular sticker badge -->
+  <circle cx="128" cy="128" r="118" fill="#FEFDF9" stroke="#311832" stroke-width="12"/>
+
+  <!-- Left candy wrapper tail (top-left & bottom-left) -->
+  <path d="M56 54 L94 74 L74 102 L42 84 C36 74 44 58 56 54 Z" fill="#F6B0B0" stroke="#311832" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M44 176 L76 156 L96 184 L58 206 C46 202 38 188 44 176 Z" fill="#F6B0B0" stroke="#311832" stroke-width="8" stroke-linejoin="round"/>
+
+  <!-- Right candy wrapper tail (top-right) -->
+  <path d="M202 54 L162 74 L182 102 L214 84 C220 74 212 58 202 54 Z" fill="#F6B0B0" stroke="#311832" stroke-width="8" stroke-linejoin="round"/>
+
+  <!-- Main circle dark monster base -->
+  <circle cx="128" cy="130" r="74" fill="#311832" stroke="#311832" stroke-width="10"/>
+
+  <!-- Left cute candy half (clipped cleanly along diagonal tear) -->
+  <defs>
+    <clipPath id="cute-half">
+      <path d="M40 40 L182 40 L152 100 L122 128 L112 162 L84 216 L40 216 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cute-half)">
+    <circle cx="128" cy="130" r="69" fill="#FCEBD1"/>
+    <!-- Candy pink swirl stripes -->
+    <path d="M62 114 Q102 66 154 76" fill="none" stroke="#F6B0B0" stroke-width="18" stroke-linecap="round"/>
+    <path d="M60 156 Q96 112 146 114" fill="none" stroke="#F6B0B0" stroke-width="18" stroke-linecap="round"/>
+    <path d="M68 192 Q96 164 132 158" fill="none" stroke="#F6B0B0" stroke-width="16" stroke-linecap="round"/>
+    <!-- Kawaii eye & cheek on cute half -->
+    <circle cx="96" cy="124" r="14" fill="#311832"/>
+    <circle cx="91" cy="119" r="5" fill="#FEFDF9"/>
+    <ellipse cx="86" cy="144" rx="11" ry="6" fill="#E75B62" opacity="0.65"/>
+  </g>
+
+  <!-- Jagged torn paper edge between cute & monster halves -->
+  <path d="M178 76 L154 96 L156 110 L124 128 L126 144 L106 162 L108 178 L86 196" fill="none" stroke="#FEFDF9" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M178 76 L154 96 L156 110 L124 128 L126 144 L106 162 L108 178 L86 196" fill="none" stroke="#311832" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Outer stroke on candy circle -->
+  <circle cx="128" cy="130" r="72" fill="none" stroke="#311832" stroke-width="9"/>
+
+  <!-- Sneaky glowing mint monster eye on dark right half -->
+  <path d="M138 128 L178 114 C180 138 160 148 138 138 Z" fill="#7EC499" stroke="#311832" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="160" cy="129" r="6" fill="#311832"/>
+
+  <!-- Sharp white monster teeth on dark half -->
+  <path d="M116 172 L126 156 L136 174 L148 156 L160 174 L172 156 L180 170" fill="none" stroke="#FEFDF9" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

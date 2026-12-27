@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sugar Is Monster — Brand Guidelines (v1.0)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/design-tokens.css" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--sim-bg-light);
+      color: var(--sim-text-primary);
+      font-family: var(--sim-font-body);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 32px;
+      align-items: center;
+      background: var(--sim-sugar-cream);
+      border: var(--sim-border-cartoon);
+      border-radius: var(--sim-radius-lg);
+      box-shadow: var(--sim-shadow-cartoon);
+      padding: 32px;
+      margin-bottom: 44px;
+    }
+    .hero-logo {
+      background: var(--sim-canvas-cream);
+      border: var(--sim-border-cartoon);
+      border-radius: 22px;
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-logo img {
+      width: 100%;
+      max-width: 260px;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+    }
+    .pill {
+      display: inline-block;
+      background: var(--sim-wrapper-coral);
+      color: var(--sim-canvas-cream);
+      font-family: var(--sim-font-display);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 2.5px solid var(--sim-plum-ink);
+      margin-bottom: 12px;
+    }
+    h1, h2, h3 {
+      font-family: var(--sim-font-display);
+      margin: 0 0 10px;
+      line-height: 1.15;
+    }
+    h1 { font-size: 40px; }
+    h2 {
+      font-size: 28px;
+      margin-top: 48px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      background: var(--sim-monster-plum);
+      color: var(--sim-canvas-cream);
+      font-size: 18px;
+      border: 2.5px solid var(--sim-plum-ink);
+    }
+    .tagline {
+      font-family: var(--sim-font-display);
+      font-size: 20px;
+      color: var(--sim-monster-plum);
+      margin: 6px 0 14px;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .card {
+      background: #fff;
+      border: var(--sim-border-cartoon);
+      border-radius: var(--sim-radius-md);
+      padding: 20px;
+      box-shadow: 0 4px 0 var(--sim-plum-ink);
+    }
+    .card.dark {
+      background: var(--sim-plum-ink);
+      color: var(--sim-canvas-cream);
+    }
+    .swatch {
+      border: var(--sim-border-cartoon);
+      border-radius: 16px;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 4px 0 var(--sim-plum-ink);
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+    .swatch:hover { transform: translateY(-2px); }
+    .swatch-chip {
+      height: 92px;
+      border-bottom: var(--sim-border-cartoon);
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      padding: 8px 10px;
+      font-family: var(--sim-font-display);
+      font-weight: 700;
+      font-size: 12px;
+    }
+    .swatch-meta { padding: 12px; }
+    .swatch-name { font-family: var(--sim-font-display); font-weight: 700; font-size: 16px; }
+    .swatch-hex { font-family: monospace; font-size: 13px; color: var(--sim-monster-plum); font-weight: 700; }
+    .swatch-role { font-size: 12px; margin-top: 4px; opacity: 0.85; }
+    .type-sample {
+      padding: 16px;
+      border-radius: 14px;
+      background: var(--sim-sugar-cream);
+      border: 2px solid var(--sim-plum-ink);
+      margin-top: 12px;
+    }
+    .subtitle-preview {
+      background: var(--sim-monster-plum);
+      border-radius: 14px;
+      padding: 22px 16px;
+      text-align: center;
+      margin-top: 12px;
+      border: 2.5px solid var(--sim-plum-ink);
+    }
+    .subtitle-text {
+      font-family: var(--sim-font-display);
+      font-weight: 700;
+      font-size: 30px;
+      color: var(--sim-canvas-cream);
+      -webkit-text-stroke: 2px var(--sim-plum-ink);
+      text-shadow: 0 4px 0 var(--sim-plum-ink);
+    }
+    .subtitle-text span { color: var(--sim-sugar-cream); }
+    .do-box { border-left: 8px solid var(--sim-mint-glow); }
+    .dont-box { border-left: 8px solid var(--sim-wrapper-coral); }
+    .shorts-frame {
+      width: 216px;
+      height: 384px;
+      margin: 0 auto;
+      border: 4px solid var(--sim-plum-ink);
+      border-radius: 26px;
+      background: linear-gradient(180deg, var(--sim-sugar-cream) 0%, var(--sim-candy-blush) 100%);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 6px 0 var(--sim-plum-ink);
+    }
+    .zone {
+      position: absolute;
+      font-size: 10px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .z-top { top: 0; left: 0; right: 0; height: 36px; background: rgba(231,91,98,0.28); border-bottom: 1.5px dashed var(--sim-wrapper-coral-dark); }
+    .z-right { top: 190px; right: 0; width: 34px; height: 140px; background: rgba(231,91,98,0.28); border-left: 1.5px dashed var(--sim-wrapper-coral-dark); writing-mode: vertical-rl; }
+    .z-bottom { bottom: 0; left: 0; right: 0; height: 80px; background: rgba(231,91,98,0.28); border-top: 1.5px dashed var(--sim-wrapper-coral-dark); }
+    .z-hero { top: 48px; left: 16px; right: 42px; height: 196px; border: 2px dashed var(--sim-plum-ink); border-radius: 12px; background: rgba(254,253,249,0.55); flex-direction: column; padding: 8px; }
+    .z-sub { top: 254px; left: 16px; right: 42px; height: 42px; background: var(--sim-plum-ink); color: var(--sim-canvas-cream); border-radius: 10px; font-family: var(--sim-font-display); font-size: 12px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; }
+    th, td { border: 2px solid var(--sim-plum-ink); padding: 10px 12px; text-align: left; }
+    th { background: var(--sim-sugar-cream); font-family: var(--sim-font-display); }
+    .toast {
+      position: fixed; bottom: 20px; right: 20px;
+      background: var(--sim-plum-ink); color: var(--sim-canvas-cream);
+      padding: 10px 16px; border-radius: 12px; font-weight: 700; font-size: 13px;
+      opacity: 0; transition: opacity 0.2s; pointer-events: none;
+    }
+    .toast.show { opacity: 1; }
+    @media (max-width: 820px) {
+      .hero, .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: #fff; }
+      .swatch, .card, .hero { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-logo">
+        <img src="../assets/logo/sugar-is-monster-logo.jpg" alt="Sugar Is Monster Main Logo" />
+      </div>
+      <div>
+        <span class="pill">Brand Guidelines v1.0</span>
+        <h1>Sugar Is Monster</h1>
+        <div class="tagline">“Bongkar gulanya, lindungi cerianya.”</div>
+        <p style="margin:0;">
+          Gerakan edukasi animasi berbasis konten di Indonesia yang membantu <strong>orang tua &amp; anak</strong> membongkar <strong>gula tambahan tersembunyi</strong> yang menyamar dalam minuman manis sehari-hari — tanpa menghakimi orang tua dan tanpa memusuhi buah utuh.
+        </p>
+      </div>
+    </header>
+
+    <h2><span class="num">0</span> Locked Logo Kit</h2>
+    <div class="grid-3">
+      <div class="card" style="text-align:center;">
+        <img src="../assets/logo/sugar-is-monster-logo-transparent.png" alt="Primary Transparent Wordmark" style="max-width:100%;height:150px;object-fit:contain;margin-bottom:10px;" />
+        <h3 style="font-size:18px;">Primary Wordmark</h3>
+        <p style="font-size:13px;margin:0;opacity:0.85;">JPG + Transparent PNG untuk banner, thumbnail, dan merch.</p>
+      </div>
+      <div class="card" style="text-align:center;">
+        <img src="../assets/logo/sugar-is-monster-avatar-youtube.png" alt="YouTube Circular Avatar" style="width:150px;height:150px;object-fit:cover;border-radius:50%;border:3px solid var(--sim-plum-ink);margin-bottom:10px;" />
+        <h3 style="font-size:18px;">YouTube Avatar</h3>
+        <p style="font-size:13px;margin:0;opacity:0.85;">Ikon Candy Monster 2-tanduk aman untuk crop lingkaran.</p>
+      </div>
+      <div class="card dark" style="text-align:center;">
+        <img src="../assets/logo/sugar-is-monster-logo-dark.png" alt="Dark Surface Sticker Lockup" style="max-width:100%;height:150px;object-fit:contain;border-radius:12px;margin-bottom:10px;" />
+        <h3 style="font-size:18px;color:var(--sim-canvas-cream);">Dark Sticker Lockup</h3>
+        <p style="font-size:13px;margin:0;opacity:0.88;">Kontur stiker <code>#FEFDF9</code> di atas <code>#311832</code>.</p>
+      </div>
+    </div>
+
+    <h2><span class="num">1</span> Color Palette (Sampled from Locked Logo)</h2>
+    <p style="margin-top:-8px; opacity:0.85;">Klik swatch mana saja untuk menyalin kode HEX.</p>
+    <div class="grid-4">
+      <div class="swatch" data-hex="#311832"><div class="swatch-chip" style="background:#311832;color:#FEFDF9;">OUTLINE / TEXT</div><div class="swatch-meta"><div class="swatch-name">Deep Plum Ink</div><div class="swatch-hex">#311832</div><div class="swatch-role">Garis karakter, teks utama, shadow</div></div></div>
+      <div class="swatch" data-hex="#6D4467"><div class="swatch-chip" style="background:#6D4467;color:#FEFDF9;">MONSTER</div><div class="swatch-meta"><div class="swatch-name">Monster Plum</div><div class="swatch-hex">#6D4467</div><div class="swatch-role">Fill monster, kartu reveal, dark UI</div></div></div>
+      <div class="swatch" data-hex="#FEFDF9"><div class="swatch-chip" style="background:#FEFDF9;color:#311832;">CANVAS</div><div class="swatch-meta"><div class="swatch-name">Canvas Cream</div><div class="swatch-hex">#FEFDF9</div><div class="swatch-role">Latar utama, border stiker logo</div></div></div>
+      <div class="swatch" data-hex="#FCEBD1"><div class="swatch-chip" style="background:#FCEBD1;color:#311832;">BAIT LIGHT</div><div class="swatch-meta"><div class="swatch-name">Sugar Cream</div><div class="swatch-hex">#FCEBD1</div><div class="swatch-role">Kartu lembut, sorotan manis</div></div></div>
+      <div class="swatch" data-hex="#F6B0B0"><div class="swatch-chip" style="background:#F6B0B0;color:#311832;">CUTE MASK</div><div class="swatch-meta"><div class="swatch-name">Candy Blush</div><div class="swatch-hex">#F6B0B0</div><div class="swatch-role">Nuansa penyamaran imut</div></div></div>
+      <div class="swatch" data-hex="#E75B62"><div class="swatch-chip" style="background:#E75B62;color:#FEFDF9;">ALERT</div><div class="swatch-meta"><div class="swatch-name">Wrapper Coral</div><div class="swatch-hex">#E75B62</div><div class="swatch-role">Peringatan batas gula, badge IS</div></div></div>
+      <div class="swatch" data-hex="#DA934B"><div class="swatch-chip" style="background:#DA934B;color:#311832;">SYRUP / TEA</div><div class="swatch-meta"><div class="swatch-name">Caramel Drip</div><div class="swatch-hex">#DA934B</div><div class="swatch-role">Aksen es teh, gula aren, karamel</div></div></div>
+      <div class="swatch" data-hex="#7EC499"><div class="swatch-chip" style="background:#7EC499;color:#311832;">SAFE SWAP</div><div class="swatch-meta"><div class="swatch-name">Mint Glow</div><div class="swatch-hex">#7EC499</div><div class="swatch-role">Mata monster &amp; opsi tawar/segar</div></div></div>
+    </div>
+
+    <h2><span class="num">2</span> Typography &amp; Shorts Subtitles</h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Display — Fredoka (600 / 700)</h3>
+        <p style="margin:0;font-size:14px;">Untuk judul episode, thumbnail, nama monster, dan subtitle Shorts.</p>
+        <div class="type-sample">
+          <div style="font-family:var(--sim-font-display);font-weight:700;font-size:32px;line-height:1.15;">MONSTER #01: SI JUMBO</div>
+          <div style="font-family:var(--sim-font-display);font-weight:600;font-size:20px;color:var(--sim-monster-plum);margin-top:6px;">Manis di luar, monster di dalam!</div>
+        </div>
+        <div class="subtitle-preview">
+          <div class="subtitle-text"><span>10–16</span> SENDOK TEH?!</div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Body &amp; Info — Plus Jakarta Sans (500–700)</h3>
+        <p style="margin:0;font-size:14px;">Untuk teks edukasi orang tua, grafik perbandingan gula, deskripsi YouTube, dan catatan Kemenkes/WHO.</p>
+        <div class="type-sample">
+          <div style="font-weight:700;font-size:16px;">Batas Gula Harian (Acuan Umum)</div>
+          <p style="font-size:14px;margin:6px 0 0;">Satu gelas es teh manis jumbo (500–700 ml) sering mengandung sekitar 40–65 gram gula pasir (±10–16 sendok teh). Takaran tiap penjual berbeda-beda.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2><span class="num">3</span> Monster World &amp; Voice Rules</h2>
+    <div class="grid-2">
+      <div class="card do-box">
+        <h3>Selalu Lakukan (DO)</h3>
+        <ul style="padding-left:18px;margin:8px 0 0;">
+          <li><strong>Monster-only universe:</strong> Tanpa karakter manusia — semua cerita digerakkan oleh monster minuman/permen.</li>
+          <li><strong>Two-faced reveal:</strong> Selalu perlihatkan kontras penyamaran imut → wajah asli monster yang kocak-seram.</li>
+          <li><strong>Gunakan sendok teh (sdt):</strong> Visualkan angka gula agar anak 6 tahun langsung paham.</li>
+          <li><strong>Tutup dengan opsi mudah:</strong> <em>“Tawar atau less sugar, ya!”</em></li>
+        </ul>
+      </div>
+      <div class="card dont-box">
+        <h3>Hindari (DON'T)</h3>
+        <ul style="padding-left:18px;margin:8px 0 0;">
+          <li>Jangan menyalahkan atau membuat orang tua merasa bersalah.</li>
+          <li>Jangan menakut-nakuti dengan visual horor/gore — tetap ramah keluarga.</li>
+          <li>Jangan menampilkan logo/merek minuman asli Indonesia (gunakan arketipe generik).</li>
+          <li>Jangan menyamakan gula buah utuh dengan gula tambahan tersembunyi.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2><span class="num">4</span> Health Anchor &amp; YouTube Shorts Spec</h2>
+    <div class="grid-2" style="align-items:start;">
+      <div class="card">
+        <h3>Acuan Gula Harian (1 sdm ≈ 12,5 g · 1 sdt ≈ 4 g)</h3>
+        <table>
+          <thead>
+            <tr><th>Kelompok</th><th>Acuan / Hari</th><th>Sendok</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Dewasa (Kemenkes RI)</td><td>Maks. 50 g</td><td>4 sdm (≈12 sdt)</td></tr>
+            <tr><td>Dewasa Ideal (WHO)</td><td>~25 g</td><td>~6 sdt</td></tr>
+            <tr><td>Anak 7–10 thn (WHO)</td><td>~24–30 g</td><td>~6–7 sdt</td></tr>
+            <tr><td>Anak 2–6 thn (WHO)</td><td>~19–25 g</td><td>~4–6 sdt</td></tr>
+            <tr><td>Usia &lt; 2 thn (Kemenkes)</td><td>0 g tambahan</td><td>Tanpa gula</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card" style="text-align:center;">
+        <h3>YouTube Shorts 9:16 Safe Zone</h3>
+        <p style="font-size:13px;margin:0 0 14px;">1080×1920 px · 30 fps · Durasi target 45–60 detik</p>
+        <div class="shorts-frame">
+          <div class="zone z-top">Header / Safe Top</div>
+          <div class="zone z-hero"><strong>HERO MONSTER ZONE</strong><span style="font-size:9px;margin-top:4px;">Unmasking &amp; Teaspoon Stack</span></div>
+          <div class="zone z-sub">SUBTITLE SAFE ZONE</div>
+          <div class="zone z-right">YT UI Icons</div>
+          <div class="zone z-bottom">Caption &amp; Handle UI</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast">HEX disalin!</div>
+  <script>
+    const toast = document.getElementById('toast');
+    document.querySelectorAll('.swatch').forEach(el => {
+      el.addEventListener('click', () => {
+        const hex = el.dataset.hex;
+        navigator.clipboard?.writeText(hex);
+        toast.textContent = hex + ' disalin!';
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 1400);
+      });
+    });
+  </script>
+</body>
+</html>

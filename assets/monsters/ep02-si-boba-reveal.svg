@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Boba — Wajah Asli Monster Gula">
+  <defs>
+    <radialGradient id="bg-boba-r" cx="50%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#6D4467"/>
+      <stop offset="65%" stop-color="#452348"/>
+      <stop offset="100%" stop-color="#311832"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-boba-r)"/>
+  <circle cx="240" cy="250" r="184" fill="none" stroke="#F6B0B0" stroke-width="4" stroke-dasharray="12 16" opacity="0.28"/>
+
+  <!-- Flying brown-sugar droplets & sugar cubes -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="5">
+    <rect x="64" y="158" width="26" height="26" rx="6" transform="rotate(-14 77 171)"/>
+    <rect x="386" y="138" width="26" height="26" rx="6" transform="rotate(18 399 151)"/>
+  </g>
+
+  <!-- Straw bursting sideways -->
+  <path d="M266 46 L302 58 L264 176 L230 164 Z" fill="#E75B62" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Syrup claw arms -->
+  <path d="M138 258 C92 246 74 206 94 186 C108 172 126 190 116 206 C108 218 122 232 144 236" fill="#DA934B" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+  <path d="M342 258 C388 246 406 206 386 186 C372 172 354 190 364 206 C372 218 358 232 336 236" fill="#DA934B" stroke="#311832" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Monster Boba Cup Body -->
+  <path d="M134 156 L346 156 L334 342 C330 398 292 426 240 426 C188 426 150 398 146 342 Z" fill="#6D4467" stroke="#FEFDF9" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M134 156 L346 156 L334 342 C330 398 292 426 240 426 C188 426 150 398 146 342 Z" fill="#6D4467" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Peeled cute pink lid tearing back -->
+  <path d="M118 148 Q194 128 240 164 L196 196 Q150 182 118 168 Z" fill="#F6B0B0" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M362 148 Q286 128 240 164 L284 196 Q330 182 362 168 Z" fill="#F6B0B0" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Dripping brown sugar syrup -->
+  <path d="M142 176 Q160 220 174 220 Q188 220 192 184 Q212 204 224 204 Q240 204 246 178 Q266 222 280 222 Q296 222 302 186 Q322 210 338 176 Z" fill="#DA934B" stroke="#311832" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Glowing sneaky monster eyes -->
+  <g stroke="#311832" stroke-width="7" stroke-linejoin="round">
+    <path d="M168 232 L228 248 C220 274 182 276 168 254 Z" fill="#7EC499"/>
+    <path d="M312 232 L252 248 C260 274 298 276 312 254 Z" fill="#7EC499"/>
+  </g>
+  <circle cx="200" cy="252" r="8.5" fill="#311832"/>
+  <circle cx="280" cy="252" r="8.5" fill="#311832"/>
+
+  <!-- Mischievous candy grin -->
+  <path d="M174 292 Q240 276 306 292 Q298 344 240 344 Q182 344 174 292 Z" fill="#311832" stroke="#311832" stroke-width="6"/>
+  <path d="M184 293 L198 318 L214 290 L232 318 L248 290 L266 318 L282 292 L296 314 L302 293 Z" fill="#FEFDF9" stroke="#311832" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Alive boba pearls with glowing blinking mint eyes! -->
+  <g stroke="#311832" stroke-width="4.5">
+    <circle cx="182" cy="368" r="20" fill="#311832"/>
+    <circle cx="222" cy="382" r="20" fill="#311832"/>
+    <circle cx="262" cy="382" r="20" fill="#311832"/>
+    <circle cx="300" cy="366" r="20" fill="#311832"/>
+  </g>
+  <g fill="#7EC499">
+    <ellipse cx="176" cy="368" rx="4.5" ry="6"/><ellipse cx="188" cy="368" rx="4.5" ry="6"/>
+    <ellipse cx="216" cy="382" rx="4.5" ry="6"/><ellipse cx="228" cy="382" rx="4.5" ry="6"/>
+    <ellipse cx="256" cy="382" rx="4.5" ry="6"/><ellipse cx="268" cy="382" rx="4.5" ry="6"/>
+    <ellipse cx="294" cy="366" rx="4.5" ry="6"/><ellipse cx="306" cy="366" rx="4.5" ry="6"/>
+  </g>
+</svg>

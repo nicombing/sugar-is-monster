@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Jumbo — Wajah Menyamar (Es Teh Manis Jumbo)">
+  <defs>
+    <radialGradient id="bg-jumbo-d" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FEFDF9"/>
+      <stop offset="68%" stop-color="#FCEBD1"/>
+      <stop offset="100%" stop-color="#F8D8BD"/>
+    </radialGradient>
+    <linearGradient id="tea-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F2B463"/>
+      <stop offset="55%" stop-color="#DA934B"/>
+      <stop offset="100%" stop-color="#B86B2B"/>
+    </linearGradient>
+    <linearGradient id="straw-coral" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F6B0B0"/>
+      <stop offset="45%" stop-color="#E75B62"/>
+      <stop offset="100%" stop-color="#B93840"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-jumbo-d)"/>
+  <!-- Sparkles -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M92 115 l8 18 l18 8 l-18 8 l-8 18 l-8 -18 l-18 -8 l18 -8 z"/>
+    <path d="M392 140 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6 z"/>
+    <circle cx="388" cy="272" r="8" fill="#F6B0B0"/>
+    <circle cx="96" cy="296" r="7" fill="#7EC499"/>
+  </g>
+
+  <!-- Ground shadow -->
+  <ellipse cx="240" cy="422" rx="112" ry="18" fill="#311832" opacity="0.16"/>
+
+  <!-- Cute waving arms -->
+  <path d="M142 292 C102 288 86 266 78 242 C72 224 94 216 102 232 C106 240 110 250 124 258" fill="#F2B463" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M338 292 C372 300 388 320 386 344 C384 360 364 360 362 344 C360 330 352 320 336 318" fill="#F2B463" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Dome lid -->
+  <path d="M132 192 C132 118 180 86 240 86 C300 86 348 118 348 192 Z" fill="#FEFDF9" fill-opacity="0.72" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M168 158 C178 122 204 106 232 104" fill="none" stroke="#FEFDF9" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Coral Straw -->
+  <path d="M254 46 L282 54 L252 198 L224 192 Z" fill="url(#straw-coral)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <ellipse cx="268" cy="50" rx="14.5" ry="6" transform="rotate(16 268 50)" fill="#FCEBD1" stroke="#311832" stroke-width="5"/>
+
+  <!-- Cup body -->
+  <path d="M136 196 L344 196 L316 402 C313 414 300 420 240 420 C180 420 167 414 164 402 Z" fill="url(#tea-grad)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Ice cubes floating near top -->
+  <g fill="#FEFDF9" fill-opacity="0.86" stroke="#311832" stroke-width="5.5" stroke-linejoin="round">
+    <rect x="158" y="198" width="52" height="44" rx="11" transform="rotate(-10 184 220)"/>
+    <rect x="218" y="204" width="56" height="46" rx="11" transform="rotate(8 246 227)"/>
+    <rect x="274" y="196" width="48" height="42" rx="10" transform="rotate(-6 298 217)"/>
+  </g>
+
+  <!-- Cup rim -->
+  <rect x="118" y="176" width="244" height="28" rx="14" fill="#FEFDF9" stroke="#311832" stroke-width="7"/>
+  <path d="M140 190 H340" stroke="#FCEBD1" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Glossy highlights on cup -->
+  <path d="M158 248 L174 378" stroke="#FEFDF9" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="177" cy="395" r="5" fill="#FEFDF9" opacity="0.7"/>
+
+  <!-- Sweat/frost droplets -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="4">
+    <path d="M312 246 C312 246 322 260 322 267 A10 10 0 1 1 302 267 C302 260 312 246 312 246 Z"/>
+    <path d="M168 320 C168 320 175 330 175 335 A7 7 0 1 1 161 335 C161 330 168 320 168 320 Z"/>
+  </g>
+
+  <!-- Kawaii face -->
+  <ellipse cx="182" cy="328" rx="19" ry="11" fill="#F6B0B0" opacity="0.9"/>
+  <ellipse cx="298" cy="328" rx="19" ry="11" fill="#F6B0B0" opacity="0.9"/>
+
+  <!-- Left kawaii eye -->
+  <circle cx="200" cy="296" r="24" fill="#311832"/>
+  <circle cx="192" cy="288" r="8.5" fill="#FEFDF9"/>
+  <circle cx="209" cy="304" r="4" fill="#FEFDF9"/>
+
+  <!-- Right kawaii eye -->
+  <circle cx="280" cy="296" r="24" fill="#311832"/>
+  <circle cx="272" cy="288" r="8.5" fill="#FEFDF9"/>
+  <circle cx="289" cy="304" r="4" fill="#FEFDF9"/>
+
+  <!-- Cute happy mouth -->
+  <path d="M222 316 Q240 322 258 316 Q256 346 240 346 Q224 346 222 316 Z" fill="#311832" stroke="#311832" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M229 334 Q240 344 251 334 Q240 328 229 334 Z" fill="#E75B62"/>
+</svg>
