@@ -1,0 +1,79 @@
+{
+  "syncedAt": "2026-12-28T11:28:30.776Z",
+  "presentCount": 18,
+  "totalCount": 18,
+  "files": {
+    "sheets/ep01-si-jumbo-disguise.png": {
+      "exists": true,
+      "sizeBytes": 1012617
+    },
+    "sheets/ep01-si-jumbo-reveal.png": {
+      "exists": true,
+      "sizeBytes": 1217670
+    },
+    "keyframes/shot-01.png": {
+      "exists": true,
+      "sizeBytes": 918859
+    },
+    "keyframes/shot-04-thumbnail.png": {
+      "exists": true,
+      "sizeBytes": 1026918
+    },
+    "keyframes/shot-05.png": {
+      "exists": true,
+      "sizeBytes": 1301450
+    },
+    "keyframes/shot-06.png": {
+      "exists": true,
+      "sizeBytes": 1353601
+    },
+    "keyframes/shot-07.png": {
+      "exists": true,
+      "sizeBytes": 907805
+    },
+    "keyframes/shot-09.png": {
+      "exists": true,
+      "sizeBytes": 985491
+    },
+    "keyframes/shot-10.png": {
+      "exists": true,
+      "sizeBytes": 763606
+    },
+    "audio/ep01-master-mix.wav": {
+      "exists": true,
+      "sizeBytes": 9702078
+    },
+    "video/ep01-si-jumbo-9x16.mp4": {
+      "exists": true,
+      "sizeBytes": 40081152
+    },
+    "video/ep01-thumbnail.png": {
+      "exists": true,
+      "sizeBytes": 1881198
+    },
+    "carousel/slide-01.png": {
+      "exists": true,
+      "sizeBytes": 1413349
+    },
+    "carousel/slide-02.png": {
+      "exists": true,
+      "sizeBytes": 250117
+    },
+    "carousel/slide-03.png": {
+      "exists": true,
+      "sizeBytes": 603493
+    },
+    "carousel/slide-04.png": {
+      "exists": true,
+      "sizeBytes": 137071
+    },
+    "carousel/slide-05.png": {
+      "exists": true,
+      "sizeBytes": 470147
+    },
+    "carousel/slide-06.png": {
+      "exists": true,
+      "sizeBytes": 496249
+    }
+  }
+}

@@ -14,9 +14,9 @@
 Increase everyday awareness across Indonesia about **disguised added sugar** hidden inside sweet drinks and treats—protecting children's long-term health through unforgettable, shareable animated stories.
 
 ### Positioning & Core Stance
-- **Category:** Content-led animated awareness movement (YouTube Shorts + animated mini-episodes).
-- **Core Thesis ("Unmask the Hidden Sugar"):** Expose disguised added sugar and educate on daily limits **without shaming parents** and **without demonizing whole fruit**.
-- **Brand Promise:** Turn scary nutrition facts into playful, two-faced monster stories that **parents trust** and **kids actually quote**.
+- **Category:** Family-friendly educational animation brand (YouTube Shorts + animated mini-episodes).
+- **Core Thesis ("Unmask the Hidden Sugar"):** Educate parents and kids about disguised added sugar and daily limits **without shaming parents**, **without demonizing whole fruit**, and **without ever hitting or targeting any institution, brand, or company**.
+- **Brand Promise:** Turn nutrition facts into playful, two-faced monster stories that **parents trust** and **kids actually quote**.
 
 ### Dual Primary Audience
 | Audience | Role | What They Need From Us |
@@ -138,9 +138,9 @@ Append this block to image/video prompts so every character and scene matches th
 ## 6. Brand Voice & Bahasa Indonesia Copywriting
 
 ### Voice Pillars
-1. **Playful & Clever (*Usil tapi Cerdas*):** Talks like a witty animated show, never a stiff ministry PSA.
-2. **Eye-Opening, Never Shaming (*Buka Mata, Bukan Menghakimi*):** Blames the *disguised sugar monster*, **never** parents or kids.
-3. **Bite-Sized & Visual (*Ringkas & Kebayang*):** Translates abstract grams into countable **teaspoons (*sendok teh / sdt*)** and everyday feelings.
+1. **Playful & Clever (*Usil tapi Cerdas*):** Talks like a witty animated show—never a preachy lecture or an angry exposé.
+2. **Educational & Neutral (*Mengedukasi, Bukan Menyerang*):** Blames only *disguised sugar* itself—**never** hits, names, or blames any institution, brand, company, vendor, parent, or child.
+3. **Bite-Sized & Visual (*Ringkas & Kebayang*):** Translates abstract grams into countable **teaspoons (*sendok teh / sdt*)** and everyday choices.
 
 ### Copywriting Do's & Don'ts
 
@@ -166,11 +166,13 @@ Always verify arithmetic with **`1 sdm ≈ 12.5 g`** and **`1 sdt ≈ 4 g`** of 
 | **Kids 2–6 yrs** | **~19–25 g / day** | **~4–6 sdt** | WHO / Pediatric nutrition guidance |
 | **Under 2 yrs** | **0 g added sugar** | **Tanpa gula tambahan** | Kemenkes RI MPASI guidelines |
 
-### Mandatory Credibility Guardrails
-- **Estimate Framing:** Because street-drink recipes vary by vendor, always use honest qualifiers (`"estimasi umum"`, `"bisa berisi sekitar"`, `"±"`).
+### Mandatory Neutrality & Credibility Guardrails
+- **Strict Non-Targeting Policy (No Institutions, Brands, or Companies):** Sugar Is Monster is purely **educational content for parents and kids** about disguised sugar. Never name, parody, criticize, boycott, or implicate any **company, commercial brand, franchise, street vendor, school, or institution**—visually or verbally.
+- **The Monster Is Sugar, Not People or Businesses:** Every episode depicts only generic, fictional drink/candy archetypes so the spotlight stays 100% on helping families understand hidden sugar.
+- **Estimate Framing:** Because recipes vary widely, always use neutral educational qualifiers (`"ilustrasi umum"`, `"bisa berisi sekitar"`, `"±"`).
 - **Nutritionist Check:** Run episode numbers and claims past a registered Indonesian nutritionist (*Ahli Gizi*) before publishing flagship episodes.
 - **Standard Description Disclaimer (Bahasa Indonesia):**
-  > *Catatan: Takaran gula tiap penjual berbeda-beda. Konten ini adalah ilustrasi edukasi umum berdasarkan acuan Kemenkes RI & WHO, dan bukan pengganti saran medis atau ahli gizi.*
+  > *Catatan: Konten ini dibuat murni untuk edukasi keluarga mengenai gula tersembunyi dan tidak merujuk pada merek, perusahaan, atau institusi tertentu. Takaran gula tiap minuman dapat berbeda-beda; informasi ini mengacu pada panduan gizi umum dan bukan pengganti saran medis atau ahli gizi.*
 
 ---
 

@@ -1,0 +1,64 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+
+@font-face {
+  font-family: 'Fredoka';
+  src: url('file:///G:/Playground/Sugar%20Is%20Monster/src/app/fonts/Fredoka-Variable.woff2') format('woff2');
+  font-weight: 400 700;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('file:///G:/Playground/Sugar%20Is%20Monster/src/app/fonts/PlusJakartaSans-Variable.woff2') format('woff2');
+  font-weight: 400 800;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { overflow: hidden; font-family: 'Fredoka', sans-serif; }
+
+body { width: 1080px; height: 1350px; position: relative; background: #311832; }
+.slide-foot {
+  position: absolute; left: 56px; right: 56px; bottom: 38px;
+  display: flex; align-items: center; justify-content: space-between; z-index: 20;
+}
+.foot-brand { display: flex; align-items: center; gap: 14px; }
+.foot-brand img { height: 48px; object-fit: contain; }
+.foot-handle { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 24px; color: rgba(254,253,249,0.88); }
+.foot-pill {
+  background: rgba(254,253,249,0.14); color: #FEFDF9; border: 3px solid #311832;
+  padding: 8px 22px; border-radius: 999px; font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800; font-size: 24px;
+}
+</style></head><body>
+
+<style>
+  .s1-bg { position: absolute; inset: 0; width: 1080px; height: 1350px; object-fit: cover; object-position: 50% 42%; }
+  .s1-grad { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(49,24,50,0.72) 0%, rgba(49,24,50,0.08) 32%, rgba(49,24,50,0.06) 66%, rgba(49,24,50,0.88) 100%); }
+  .s1-head { position: absolute; left: 56px; right: 56px; top: 52px; text-align: center; }
+  .s1-h1 {
+    font-size: 74px; font-weight: 700; color: #FEFDF9; line-height: 1.05;
+    text-shadow: -4px -4px 0 #311832, 4px -4px 0 #311832, -4px 4px 0 #311832, 4px 4px 0 #311832, 0 9px 0 #311832;
+  }
+  .s1-bottom { position: absolute; left: 56px; right: 56px; bottom: 118px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+  .s1-pill {
+    background: #E75B62; color: #FEFDF9; border: 6px solid #311832; border-radius: 28px;
+    padding: 16px 34px; font-size: 44px; font-weight: 700; box-shadow: 0 10px 0 #311832; text-align: center;
+  }
+  .s1-swipe {
+    background: #FCEBD1; color: #311832; border: 4px solid #311832; border-radius: 999px;
+    padding: 10px 28px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 28px;
+  }
+</style>
+<img class="s1-bg" src="file:///G:/Playground/Sugar%20Is%20Monster/episodes/ep01-si-jumbo/outputs/keyframes/shot-04-thumbnail.png" />
+<div class="s1-grad"></div>
+<div class="s1-head"><div class="s1-h1">MANIS DI LIDAH 5 DETIK…</div></div>
+<div class="s1-bottom">
+  <div class="s1-pill">ISI ASLINYA 10–16 SENDOK GULA?!</div>
+  <div class="s1-swipe">Geser buat bongkar 👉</div>
+</div>
+
+<div class="slide-foot">
+  <div class="foot-brand">
+    <img src="file:///G:/Playground/Sugar%20Is%20Monster/assets/logo/sugar-is-monster-icon-transparent.png" />
+    <span class="foot-handle">@sugarismonster</span>
+  </div>
+  <div class="foot-pill">1 / 6</div>
+</div>
+</body></html>

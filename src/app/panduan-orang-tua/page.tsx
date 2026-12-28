@@ -6,11 +6,14 @@ import {
   CheckCircle,
   Baby,
   ArrowRight,
+  MagnifyingGlass,
 } from "@phosphor-icons/react/dist/ssr";
 import {
   AGE_GUIDELINES,
   BRAND_META,
   CONVERSATION_SCRIPTS,
+  NUTRI_LEVEL_GRADES,
+  THREE_SECOND_LABEL_STEPS,
   UNDER_TWO_GUIDELINE,
   WHOLE_FRUIT_MYTHS,
 } from "@/data/guidelines";
@@ -18,9 +21,9 @@ import { NutritionDisclaimer } from "@/components/ui/NutritionDisclaimer";
 import { TactileLink } from "@/components/ui/TactileButton";
 
 export const metadata: Metadata = {
-  title: "Panduan Orang Tua & Acuan Gizi",
+  title: "Panduan Orang Tua, Acuan Gizi & Nutri-Level BPOM",
   description:
-    "Panduan praktis batas gula tambahan harian Kemenkes RI (Permenkes 30/2013) & WHO, perbedaan buah utuh vs gula tambahan, serta skrip ngobrol santai bersama anak.",
+    "Panduan praktis batas gula tambahan harian Kemenkes RI (Permenkes 30/2013) & WHO, cara baca Nutri-Level A–D (BPOM 2026), trik hitung sendok teh gula, dan skrip ngobrol santai bersama anak.",
 };
 
 export default function ParentGuidePage() {
@@ -115,6 +118,85 @@ export default function ParentGuidePage() {
           </div>
         </section>
 
+        {/* BPOM Nutri-Level A-D (2026) & 3-Second Label Detective Guide */}
+        <section aria-labelledby="panduan-nutri-level" className="mt-14">
+          <div className="max-w-[65ch]">
+            <h2
+              id="panduan-nutri-level"
+              className="flex items-center gap-2.5 font-display text-3xl font-bold text-plum-ink"
+            >
+              <MagnifyingGlass
+                size={30}
+                weight="duotone"
+                aria-hidden="true"
+                className="text-monster-plum"
+              />
+              <span>Cara Baca Nutri-Level A–D (BPOM 2026) &amp; Trik 3 Detik</span>
+            </h2>
+            <p className="mt-2 text-base font-medium leading-relaxed text-plum-ink/85">
+              Mengacu pada <strong>Peraturan BPOM No. 10 Tahun 2026</strong>, minuman olahan kemasan
+              dikategorikan berdasarkan kadar gula per 100 ml siap konsumsi (tidak termasuk laktosa
+              alami susu). Gunakan panduan ini bareng si kecil saat memilih minuman:
+            </p>
+          </div>
+
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {NUTRI_LEVEL_GRADES.map((item) => (
+              <article
+                key={item.grade}
+                className="sim-card-md flex flex-col justify-between bg-canvas-cream p-5"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span
+                      className={`inline-flex h-11 w-11 items-center justify-center rounded-xl border-[3px] border-plum-ink font-display text-2xl font-bold ${item.badgeClass}`}
+                    >
+                      {item.grade}
+                    </span>
+                    <span className="rounded-lg border-2 border-plum-ink/20 bg-sugar-cream px-2.5 py-1 font-display text-xs font-bold tabular-nums text-plum-ink">
+                      {item.sugarPer100ml}
+                    </span>
+                  </div>
+                  <h3 className="mt-3 font-display text-base font-bold text-plum-ink">
+                    Level {item.grade} · {item.label.split(" · ")[1]}
+                  </h3>
+                  <p className="mt-1.5 text-xs font-semibold leading-relaxed text-plum-ink/80">
+                    {item.monsterZone}
+                  </p>
+                </div>
+                <p className="mt-3 border-t-2 border-plum-ink/10 pt-2.5 text-[11px] font-semibold text-monster-plum">
+                  {item.sweetenerRule}
+                </p>
+              </article>
+            ))}
+          </div>
+
+          {/* 3-Second Label Detective Steps */}
+          <div className="sim-card mt-6 bg-sugar-cream/65 p-5 sm:p-6">
+            <h3 className="font-display text-xl font-bold text-plum-ink">
+              Trik Detektif 3 Detik Saat Baca Label Kemasan
+            </h3>
+            <div className="mt-4 grid gap-4 md:grid-cols-3">
+              {THREE_SECOND_LABEL_STEPS.map((item) => (
+                <div
+                  key={item.step}
+                  className="rounded-2xl border-2 border-plum-ink bg-canvas-cream p-4"
+                >
+                  <span className="inline-block rounded-lg border-2 border-plum-ink bg-mint-glow px-2 py-0.5 font-display text-xs font-bold text-plum-ink">
+                    Langkah {item.step}
+                  </span>
+                  <h4 className="mt-2 font-display text-base font-bold text-plum-ink">
+                    {item.title}
+                  </h4>
+                  <p className="mt-1 text-xs font-medium leading-relaxed text-plum-ink/85">
+                    {item.detail}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* On-Brand Parent Conversation Scripts (§6) */}
         <section aria-labelledby="skrip-ngobrol" className="mt-14">
           <div className="max-w-[65ch]">
@@ -184,11 +266,12 @@ export default function ParentGuidePage() {
                 <span>Komitmen Kredibilitas &amp; Keamanan Merek</span>
               </p>
               <h2 className="font-display text-2xl font-bold text-plum-ink">
-                Ditinjau Berkala &amp; Bebas Menyebut Merek Tertentu
+                Murni Edukasi Keluarga &amp; Tanpa Menargetkan Pihak Mana Pun
               </h2>
               <p className="text-sm font-medium leading-relaxed text-plum-ink/85">
-                Semua contoh minuman menggunakan arketipe generik tanpa logo merek tertentu. Sebelum
-                episode utama dipublikasikan, angka estimasi dan cara penyampaian dikaji bersama{" "}
+                Semua contoh minuman menggunakan arketipe fiktif generik tanpa merujuk pada merek,
+                perusahaan, atau institusi tertentu. Sebelum episode utama dipublikasikan, angka
+                estimasi dan cara penyampaian dikaji bersama{" "}
                 <strong>Ahli Gizi terdaftar di Indonesia</strong>.
               </p>
             </div>

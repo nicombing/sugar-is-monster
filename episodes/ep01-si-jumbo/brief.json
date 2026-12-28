@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "1.0",
+  "episodeId": "ep-01",
+  "slug": "ep01-si-jumbo",
+  "monsterId": "si-jumbo",
+  "monsterNumber": "#01",
+  "titleWorking": "Si Jumbo Berwajah Dua (Es Teh Manis Jumbo)",
+  "status": "READY_TO_PUBLISH",
+  "lockedDate": "2026-12-28",
+  "language": "id-ID",
+  "brandLockupLanguage": "en",
+  "format": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "targetDurationSeconds": 55,
+    "platforms": ["youtube-shorts", "tiktok", "instagram-reels"]
+  },
+  "safeZones": {
+    "topClearPx": [0, 180],
+    "rightRailClearPx": { "x": [920, 1080], "y": [950, 1650] },
+    "bottomClearPx": [1520, 1920],
+    "primaryVisualBoxPx": { "x": [80, 900], "y": [220, 1260] },
+    "subtitleZonePx": { "x": [80, 900], "y": [1280, 1480] }
+  },
+  "brandRules": {
+    "monsterOnlyUniverse": true,
+    "zeroHumanCharacters": true,
+    "strictNonTargetingPolicy": true,
+    "zeroRealBrands": true,
+    "zeroParentShaming": true,
+    "wholeFruitFriendly": true
+  },
+  "referenceAssets": {
+    "brandGuidelines": "docs/brand-guidelines.md",
+    "designTokensJson": "assets/design-tokens.json",
+    "designTokensCss": "assets/design-tokens.css",
+    "primaryLogo": "assets/logo/sugar-is-monster-logo.jpg",
+    "darkStickerLogo": "assets/logo/sugar-is-monster-logo-dark.png",
+    "transparentLogo": "assets/logo/sugar-is-monster-logo-transparent.png",
+    "avatarMascotO": "assets/logo/sugar-is-monster-avatar-youtube.png",
+    "transparentIconO": "assets/logo/sugar-is-monster-icon-transparent.png",
+    "characterSheetPrompts": "assets/monsters/si-jumbo-prompts.md",
+    "existingDisguiseAiRef": "assets/monsters/ep01-si-jumbo-disguise-ai-ref.jpg",
+    "existingDisguiseSvg": "assets/monsters/ep01-si-jumbo-disguise.svg",
+    "existingRevealSvg": "assets/monsters/ep01-si-jumbo-reveal.svg"
+  },
+  "palette": {
+    "deepPlumInk": "#311832",
+    "monsterPlum": "#6D4467",
+    "canvasCream": "#FEFDF9",
+    "sugarCream": "#FCEBD1",
+    "candyBlush": "#F6B0B0",
+    "wrapperCoral": "#E75B62",
+    "caramelDrip": "#DA934B",
+    "mintGlow": "#7EC499"
+  },
+  "typography": {
+    "displayFont": "Fredoka",
+    "displayFontPath": "src/app/fonts/Fredoka-Variable.woff2",
+    "bodyFont": "Plus Jakarta Sans",
+    "bodyFontPath": "src/app/fonts/PlusJakartaSans-Variable.woff2",
+    "subtitleSpec": {
+      "fontWeight": 700,
+      "sizePx": [64, 76],
+      "fill": "#FEFDF9",
+      "highlightNumbers": "#E75B62",
+      "strokeColor": "#311832",
+      "strokePx": 9,
+      "shadow": "0 6px 0 #311832",
+      "maxWordsPerBeat": 5
+    }
+  },
+  "nutritionFacts": {
+    "genericDrink": "Es Teh Manis Jumbo",
+    "servingSize": "±500–700 ml",
+    "gramsRange": [40, 65],
+    "teaspoonsRange": [10, 16],
+    "conversionNote": "1 sdt ≈ 4 g · 1 sdm ≈ 12,5 g",
+    "kids2To6Limit": { "grams": "19–25 g", "teaspoons": "4–6 sdt", "source": "WHO / gizi anak" },
+    "adultMaxLimit": { "grams": "50 g", "teaspoons": "4 sdm (≈ 12 sdt)", "source": "Kemenkes RI (Permenkes No. 30/2013)" },
+    "scaryOutputs": [
+      "Gigi gampang bolong (bakteri mulut ubah gula jadi asam pengikis enamel)",
+      "Tenaga cepat ambruk / Sugar Crash (lonjakan & penurunan gula darah mendadak)"
+    ],
+    "smartSwapOrder": "Teh tawar pakai jeruk nipis, atau less sugar, ya!"
+  },
+  "packaging": {
+    "recommendedTitle": "Jangan Ketipu! Isi Asli 1 Gelas Es Teh Jumbo 😱",
+    "altTitles": [
+      "Manis 5 Detik, Isi Aslinya 16 Sendok Gula?! 🧋",
+      "1 Gelas Es Teh Jumbo = Berapa Sendok Teh Gula? 👀"
+    ],
+    "thumbnailOverlayText": "ASLI 10+ SENDOK?!",
+    "thumbnailKeyframe": "shot-04",
+    "hashtags": [
+      "#SugarIsMonster",
+      "#EsTehJumbo",
+      "#GulaTersembunyi",
+      "#EdukasiAnak",
+      "#ParentingIndonesia",
+      "#AnimasiEdukasi"
+    ],
+    "pinnedComment": "Pertanyaan buat Ayah/Bunda & Detektif Cilik: Minuman atau jajanan manis sehari-hari apa lagi yang wajah aslinya wajib kita bongkar di episode berikutnya? Tulis di bawah—yang paling banyak di-like bakal jadi Monster berikutnya! 👇",
+    "disclaimer": "Catatan: Konten ini dibuat murni untuk edukasi keluarga mengenai gula tersembunyi dan tidak merujuk pada merek, perusahaan, atau institusi tertentu. Takaran gula tiap minuman dapat berbeda-beda; informasi ini mengacu pada panduan gizi umum dan bukan pengganti saran medis atau ahli gizi."
+  },
+  "beats": [
+    {
+      "id": "beat-01",
+      "shotIds": ["shot-01"],
+      "startSec": 0,
+      "endSec": 3,
+      "act": "Act 1 · Bait",
+      "paletteState": "warm-daylight",
+      "speaker": "Si Jumbo (Disguise)",
+      "dialogue": "Panas banget, kan? Sedot aku dong—dingin, seger, manis lagi!",
+      "onScreenText": "ASLI 10+ SENDOK?!",
+      "sfx": "Loud frosty SLURP + crisp ice clink + hot sunny afternoon sizzle"
+    },
+    {
+      "id": "beat-02",
+      "shotIds": ["shot-02", "shot-03"],
+      "startSec": 3,
+      "endSec": 11,
+      "act": "Act 1 · Bait",
+      "paletteState": "warm-daylight",
+      "speaker": "Si Jumbo (Disguise) & Permen Monster \"O\"",
+      "dialogue": "Tenang, aku cuma es teh biasa kok! Ditambah es batu super dingin, manisnya nggak kerasa, hihi~ | Eits! Manis di lidah 5 detik… tapi kok senyumnya mencurigakan?",
+      "onScreenText": "JANGAN KETIPU DINGINNYA...",
+      "sfx": "Playful sneaky pizzicato + sparkle ting + quick whoosh"
+    },
+    {
+      "id": "beat-03",
+      "shotIds": ["shot-04", "shot-05"],
+      "startSec": 11,
+      "endSec": 20,
+      "act": "Act 2 · Unmasking",
+      "paletteState": "deep-plum-reveal",
+      "speaker": "Permen Monster \"O\" & Si Jumbo (Monster)",
+      "dialogue": "Buka tutupnya… KRAK! | Hihihi, ketahuan deh! Aku cuma pakai kostum es teh biar gunung gulaku nggak curigaan!",
+      "onScreenText": "MONSTER #01: SI JUMBO",
+      "sfx": "Record scratch + peel zip + loud KRAK POP + goofy monster brass hit"
+    },
+    {
+      "id": "beat-04",
+      "shotIds": ["shot-06"],
+      "startSec": 20,
+      "endSec": 32,
+      "act": "Act 2 · Teaspoon Avalanche",
+      "paletteState": "deep-plum-reveal",
+      "speaker": "Narator Monster",
+      "dialogue": "Satu gelas jumbo kayak gini bisa berisi sekitar 40 sampai 65 gram gula pasir—setara 10 sampai 16 sendok teh gula!",
+      "onScreenText": "1… 5… 10… 16 sdt! (±40–65 g gula)",
+      "sfx": "Rapid pinball ting-ting-ting counter cascade"
+    },
+    {
+      "id": "beat-05",
+      "shotIds": ["shot-07", "shot-08"],
+      "startSec": 32,
+      "endSec": 43,
+      "act": "Act 2 · Scary Output & Daily Limit",
+      "paletteState": "deep-plum-reveal",
+      "speaker": "Narator Monster",
+      "dialogue": "Manis di lidah, tapi hasilnya bisa bikin gigi gampang bolong dan tenaga cepat ambruk! Padahal jatah anak 2–6 tahun cuma 4–6 sendok teh sehari—sekali minum, langsung bablas dua kali lipat lebih!",
+      "onScreenText": "SERAM DI HASIL! → 2X BATAS HARIAN!",
+      "sfx": "Cartoon thud + descending slide whistle + warm informative marimba"
+    },
+    {
+      "id": "beat-06",
+      "shotIds": ["shot-09"],
+      "startSec": 43,
+      "endSec": 51,
+      "act": "Act 3 · Smart Swap",
+      "paletteState": "mint-fresh",
+      "speaker": "Permen Monster \"O\"",
+      "dialogue": "Tetap boleh minum segar pas panas—tinggal bilang kalimat sakti: 'Teh tawar pakai jeruk nipis, atau less sugar, ya!' Dah, Monster!",
+      "onScreenText": "BILANG: \"TAWAR / LESS SUGAR!\"",
+      "sfx": "Bright DING + refreshing ice splash + squeaky scurry"
+    },
+    {
+      "id": "beat-07",
+      "shotIds": ["shot-10"],
+      "startSec": 51,
+      "endSec": 55,
+      "act": "Outro · Teaser & Brand Sting",
+      "paletteState": "deep-plum-outro",
+      "speaker": "Permen Monster \"O\" & Brand VO",
+      "dialogue": "Eh… siapa tuh yang mutiaranya kedip-kedip?! | Sugar Is Monster — Bongkar gulanya, lindungi cerianya!",
+      "onScreenText": "EP 02: SI BOBA?!",
+      "sfx": "Sneaky bloop-pop + candy-crunch brand chime"
+    }
+  ],
+  "productionOutputs": {
+    "baseDir": "episodes/ep01-si-jumbo/outputs",
+    "requiredFiles": [
+      "sheets/ep01-si-jumbo-disguise.png",
+      "sheets/ep01-si-jumbo-reveal.png",
+      "keyframes/shot-01.png",
+      "keyframes/shot-04-thumbnail.png",
+      "keyframes/shot-05.png",
+      "keyframes/shot-06.png",
+      "keyframes/shot-07.png",
+      "keyframes/shot-09.png",
+      "keyframes/shot-10.png",
+      "audio/ep01-master-mix.wav",
+      "video/ep01-si-jumbo-9x16.mp4",
+      "video/ep01-thumbnail.png",
+      "carousel/slide-01.png",
+      "carousel/slide-02.png",
+      "carousel/slide-03.png",
+      "carousel/slide-04.png",
+      "carousel/slide-05.png",
+      "carousel/slide-06.png"
+    ]
+  }
+}

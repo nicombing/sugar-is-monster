@@ -2,7 +2,7 @@
 
 > **Prepared:** December 28, 2026 · **Launch Window:** 90-Day Rollout (January – March 2027, spanning Back-to-School, **BPOM Nutri-Level 2026** rollout, and **Ramadan 1448 H / Lebaran 2027**)
 > **Research Stack Applied:** `@agency-trend-researcher` · `@agency-feedback-synthesizer` · `@agency-seo-specialist` · `@agency-video-optimization-specialist` · `@agency-tiktok-strategist` · `@agency-brand-guardian`
-> **Brand Guardrails Locked:** Monster-only universe (zero human characters) · Generic drink/food archetypes (zero real brand names) · Natural Bahasa Indonesia · Zero parent-shaming · Whole-fruit-friendly · Grounded in Kemenkes RI, WHO, IDAI, and BPOM Nutri-Level (2026).
+> **Brand Guardrails Locked:** Family-friendly educational animation only · **Strict Non-Targeting Policy** (never name, parody, criticize, boycott, or implicate any institution, brand, company, franchise, street vendor, or school) · Monster-only universe (zero human characters) · Generic fictional drink/food archetypes · Natural Bahasa Indonesia · Zero parent-shaming · Whole-fruit-friendly · Grounded in Kemenkes RI, WHO, IDAI, and BPOM Nutri-Level (2026).
 
 ---
 
@@ -44,7 +44,7 @@ Always calculate visual teaspoons using **`1 sdt (sendok teh) ≈ 4 g`** and **`
 | --- | --- | --- | --- |
 | **Indonesian Kids Sweet Consumption** | **50.1%** (ages 3–4) and **49.3%** (ages 5–9) consume sweet foods/drinks **≥ 1× per day** | Survei Kesehatan Indonesia (**SKI 2023**, Kemenkes RI) | Parent-facing hook & WhatsApp infographic proof |
 | **Childhood Diabetes Trend** | Pediatric diabetes cases recorded by IDAI rose **70× vs. 2010** (mostly Type 1 autoimmune, with **Type 2 rising** alongside childhood obesity & high-sugar lifestyles) | **IDAI & Kemenkes RI** | Use accurately in parent guides—never conflate Type 1 autoimmune with sugar-caused Type 2 |
-| **Adults Max Daily Limit** | **Max 50 g / day** = **4 sdm** (≈ 12.5 sdt) from *all* foods & drinks combined | **Kemenkes RI** (`Permenkes No. 30/2013`, G4-G1-L5) | Baseline bar for *Si Aren* & adult drinks |
+| **Adults Max Daily Limit** | **Max 50 g / day** = **4 sdm** (≈ 12 sdt) from *all* foods & drinks combined | **Kemenkes RI** (`Permenkes No. 30/2013`, G4-G1-L5) | Baseline bar for *Si Aren* & adult drinks |
 | **Adults Ideal Target** | **~25 g / day** (≈ 6 sdt, <5% energy) | **WHO** | "Extra health benefit" target for parents |
 | **Kids 7–10 Years** | **~24–30 g / day** (≈ **6–7 sdt**) | **WHO / Pediatric Nutrition Guidance** | Primary comparison bar for SD kids |
 | **Kids 2–6 Years** | **~19–25 g / day** (≈ **4–6 sdt**) | **WHO / Pediatric Nutrition Guidance** | Primary comparison bar for TK / early SD kids |
@@ -241,8 +241,8 @@ Built with `@agency-video-optimization-specialist` and `@agency-tiktok-strategis
 
 #### A. Sweet-Taste vs. Scary-Output Contrast (Core Brand Thesis)
 1. *"Manis di lidah 5 detik… tapi lihat apa yang terjadi di dalam tubuh!"*
-2. *"Kelihatannya cuma minuman dingin Rp3.000… sampai tutupnya dibuka!"*
-3. *"Senyumnya paling imut di kantin, tapi isinya bikin gigi menjerit!"*
+2. *"Kelihatannya cuma minuman dingin yang segar… sampai tutupnya dibuka!"*
+3. *"Senyumnya paling imut, tapi isinya bikin gigi menjerit!"*
 
 #### B. Teaspoon Shock Math
 4. *"Tebak! 1 gelas es teh jumbo ini = berapa sendok teh gula?!"*
@@ -255,7 +255,7 @@ Built with `@agency-video-optimization-specialist` and `@agency-tiktok-strategis
 9. *"Arti huruf A, B, C, D di botol minuman sekarang… nomor D paling bahaya!"*
 
 #### D. Kid Dare / Interactive Quiz (High Comment Velocity)
-10. *"Monster mana yang paling sering kamu temuin sepulang sekolah?"*
+10. *"Monster mana yang paling sering kamu temui sehari-hari?"*
 11. *"Kalau buah itu manis, berarti mangga juga monster?! Eits, tunggu dulu!"*
 12. *"Berani nggak bilang kalimat sakti ini pas jajan nanti?"*
 
@@ -275,21 +275,22 @@ Built with `@agency-video-optimization-specialist` and `@agency-tiktok-strategis
   - Always: `#SugarIsMonster #GulaTersembunyi`
   - Rotate 2–3: `#EdukasiAnak #ParentingIndonesia #KesehatanAnak #NutriLevel #AnimasiEdukasi #EsTehJumbo`
 - **Pinned-Comment Voting Loop (Engine for `@agency-feedback-synthesizer`):**
-  > *"Ayah/Bunda & detektif cilik: Jajanan atau minuman apa lagi di dekat rumah/sekolah yang wajah aslinya wajib kita bongkar minggu depan? Komen di bawah—yang paling banyak di-like bakal jadi Monster berikutnya! 👇"*
+  > *"Ayah/Bunda & detektif cilik: Minuman atau jajanan manis sehari-hari apa lagi yang wajah aslinya wajib kita bongkar minggu depan? Komen di bawah—yang paling banyak di-like bakal jadi Monster berikutnya! 👇"*
 - **WhatsApp Parent Share Prompt (end of description & Thursday carousels):**
   > *"Kirim ke grup keluarga atau grup wali murid biar nggak ada lagi yang ketipu kostum manisnya! 💚"*
 
 ### 6.4 Pre-Publish Brand Safety & Fact-Check Gate
 
-Before ANY Short, carousel, or web card goes live, verify all 7 checks:
+Before ANY Short, carousel, or web card goes live, verify all 8 checks:
 - [ ] **Monster-Only Universe:** Zero human characters appear visually or in dialogue.
+- [ ] **Strict Non-Targeting Policy:** Purely family-friendly education—never names, parodies, criticizes, boycotts, or implicates any **institution, brand, company, franchise, street vendor, or school** (visually or verbally).
 - [ ] **Zero Real Brands:** No trademarks, franchise names, recognizable cup prints, or branded bottle shapes.
-- [ ] **Verified Math:** Grams and teaspoons match `1 sdt ≈ 4 g`, framed as honest ranges (`±`, *"estimasi umum"*).
+- [ ] **Verified Math:** Grams and teaspoons match `1 sdt ≈ 4 g`, framed as neutral educational illustrations (`±`, *"ilustrasi umum"*, *"bisa berisi sekitar"*).
 - [ ] **No Medical Hoaxes:** Claims align with Kemenkes RI (`Permenkes 30/2013`), WHO, IDAI, and BPOM Nutri-Level (`Peraturan BPOM No. 10/2026`). Flagship episode numbers reviewed with a registered **Ahli Gizi**.
-- [ ] **Zero Parent-Shaming:** Blame the *sneaky disguised monster*, never parents or kids.
+- [ ] **Zero Parent-Shaming:** Blame only *disguised sugar* itself—never parents, kids, or businesses.
 - [ ] **Whole-Fruit Safe:** Never imply whole fruits are monsters; distinguish *gula tambahan* from whole-fruit natural sugars + fiber.
 - [ ] **Standard Disclaimer Included** in video description:
-  > *Catatan: Takaran gula tiap penjual berbeda-beda. Konten ini adalah ilustrasi edukasi umum berdasarkan acuan Kemenkes RI & WHO, dan bukan pengganti saran medis atau ahli gizi.*
+  > *Catatan: Konten ini dibuat murni untuk edukasi keluarga mengenai gula tersembunyi dan tidak merujuk pada merek, perusahaan, atau institusi tertentu. Takaran gula tiap minuman dapat berbeda-beda; informasi ini mengacu pada panduan gizi umum dan bukan pengganti saran medis atau ahli gizi.*
 
 ---
 

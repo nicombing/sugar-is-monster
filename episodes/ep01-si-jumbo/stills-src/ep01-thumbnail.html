@@ -1,0 +1,51 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+
+@font-face {
+  font-family: 'Fredoka';
+  src: url('file:///G:/Playground/Sugar%20Is%20Monster/src/app/fonts/Fredoka-Variable.woff2') format('woff2');
+  font-weight: 400 700;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('file:///G:/Playground/Sugar%20Is%20Monster/src/app/fonts/PlusJakartaSans-Variable.woff2') format('woff2');
+  font-weight: 400 800;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { overflow: hidden; font-family: 'Fredoka', sans-serif; }
+
+body { width: 1080px; height: 1920px; position: relative; background: #311832; }
+.bg { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+.vignette { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(49,24,50,0.45) 0%, rgba(49,24,50,0) 24%, rgba(49,24,50,0) 68%, rgba(49,24,50,0.72) 100%); }
+.top-headline {
+  position: absolute; left: 70px; right: 70px; top: 310px; text-align: center;
+}
+.headline-text {
+  display: inline-block;
+  font-size: 98px; font-weight: 700; line-height: 1.02; color: #FEFDF9;
+  text-shadow:
+    -6px -6px 0 #311832, 6px -6px 0 #311832, -6px 6px 0 #311832, 6px 6px 0 #311832,
+    0 -6px 0 #311832, 0 6px 0 #311832, -6px 0 0 #311832, 6px 0 0 #311832,
+    0 14px 0 #311832;
+}
+.headline-text .hi { color: #E75B62; }
+.bottom-bar {
+  position: absolute; left: 80px; right: 80px; bottom: 260px;
+  display: flex; flex-direction: column; align-items: center; gap: 18px;
+}
+.sub-pill {
+  background: #FCEBD1; color: #311832; border: 7px solid #311832;
+  border-radius: 999px; padding: 14px 38px; font-size: 44px; font-weight: 700;
+  box-shadow: 0 10px 0 #311832;
+}
+.logo { width: 340px; filter: drop-shadow(0 0 5px #FEFDF9) drop-shadow(0 0 5px #FEFDF9) drop-shadow(0 8px 0 #311832); }
+</style></head><body>
+  <img class="bg" src="file:///G:/Playground/Sugar%20Is%20Monster/episodes/ep01-si-jumbo/outputs/keyframes/shot-04-thumbnail.png" />
+  <div class="vignette"></div>
+  <div class="top-headline">
+    <div class="headline-text">ASLI <span class="hi">10+</span><br/>SENDOK?!</div>
+  </div>
+  <div class="bottom-bar">
+    <div class="sub-pill">MONSTER #01 · SI JUMBO</div>
+    <img class="logo" src="file:///G:/Playground/Sugar%20Is%20Monster/assets/logo/sugar-is-monster-logo-transparent.png" />
+  </div>
+</body></html>

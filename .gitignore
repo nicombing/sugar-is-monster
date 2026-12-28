@@ -2,9 +2,12 @@ node_modules/
 .next/
 .vercel/
 out/
+.env
+**/.env
 .env*.local
 *.tsbuildinfo
 next-env.d.ts
 
-.vercel
-.env*
+# Keep heavy generated episode media/renders local (tracked via lightweight outputs-manifest.json)
+episodes/**/outputs/
+episodes/**/hyperframes/

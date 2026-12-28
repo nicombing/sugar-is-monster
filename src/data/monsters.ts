@@ -208,7 +208,7 @@ export const SUGAR_MONSTERS: SugarMonster[] = [
     disguiseTricks: [
       "Suhu beku es krim menyamarkan manis yang sangat pekat dibanding saat cair.",
       "Topping saus stroberi/cokelat, crumble biskuit, dan jeli manis diam-diam menggandakan total gula.",
-      "Harga terjangkau dekat sekolah atau mal membuatnya sering jadi jajanan impulsif sepulang aktivitas.",
+      "Tampilannya yang dingin, warna-warni, dan manis membuatnya sering jadi camilan impulsif sehari-hari.",
     ],
     smartSwapOrder: "\"Pilih porsi mini tanpa saus sirup tambahan, atau bikin es buah potong + yoghurt tawar!\"",
     smartSwapIdea:

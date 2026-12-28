@@ -23,7 +23,7 @@ export const BRAND_META = {
   instagramUrl: "https://www.instagram.com/sugarismonster",
   tiktokUrl: "https://www.tiktok.com/@sugarismonster",
   standardDisclaimer:
-    "Catatan: Takaran gula tiap penjual berbeda-beda. Konten ini adalah ilustrasi edukasi umum berdasarkan acuan Kemenkes RI & WHO, dan bukan pengganti saran medis atau ahli gizi.",
+    "Catatan: Konten ini dibuat murni untuk edukasi keluarga mengenai gula tersembunyi dan tidak merujuk pada merek, perusahaan, atau institusi tertentu. Takaran gula tiap minuman dapat berbeda-beda; informasi ini mengacu pada panduan gizi umum dan bukan pengganti saran medis atau ahli gizi.",
   conversionNote: "Konversi umum gula pasir: 1 sendok teh (sdt) ≈ 4 gram · 1 sendok makan (sdm) ≈ 12,5 gram.",
 } as const;
 
@@ -60,7 +60,7 @@ export const AGE_GUIDELINES: AgeGuideline[] = [
     teaspoonsMid: 6.5,
     teaspoonsMax: 7,
     source: "Acuan WHO & gizi anak",
-    note: "Batas harian untuk anak SD yang mulai sering jajan minuman dingin sepulang sekolah.",
+    note: "Batas harian untuk anak usia SD yang mulai aktif beraktivitas dan sering menemui minuman manis sehari-hari.",
   },
   {
     id: "adult-ideal",
@@ -92,7 +92,7 @@ export const AGE_GUIDELINES: AgeGuideline[] = [
 
 export const CONVERSATION_SCRIPTS = [
   {
-    situation: "Saat anak minta Es Teh Jumbo sepulang sekolah",
+    situation: "Saat anak minta Es Teh Jumbo di cuaca panas",
     tip: "Alihkan jadi permainan detektif monster, bukan larangan keras.",
     script:
       "\"Wah, itu Si Jumbo lagi pakai kostum es teh dingin, ya! Kalau yang manis banget gulanya bisa 10 sendok lebih. Mau kita kalahin monsternya pakai es teh tawar + lemon atau less sugar?\"",
@@ -125,11 +125,76 @@ export const WHOLE_FRUIT_MYTHS = [
   {
     question: "Kenapa angka gulanya pakai rentang (misalnya 10–16 sdt)?",
     answer:
-      "Karena tiap warung, kafe, dan penjual memakai ukuran gelas, sendok gula, serta sirup yang berbeda-beda. Rentang ini adalah estimasi umum edukasi—bukan vonis pasti untuk satu merek tertentu.",
+      "Karena resep, ukuran gelas, takaran gula, dan sirup tiap minuman dapat berbeda-beda. Rentang ini adalah ilustrasi edukasi umum—tidak merujuk pada merek, perusahaan, atau institusi tertentu.",
   },
   {
     question: "Bagaimana akurasi angka di Sugar Is Monster dijaga?",
     answer:
-      "Seluruh batas harian mengacu pada Permenkes RI No. 30/2013 (G4-G1-L5) dan panduan WHO, dengan pembiasaan tinjauan angka oleh Ahli Gizi terdaftar sebelum episode utama dirilis.",
+      "Seluruh batas harian mengacu pada Permenkes RI No. 30/2013 (G4-G1-L5), panduan WHO, serta acuan Nutri-Level BPOM (Peraturan BPOM No. 10/2026), dengan pembiasaan tinjauan angka oleh Ahli Gizi terdaftar sebelum episode utama dirilis.",
+  },
+] as const;
+
+export interface NutriLevelGrade {
+  grade: "A" | "B" | "C" | "D";
+  label: string;
+  sugarPer100ml: string;
+  sweetenerRule: string;
+  monsterZone: string;
+  badgeClass: string;
+}
+
+export const NUTRI_LEVEL_GRADES: NutriLevelGrade[] = [
+  {
+    grade: "A",
+    label: "Hijau Tua · Paling Rendah",
+    sugarPer100ml: "≤ 0,5 g / 100 ml",
+    sweetenerRule: "Tanpa BTP pemanis (alami maupun buatan)",
+    monsterZone: "Zona Aman Monster (air putih, teh tawar murni)",
+    badgeClass: "bg-[#2E7D5B] text-canvas-cream",
+  },
+  {
+    grade: "B",
+    label: "Hijau Muda · Rendah–Sedang",
+    sugarPer100ml: "> 0,5 – 6,0 g / 100 ml",
+    sweetenerRule: "Hanya boleh BTP pemanis alami",
+    monsterZone: "Zona Waspada Ringan (pilihan less sugar ringan)",
+    badgeClass: "bg-mint-glow text-plum-ink",
+  },
+  {
+    grade: "C",
+    label: "Kuning · Sedang–Tinggi",
+    sugarPer100ml: "> 6,0 – 12,5 g / 100 ml",
+    sweetenerRule: "Dapat memakai pemanis alami/buatan",
+    monsterZone: "Zona Monster Bersembunyi (cek porsi & sajian!)",
+    badgeClass: "bg-caramel-drip text-plum-ink",
+  },
+  {
+    grade: "D",
+    label: "Merah · Paling Tinggi",
+    sugarPer100ml: "> 12,5 g / 100 ml",
+    sweetenerRule: "Dapat memakai pemanis alami/buatan",
+    monsterZone: "Zona Monster Penuh (sangat perlu dibatasi)",
+    badgeClass: "bg-wrapper-coral text-canvas-cream",
+  },
+];
+
+export const THREE_SECOND_LABEL_STEPS = [
+  {
+    step: "01",
+    title: "Intip Huruf Nutri-Level",
+    detail:
+      "Cari kode A, B, C, atau D di bagian depan minuman kemasan. Utamakan A atau B untuk pilihan harian keluarga.",
+  },
+  {
+    step: "02",
+    title: "Bagi Angka Gula ÷ 4",
+    detail:
+      "Lihat baris 'Gula' (gram) pada Informasi Nilai Gizi lalu bagi 4 untuk tahu kira-kira jumlah sendok tehnya (1 sdt ≈ 4 g).",
+  },
+  {
+    step: "03",
+    title: "Cek Jumlah Sajian per Kemasan",
+    detail:
+      "Awas trik lipat ganda! Jika satu botol tertulis 2 sajian per kemasan, kalikan angka gulanya dengan 2.",
   },
 ] as const;

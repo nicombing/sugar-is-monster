@@ -1,6 +1,6 @@
 # Sugar Is Monster — Brand Brief (Locked via `/grill-me`)
 
-> **One-liner:** An Indonesian content-led awareness movement that helps parents and kids **unmask hidden sugar** disguised inside everyday sweet drinks—turning scary nutrition facts into playful, unforgettable animated stories.
+> **One-liner:** An Indonesian family-friendly educational animation brand that helps parents and kids recognize **disguised hidden sugar** in everyday sweet drinks—purely educational, playful, and never targeting any institution, brand, or company.
 
 ---
 
@@ -8,8 +8,8 @@
 
 | Dimension | Locked Decision |
 | --- | --- |
-| **Core Model** | Content-led awareness movement (media brand on social/web; future monetization via merch, workshops, or sponsorships) |
-| **Mission** | Increase awareness in Indonesia about "disguised sugar" that harms health, especially for children |
+| **Core Model** | Content-led family education brand (media on YouTube/social; future merch, workshops, or educational tools) |
+| **Mission** | Educate Indonesian parents and kids about "disguised sugar" in a fun, memorable way—without ever targeting or attacking any institution, brand, or company |
 | **Primary Audience** | **Dual equal focus:** Indonesian parents (25–40) for decision-making + shareable, story-driven bites simple enough for kids (6–13) to understand and quote |
 | **Stance** | **"Unmask the hidden sugar"** — expose disguised added sugar and daily limits without shaming parents or demonizing whole fruit |
 | **Language** | Keep **`Sugar Is Monster`** as the English brand/logo; write all content, dialogue, captions, and calls-to-action in natural **Bahasa Indonesia** |
@@ -29,10 +29,10 @@
 - **No human characters — purely monster-driven world.**
 - **Cast direction:** Stories center entirely on the **Disguised Sugar Monsters** (e.g., *Es Teh Jumbo*, *Boba*, *Kopi Susu*) and/or non-human monster/mascot characters exposing how they disguise themselves to trick kids and parents. *(Ep 01 script will be updated to remove human characters Rara & Bimo once visual direction/logo is locked.)*
 
-### Credibility & Brand Safety
-- **Generic drink archetypes only** (no real brand names or logos)—e.g., *Es Teh Jumbo*, *Boba*, *Kopi Susu*.
-- **Grounded in real Indonesian & global guidelines:** Kemenkes RI (`Permenkes No. 30/2013`, max 50 g / 4 sdm adult daily limit) and WHO recommendations for kids, visualized using easy-to-count **teaspoons (*sendok teh / sdt*)**.
-- **Pre-publish habit:** Include a short disclaimer noting typical estimates vary by vendor, and review episode numbers with a certified nutritionist (*Ahli Gizi*).
+### Credibility, Neutrality & Brand Safety
+- **Zero Targeting Policy (Hard Rule):** Never target, name, mock, criticize, or implicate any **institution, commercial brand, company, franchise, or vendor**. Sugar Is Monster is strictly educational content for parents and kids—never activism, corporate critique, or exposé.
+- **Generic Monster Archetypes Only:** Only *disguised sugar itself* is the monster—represented through purely fictional, unbranded everyday drink archetypes (*Es Teh Jumbo*, *Boba*, *Kopi Susu*).
+- **General Nutrition Reference:** Use standard public daily-sugar guidelines (Kemenkes RI / WHO) neutrally as simple **teaspoon (*sendok teh / sdt*)** educational visuals, reviewed with a nutritionist (*Ahli Gizi*) and accompanied by a clear general-education disclaimer.
 
 ---
 

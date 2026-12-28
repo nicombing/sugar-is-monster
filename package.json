@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "studio:sync": "node scripts/sync-studio-manifests.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
