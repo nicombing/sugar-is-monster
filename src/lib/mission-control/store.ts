@@ -421,6 +421,39 @@ function buildSampleComments(): CommentInboxItem[] {
   });
 }
 
+export async function syncIfStale(staleMs = 5 * 60 * 1000): Promise<boolean> {
+  const hasAnyExternalKey = Boolean(
+    process.env.YOUTUBE_API_KEY ||
+      (process.env.INSTAGRAM_ACCESS_TOKEN && process.env.INSTAGRAM_BUSINESS_ACCOUNT_ID) ||
+      process.env.TIKTOK_ACCESS_TOKEN
+  );
+  if (!hasAnyExternalKey) return false;
+
+  // Fast memory guard
+  if (globalStore.__simLastSyncAt && Date.now() - globalStore.__simLastSyncAt < staleMs) {
+    return false;
+  }
+
+  // Cross-instance Supabase check so Vercel serverless cold starts respect the 5-minute interval
+  const admin = createServiceRoleClient();
+  if (admin) {
+    const { data } = await admin
+      .from("platform_connections")
+      .select("platform, last_synced_at")
+      .in("platform", ["youtube", "instagram", "tiktok"]);
+    const latestMs = (data || [])
+      .map((r) => (r.last_synced_at ? new Date(r.last_synced_at).getTime() : 0))
+      .reduce((max, t) => Math.max(max, t), 0);
+    if (latestMs > 0 && Date.now() - latestMs < staleMs) {
+      globalStore.__simLastSyncAt = latestMs;
+      return false;
+    }
+  }
+
+  await runAllPlatformSync(true);
+  return true;
+}
+
 export async function getDashboardOverview(range: TimeRange = "7d"): Promise<DashboardOverviewPayload> {
   const now = new Date().toISOString();
   const supabaseReady = isSupabaseConfigured();
@@ -430,18 +463,21 @@ export async function getDashboardOverview(range: TimeRange = "7d"): Promise<Das
   const dbSnapshots: Record<string, { followers: number; total_views: number; total_likes: number; total_comments: number; total_shares: number; captured_at: string; watch_through_pct?: number | null }> = {};
   let dbComments: CommentInboxItem[] = [];
   let dbAlerts: AlertEventItem[] = getMemoryAlerts();
+  let dbContentMetrics: Array<{ platform: string; monster_slug: string | null; views: number; shares: number; avg_view_pct?: number | null }> = [];
   const dbConnections: Record<string, { status: ConnectionStatus; last_synced_at: string | null; last_error: string | null; quota_used_today: number; quota_daily_limit: number }> = {};
 
   if (admin) {
-    const [evRes, connRes, snapRes, cmRes, alRes] = await Promise.all([
+    const [evRes, connRes, snapRes, cmRes, alRes, contentRes] = await Promise.all([
       admin.from("web_events").select("*").order("created_at", { ascending: false }).limit(50),
       admin.from("platform_connections").select("*"),
       admin.from("platform_snapshots").select("*").order("captured_at", { ascending: false }).limit(40),
       admin.from("comment_inbox").select("*").order("published_at", { ascending: false }).limit(25),
       admin.from("alert_events").select("*").order("created_at", { ascending: false }).limit(15),
+      admin.from("content_metrics").select("platform, monster_slug, views, shares, avg_view_pct").limit(100),
     ]);
 
     if (evRes.data) webEvents = evRes.data as WebEventRecord[];
+    if (contentRes.data) dbContentMetrics = contentRes.data as typeof dbContentMetrics;
     if (connRes.data) {
       for (const row of connRes.data) {
         dbConnections[row.platform] = {
@@ -650,7 +686,8 @@ export async function getDashboardOverview(range: TimeRange = "7d"): Promise<Das
     },
   ];
 
-  // Cross-platform Monster Attribution Matrix
+  // Cross-platform Monster Attribution Matrix (uses real content_metrics when available)
+  const hasRealContent = dbContentMetrics.length > 0;
   const monsterAttribution: MonsterAttributionRow[] = SUGAR_MONSTERS.map((m, idx) => {
     const baseWeight = [1.0, 0.72, 0.54, 0.45][idx] ?? 0.4;
     const liveMonsterWeb = webEvents.filter((e) => e.monster_slug === m.slug).length;
@@ -658,11 +695,22 @@ export async function getDashboardOverview(range: TimeRange = "7d"): Promise<Das
       (e) => e.event_name === "whatsapp_share" && e.monster_slug === m.slug
     ).length;
 
-    const youtubeViews = Math.round(ytViews * baseWeight * 0.42);
-    const instagramReach = Math.round(igReach * baseWeight * 0.41);
-    const tiktokViews = Math.round(ttViews * baseWeight * 0.4);
-    const webDossierViews = Math.round(210 * baseWeight) + liveMonsterWeb;
-    const whatsappShares = Math.round(62 * baseWeight) + liveMonsterWa;
+    const matched = dbContentMetrics.filter((c) => c.monster_slug === m.slug);
+    const ytReal = matched
+      .filter((c) => c.platform === "youtube")
+      .reduce((acc, c) => acc + Number(c.views || 0), 0);
+    const igReal = matched
+      .filter((c) => c.platform === "instagram")
+      .reduce((acc, c) => acc + Number(c.views || 0), 0);
+    const ttReal = matched
+      .filter((c) => c.platform === "tiktok")
+      .reduce((acc, c) => acc + Number(c.views || 0), 0);
+
+    const youtubeViews = hasRealContent && ytLive ? ytReal : Math.round(ytViews * baseWeight * 0.42);
+    const instagramReach = hasRealContent && igLive ? igReal : Math.round(igReach * baseWeight * 0.41);
+    const tiktokViews = hasRealContent && ttLive ? ttReal : Math.round(ttViews * baseWeight * 0.4);
+    const webDossierViews = supabaseReady ? liveMonsterWeb : Math.round(210 * baseWeight) + liveMonsterWeb;
+    const whatsappShares = supabaseReady ? liveMonsterWa : Math.round(62 * baseWeight) + liveMonsterWa;
 
     return {
       slug: m.slug,
