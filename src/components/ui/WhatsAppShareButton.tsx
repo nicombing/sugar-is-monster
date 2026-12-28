@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { ShareNetwork, Check } from "@phosphor-icons/react";
-import { trackWebEvent } from "@/lib/mission-control/track-client";
+import { trackUmamiEvent } from "@/lib/analytics";
 
 interface WhatsAppShareButtonProps {
   message: string;
@@ -25,10 +25,9 @@ export function WhatsAppShareButton({
     try {
       await navigator.clipboard.writeText(message);
       setCopied(true);
-      trackWebEvent({
-        event_name: "whatsapp_share",
-        monster_slug: monsterSlug,
-        meta: { method: "copy" },
+      trackUmamiEvent("whatsapp_share", {
+        monster: monsterSlug,
+        method: "copy",
       });
       setTimeout(() => setCopied(false), 2500);
     } catch {
@@ -43,10 +42,9 @@ export function WhatsAppShareButton({
         target="_blank"
         rel="noopener noreferrer"
         onClick={() =>
-          trackWebEvent({
-            event_name: "whatsapp_share",
-            monster_slug: monsterSlug,
-            meta: { method: "whatsapp_link" },
+          trackUmamiEvent("whatsapp_share", {
+            monster: monsterSlug,
+            method: "whatsapp_link",
           })
         }
         className="sim-tactile-sm inline-flex items-center gap-2 rounded-xl border border-emerald-700 bg-emerald-700 px-4 py-2.5 font-display text-sm font-bold text-white hover:bg-emerald-800"

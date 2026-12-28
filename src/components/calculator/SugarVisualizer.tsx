@@ -17,7 +17,7 @@ import {
 import { SUGAR_MONSTERS, type SweetnessLevel } from "@/data/monsters";
 import { NutritionDisclaimer } from "@/components/ui/NutritionDisclaimer";
 import { WhatsAppShareButton } from "@/components/ui/WhatsAppShareButton";
-import { trackWebEvent } from "@/lib/mission-control/track-client";
+import { trackUmamiEvent } from "@/lib/analytics";
 
 const SWEETNESS_OPTIONS: { id: SweetnessLevel; label: string; sub: string }[] = [
   { id: "normal", label: "Manis Normal", sub: "Mode Monster" },
@@ -142,10 +142,10 @@ export function SugarVisualizer() {
                         aria-checked={active}
                         onClick={() => {
                           setSelectedMonsterSlug(item.slug);
-                          trackWebEvent({
-                            event_name: "cek_gula_run",
-                            monster_slug: item.slug,
-                            meta: { age: selectedAgeId, sweetness },
+                          trackUmamiEvent("cek_gula_run", {
+                            monster: item.slug,
+                            age: selectedAgeId,
+                            sweetness,
                           });
                         }}
                         className={`flex cursor-pointer items-center gap-2.5 rounded-xl border-2 p-2.5 text-left transition ${
@@ -196,10 +196,10 @@ export function SugarVisualizer() {
                         aria-checked={active}
                         onClick={() => {
                           setSweetness(opt.id);
-                          trackWebEvent({
-                            event_name: "cek_gula_run",
-                            monster_slug: monster.slug,
-                            meta: { age: selectedAgeId, sweetness: opt.id },
+                          trackUmamiEvent("cek_gula_run", {
+                            monster: monster.slug,
+                            age: selectedAgeId,
+                            sweetness: opt.id,
                           });
                         }}
                         className={`cursor-pointer rounded-xl border-2 px-3 py-2.5 text-left transition ${

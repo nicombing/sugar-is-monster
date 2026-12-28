@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Play, BookOpenText, X, YoutubeLogo, Eye } from "@phosphor-icons/react";
 import type { ShortEpisode } from "@/data/episodes";
 import { BRAND_META } from "@/data/guidelines";
-import { trackWebEvent } from "@/lib/mission-control/track-client";
+import { trackUmamiEvent } from "@/lib/analytics";
 
 interface ShortsCardProps {
   episode: ShortEpisode;
@@ -99,10 +99,9 @@ export function ShortsCard({ episode }: ShortsCardProps) {
               type="button"
               onClick={() => {
                 setShowTranscript(true);
-                trackWebEvent({
-                  event_name: "transcript_open",
-                  monster_slug: episode.monsterSlug,
-                  meta: { episode: episode.number },
+                trackUmamiEvent("transcript_open", {
+                  monster: episode.monsterSlug,
+                  episode: episode.number,
                 });
               }}
               className="sim-tactile-sm inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl border-[3px] border-plum-ink bg-sugar-cream px-3 py-2 font-display text-sm font-bold text-plum-ink shadow-[0_3px_0_#311832]"
@@ -122,10 +121,10 @@ export function ShortsCard({ episode }: ShortsCardProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() =>
-                  trackWebEvent({
-                    event_name: "outbound_social",
-                    monster_slug: episode.monsterSlug,
-                    meta: { target: "youtube", episode: episode.number },
+                  trackUmamiEvent("outbound_social", {
+                    target: "youtube",
+                    monster: episode.monsterSlug,
+                    episode: episode.number,
                   })
                 }
                 className="inline-flex items-center justify-center gap-1 rounded-xl border-2 border-plum-ink bg-plum-ink px-2.5 py-2 text-xs font-extrabold text-canvas-cream hover:bg-monster-plum"

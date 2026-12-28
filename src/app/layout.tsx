@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import localFont from "next/font/local";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { PageViewTracker } from "@/components/telemetry/PageViewTracker";
 import { BRAND_META } from "@/data/guidelines";
+
+const UMAMI_WEBSITE_ID =
+  process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID || "7fc2d78f-1f2d-4f04-8056-1205cfc60518";
 
 const fredoka = localFont({
   src: "./fonts/Fredoka-Variable.woff2",
@@ -75,12 +78,17 @@ export default function RootLayout({
         >
           Langsung ke konten utama
         </a>
-        <PageViewTracker />
         <Navbar />
         <main id="konten-utama" className="flex-1">
           {children}
         </main>
         <Footer />
+        <Script
+          defer
+          src="https://cloud.umami.is/script.js"
+          data-website-id={UMAMI_WEBSITE_ID}
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

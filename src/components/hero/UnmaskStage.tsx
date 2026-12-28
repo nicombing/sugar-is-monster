@@ -6,7 +6,7 @@ import { MagnifyingGlass, Eye, EyeSlash, Sparkle, Warning, ArrowRight } from "@p
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { SUGAR_MONSTERS } from "@/data/monsters";
-import { trackWebEvent } from "@/lib/mission-control/track-client";
+import { trackUmamiEvent } from "@/lib/analytics";
 
 gsap.registerPlugin(useGSAP);
 
@@ -190,10 +190,9 @@ export function UnmaskStage() {
             const next = !unmasked;
             setUnmasked(next);
             if (next) {
-              trackWebEvent({
-                event_name: "hero_unmask",
-                monster_slug: monster.slug,
-                meta: { monsterName: monster.monsterName },
+              trackUmamiEvent("hero_unmask", {
+                monster: monster.slug,
+                monsterName: monster.monsterName,
               });
             }
           }}
