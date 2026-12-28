@@ -147,6 +147,28 @@ create policy "Authenticated manage comment_inbox" on public.comment_inbox
 create policy "Authenticated manage alert_events" on public.alert_events
   for all to authenticated using (true) with check (true);
 
+-- Explicit role grants (required on Supabase Postgres 17 with sb_secret / sb_publishable keys)
+grant usage on schema public to anon, authenticated, service_role;
+grant all privileges on table
+  public.platform_connections,
+  public.platform_snapshots,
+  public.content_metrics,
+  public.web_events,
+  public.comment_inbox,
+  public.alert_events
+to service_role;
+grant all privileges on all sequences in schema public to service_role;
+grant select on table
+  public.platform_connections,
+  public.platform_snapshots,
+  public.content_metrics,
+  public.web_events
+to authenticated;
+grant select, insert, update, delete on table
+  public.comment_inbox,
+  public.alert_events
+to authenticated;
+
 -- Enable Supabase Realtime publications for instant WebSocket updates
 alter publication supabase_realtime add table public.web_events;
 alter publication supabase_realtime add table public.platform_snapshots;
