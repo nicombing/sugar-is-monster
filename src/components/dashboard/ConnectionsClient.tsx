@@ -90,19 +90,19 @@ export function ConnectionsClient({
   };
 
   return (
-    <div className="sim-dark-surface min-h-screen bg-[#1E0D1F] py-8 text-canvas-cream">
+    <div className="min-h-screen bg-[#FAF8F6] py-8 text-[#2D182E]">
       <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <Link
               href="/dashboard"
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-mint-glow hover:underline"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#4B264D] hover:underline"
             >
-              <ArrowLeft size={15} weight="bold" aria-hidden="true" />
+              <ArrowLeft size={14} weight="bold" aria-hidden="true" />
               <span>Kembali ke Mission Control</span>
             </Link>
-            <h1 className="mt-1.5 flex items-center gap-2 font-display text-3xl font-bold text-canvas-cream">
-              <PlugsConnected size={28} weight="duotone" aria-hidden="true" className="text-mint-glow" />
+            <h1 className="mt-1.5 flex items-center gap-2 font-display text-2xl font-bold text-[#2D182E] sm:text-3xl">
+              <PlugsConnected size={26} weight="duotone" aria-hidden="true" className="text-[#4B264D]" />
               <span>Koneksi API &amp; Kuota Platform</span>
             </h1>
           </div>
@@ -111,9 +111,9 @@ export function ConnectionsClient({
             type="button"
             onClick={handleTestTelemetry}
             disabled={busy}
-            className="inline-flex cursor-pointer items-center gap-2 rounded-xl border-2 border-canvas-cream bg-mint-glow px-4 py-2.5 font-display text-xs font-bold text-plum-ink"
+            className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-[#311832] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#4B264D]"
           >
-            <PaperPlaneTilt size={16} weight="bold" aria-hidden="true" />
+            <PaperPlaneTilt size={15} weight="bold" aria-hidden="true" />
             <span>Kirim Event Uji Website</span>
           </button>
         </div>
@@ -122,9 +122,9 @@ export function ConnectionsClient({
           <div
             role="status"
             aria-atomic="true"
-            className="flex items-center gap-2 rounded-2xl border-2 border-mint-glow bg-mint-glow/20 px-4 py-3 text-sm font-bold text-mint-glow"
+            className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-900"
           >
-            <CheckCircle size={20} weight="bold" aria-hidden="true" />
+            <CheckCircle size={18} weight="fill" aria-hidden="true" className="text-emerald-600" />
             <span>{feedback}</span>
           </div>
         )}
@@ -132,29 +132,28 @@ export function ConnectionsClient({
         {error && (
           <div
             role="alert"
-            className="flex items-center gap-2 rounded-2xl border-2 border-wrapper-coral bg-wrapper-coral-dark px-4 py-3 text-sm font-bold text-canvas-cream"
+            className="flex items-center gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-semibold text-rose-900"
           >
-            <WarningCircle size={20} weight="bold" aria-hidden="true" />
+            <WarningCircle size={18} weight="bold" aria-hidden="true" className="text-rose-600" />
             <span>{error}</span>
           </div>
         )}
 
-        {/* Supabase Storage Status */}
-        <section className="rounded-[20px] border-2 border-monster-plum bg-[#3B1E3E] p-5">
+        <section className="rounded-2xl border border-[#E6DFE5] bg-white p-5 shadow-xs">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h2 className="font-display text-lg font-bold text-canvas-cream">
+              <h2 className="font-display text-lg font-bold text-[#2D182E]">
                 Supabase Postgres + Realtime + Auth
               </h2>
-              <p className="text-xs text-sugar-cream/80">
-                Jalankan migrasi <code className="rounded bg-plum-ink px-1.5 py-0.5">supabase/migrations/0001_mission_control.sql</code> dan isi variabel di Vercel / <code className="rounded bg-plum-ink px-1.5 py-0.5">.env.local</code>.
+              <p className="text-xs text-[#6A5A6C]">
+                Jalankan migrasi <code className="rounded bg-[#FAF8F6] px-1.5 py-0.5 text-[#2D182E]">supabase/migrations/0001_mission_control.sql</code> dan isi variabel di Vercel / <code className="rounded bg-[#FAF8F6] px-1.5 py-0.5 text-[#2D182E]">.env.local</code>.
               </p>
             </div>
             <span
-              className={`rounded-full border px-3 py-1 text-xs font-bold ${
+              className={`rounded-full border px-3 py-1 text-xs font-semibold ${
                 supabaseConfigured
-                  ? "border-mint-glow bg-mint-glow/20 text-mint-glow"
-                  : "border-caramel-drip bg-caramel-drip/20 text-caramel-drip"
+                  ? "border-emerald-200 bg-emerald-50 text-emerald-800"
+                  : "border-amber-200 bg-amber-50 text-amber-800"
               }`}
             >
               {supabaseConfigured ? "Supabase Terhubung" : "Belum Dikonfigurasi (Mode Memori Lokal)"}
@@ -162,7 +161,6 @@ export function ConnectionsClient({
           </div>
         </section>
 
-        {/* 4 Platform Connector Cards */}
         <section className="grid gap-4 sm:grid-cols-2">
           {connections.map((conn) => {
             const quotaPct = Math.min(
@@ -172,18 +170,18 @@ export function ConnectionsClient({
             return (
               <article
                 key={conn.platform}
-                className="rounded-[20px] border-2 border-monster-plum bg-plum-ink p-5"
+                className="rounded-2xl border border-[#E6DFE5] bg-white p-5 shadow-xs"
               >
                 <div className="flex items-start justify-between gap-2">
                   <div>
-                    <h3 className="font-display text-lg font-bold text-canvas-cream">{conn.label}</h3>
-                    <p className="text-xs font-semibold text-sugar-cream/75">{conn.account_handle}</p>
+                    <h3 className="font-display text-base font-bold text-[#2D182E]">{conn.label}</h3>
+                    <p className="text-xs text-[#6A5A6C]">{conn.account_handle}</p>
                   </div>
                   <span
-                    className={`rounded-full border px-2.5 py-0.5 text-[11px] font-bold ${
+                    className={`rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${
                       conn.status === "live" || conn.status === "connected"
-                        ? "border-mint-glow bg-mint-glow/20 text-mint-glow"
-                        : "border-caramel-drip/70 bg-caramel-drip/15 text-caramel-drip"
+                        ? "border-emerald-200 bg-emerald-50 text-emerald-800"
+                        : "border-amber-200 bg-amber-50 text-amber-800"
                     }`}
                   >
                     {conn.freshness_label}
@@ -191,52 +189,51 @@ export function ConnectionsClient({
                 </div>
 
                 <div className="mt-4 space-y-1.5 text-xs">
-                  <div className="flex justify-between text-sugar-cream/85">
+                  <div className="flex justify-between text-[#5B4C5D]">
                     <span>Kuota API Harian</span>
-                    <span className="tabular-nums font-bold">
+                    <span className="tabular-nums font-semibold text-[#2D182E]">
                       {conn.quota_used_today.toLocaleString("id-ID")} /{" "}
                       {conn.quota_daily_limit.toLocaleString("id-ID")}
                     </span>
                   </div>
-                  <div className="h-2.5 w-full overflow-hidden rounded-full bg-[#1E0D1F]">
+                  <div className="h-2 w-full overflow-hidden rounded-full bg-[#EFEAEF]">
                     <div
-                      className="h-full rounded-full bg-mint-glow"
+                      className="h-full rounded-full bg-[#4B264D]"
                       style={{ width: `${Math.max(4, quotaPct)}%` }}
                     />
                   </div>
                 </div>
 
-                <p className="mt-3 text-[11px] text-sugar-cream/75">
+                <p className="mt-3 text-[11px] text-[#6A5A6C]">
                   Env server:{" "}
-                  <strong className={conn.env_ready ? "text-mint-glow" : "text-caramel-drip"}>
+                  <strong className={conn.env_ready ? "text-emerald-700" : "text-amber-700"}>
                     {conn.env_ready ? "Siap (Kunci terdeteksi)" : "Menunggu kunci di .env / Vercel"}
                   </strong>
                 </p>
                 {conn.last_error && (
-                  <p className="mt-1 text-[11px] font-semibold text-wrapper-coral">{conn.last_error}</p>
+                  <p className="mt-1 text-[11px] font-semibold text-rose-700">{conn.last_error}</p>
                 )}
               </article>
             );
           })}
         </section>
 
-        {/* Manual Snapshot Fallback Form (Ideal while awaiting Meta/TikTok App Review) */}
-        <section className="rounded-[20px] border-2 border-monster-plum bg-[#3B1E3E] p-5 sm:p-6">
-          <h2 className="font-display text-xl font-bold text-canvas-cream">
+        <section className="rounded-2xl border border-[#E6DFE5] bg-white p-5 shadow-xs sm:p-6">
+          <h2 className="font-display text-lg font-bold text-[#2D182E]">
             Input Snapshot Manual (Fallback TikTok / Instagram / YouTube)
           </h2>
-          <p className="mt-1 text-xs text-sugar-cream/80">
-            Sembari menunggu persetujuan OAuth Meta Graph atau TikTok Display API, Anda bisa mencatat
-            angka terbaru secara instan agar dashboard tetap mencerminkan kondisi real.
+          <p className="mt-1 text-xs text-[#6A5A6C]">
+            Sembari menunggu persetujuan OAuth Meta Graph atau TikTok Display API, catat angka
+            terbaru di sini agar Mission Control tetap akurat.
           </p>
 
           <form onSubmit={handleSaveSnapshot} className="mt-4 grid gap-4 sm:grid-cols-3">
-            <label className="block text-xs font-bold text-sugar-cream">
+            <label className="block text-xs font-semibold text-[#4A3B4C]">
               <span>Platform</span>
               <select
                 value={platform}
                 onChange={(e) => setPlatform(e.target.value as "youtube" | "instagram" | "tiktok")}
-                className="mt-1.5 w-full rounded-xl border-2 border-monster-plum bg-plum-ink px-3 py-2 text-sm font-semibold text-canvas-cream"
+                className="mt-1.5 w-full rounded-xl border border-[#DDD4DC] bg-[#FAF8F6] px-3 py-2 text-sm font-medium text-[#2D182E]"
               >
                 <option value="youtube">YouTube (@sugarismonster)</option>
                 <option value="instagram">Instagram (@sugarismonster)</option>
@@ -244,58 +241,58 @@ export function ConnectionsClient({
               </select>
             </label>
 
-            <label className="block text-xs font-bold text-sugar-cream">
+            <label className="block text-xs font-semibold text-[#4A3B4C]">
               <span>Pengikut / Subscriber</span>
               <input
                 type="number"
                 min={0}
                 value={followers}
                 onChange={(e) => setFollowers(e.target.value)}
-                className="mt-1.5 w-full rounded-xl border-2 border-monster-plum bg-plum-ink px-3 py-2 text-sm font-semibold tabular-nums text-canvas-cream"
+                className="mt-1.5 w-full rounded-xl border border-[#DDD4DC] bg-[#FAF8F6] px-3 py-2 text-sm font-medium tabular-nums text-[#2D182E]"
               />
             </label>
 
-            <label className="block text-xs font-bold text-sugar-cream">
+            <label className="block text-xs font-semibold text-[#4A3B4C]">
               <span>Total Views / Reach</span>
               <input
                 type="number"
                 min={0}
                 value={totalViews}
                 onChange={(e) => setTotalViews(e.target.value)}
-                className="mt-1.5 w-full rounded-xl border-2 border-monster-plum bg-plum-ink px-3 py-2 text-sm font-semibold tabular-nums text-canvas-cream"
+                className="mt-1.5 w-full rounded-xl border border-[#DDD4DC] bg-[#FAF8F6] px-3 py-2 text-sm font-medium tabular-nums text-[#2D182E]"
               />
             </label>
 
-            <label className="block text-xs font-bold text-sugar-cream">
+            <label className="block text-xs font-semibold text-[#4A3B4C]">
               <span>Total Likes</span>
               <input
                 type="number"
                 min={0}
                 value={totalLikes}
                 onChange={(e) => setTotalLikes(e.target.value)}
-                className="mt-1.5 w-full rounded-xl border-2 border-monster-plum bg-plum-ink px-3 py-2 text-sm font-semibold tabular-nums text-canvas-cream"
+                className="mt-1.5 w-full rounded-xl border border-[#DDD4DC] bg-[#FAF8F6] px-3 py-2 text-sm font-medium tabular-nums text-[#2D182E]"
               />
             </label>
 
-            <label className="block text-xs font-bold text-sugar-cream">
+            <label className="block text-xs font-semibold text-[#4A3B4C]">
               <span>Total Komentar</span>
               <input
                 type="number"
                 min={0}
                 value={totalComments}
                 onChange={(e) => setTotalComments(e.target.value)}
-                className="mt-1.5 w-full rounded-xl border-2 border-monster-plum bg-plum-ink px-3 py-2 text-sm font-semibold tabular-nums text-canvas-cream"
+                className="mt-1.5 w-full rounded-xl border border-[#DDD4DC] bg-[#FAF8F6] px-3 py-2 text-sm font-medium tabular-nums text-[#2D182E]"
               />
             </label>
 
-            <label className="block text-xs font-bold text-sugar-cream">
+            <label className="block text-xs font-semibold text-[#4A3B4C]">
               <span>Total Shares</span>
               <input
                 type="number"
                 min={0}
                 value={totalShares}
                 onChange={(e) => setTotalShares(e.target.value)}
-                className="mt-1.5 w-full rounded-xl border-2 border-monster-plum bg-plum-ink px-3 py-2 text-sm font-semibold tabular-nums text-canvas-cream"
+                className="mt-1.5 w-full rounded-xl border border-[#DDD4DC] bg-[#FAF8F6] px-3 py-2 text-sm font-medium tabular-nums text-[#2D182E]"
               />
             </label>
 
@@ -303,9 +300,9 @@ export function ConnectionsClient({
               <button
                 type="submit"
                 disabled={busy}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-xl border-2 border-canvas-cream bg-mint-glow px-5 py-2.5 font-display text-sm font-bold text-plum-ink disabled:opacity-60"
+                className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-[#311832] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#4B264D] disabled:opacity-60"
               >
-                <FloppyDisk size={18} weight="bold" aria-hidden="true" />
+                <FloppyDisk size={17} weight="bold" aria-hidden="true" />
                 <span>Simpan Snapshot ke Mission Control</span>
               </button>
             </div>

@@ -21,58 +21,55 @@ import { TactileLink } from "@/components/ui/TactileButton";
 export default function HomePage() {
   return (
     <>
-      {/* ACT 1 -> ACT 2 HERO: Storytelling Split + Interactive Unmask Stage */}
-      <section className="sim-dots-cream relative overflow-hidden bg-canvas-cream py-10 sm:py-14 lg:py-20">
+      {/* ACT 1 -> ACT 2 HERO: Calm Warm Canvas so Monster Art Pops */}
+      <section className="relative overflow-hidden bg-[#FAF8F6] py-10 sm:py-14 lg:py-20">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12">
           {/* Left Story Hook */}
           <div className="space-y-6 lg:col-span-6">
-            <div className="inline-flex flex-wrap items-center gap-2 rounded-full border-[3px] border-plum-ink bg-sugar-cream px-4 py-1.5 shadow-[0_3px_0_#311832]">
-              <Sparkle size={16} weight="fill" aria-hidden="true" className="text-wrapper-coral-dark" />
-              <span className="font-display text-xs font-bold uppercase tracking-wide text-plum-ink sm:text-sm">
+            <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-[#E6DFE5] bg-white px-3.5 py-1.5 shadow-xs">
+              <Sparkle size={15} weight="fill" aria-hidden="true" className="text-wrapper-coral-dark" />
+              <span className="font-display text-xs font-bold uppercase tracking-wide text-[#5B4C5D]">
                 {BRAND_META.handle} · Gerakan Edukasi Gula Indonesia
               </span>
             </div>
 
-            <h1 className="font-display text-4xl font-bold leading-[1.08] tracking-tight text-plum-ink sm:text-5xl lg:text-6xl">
+            <h1 className="font-display text-4xl font-bold leading-[1.1] tracking-tight text-plum-ink sm:text-5xl lg:text-6xl">
               Manis di Luar,{" "}
-              <span className="inline-block rounded-2xl border-[3px] border-plum-ink bg-candy-blush px-3 py-0.5 text-plum-ink shadow-[0_4px_0_#311832]">
-                Monster
-              </span>{" "}
-              di Dalam.
+              <span className="text-wrapper-coral-dark">Monster</span> di Dalam.
             </h1>
 
-            <p className="max-w-xl text-base font-medium leading-relaxed text-plum-ink/85 sm:text-lg">
-              Bongkar <strong className="font-extrabold text-plum-ink">gula tambahan tersembunyi</strong> di
+            <p className="max-w-xl text-base font-medium leading-relaxed text-[#5B4C5D] sm:text-lg">
+              Bongkar <strong className="font-bold text-plum-ink">gula tambahan tersembunyi</strong> di
               balik es teh jumbo, boba, sampai kopi susu — lewat cerita animasi monster seru yang bikin{" "}
-              <strong className="font-extrabold text-plum-ink">orang tua tenang</strong> dan{" "}
-              <strong className="font-extrabold text-plum-ink">anak langsung ingat</strong>.
+              <strong className="font-bold text-plum-ink">orang tua tenang</strong> dan{" "}
+              <strong className="font-bold text-plum-ink">anak langsung ingat</strong>.
             </p>
 
             {/* Primary & Secondary CTAs */}
-            <div className="flex flex-wrap items-center gap-3.5 pt-1">
+            <div className="flex flex-wrap items-center gap-3 pt-1">
               <TactileLink href="/#cek-gula" variant="coral" size="lg">
-                <MagnifyingGlass size={20} weight="bold" aria-hidden="true" />
+                <MagnifyingGlass size={19} weight="bold" aria-hidden="true" />
                 <span>Cek Gula Minumanmu</span>
               </TactileLink>
-              <TactileLink href={BRAND_META.youtubeUrl} variant="plum" size="lg" external>
-                <YoutubeLogo size={22} weight="fill" aria-hidden="true" />
+              <TactileLink href={BRAND_META.youtubeUrl} variant="cream" size="lg" external>
+                <YoutubeLogo size={20} weight="fill" aria-hidden="true" className="text-wrapper-coral-dark" />
                 <span>Tonton Shorts YouTube</span>
               </TactileLink>
             </div>
 
-            {/* Credibility Strip */}
+            {/* Calm Credibility Strip */}
             <div className="grid grid-cols-1 gap-2.5 pt-2 sm:grid-cols-3">
-              <div className="rounded-2xl border-2 border-plum-ink/20 bg-sugar-cream/70 px-3.5 py-2.5">
+              <div className="rounded-xl border border-[#E6DFE5] bg-white px-3.5 py-2.5">
                 <p className="font-display text-sm font-bold text-plum-ink">Acuan Resmi</p>
-                <p className="text-xs font-semibold text-plum-ink/80">Kemenkes RI &amp; WHO</p>
+                <p className="text-xs text-[#6A5A6C]">Kemenkes RI &amp; WHO</p>
               </div>
-              <div className="rounded-2xl border-2 border-plum-ink/20 bg-mint-glow/30 px-3.5 py-2.5">
+              <div className="rounded-xl border border-[#E6DFE5] bg-white px-3.5 py-2.5">
                 <p className="font-display text-sm font-bold text-plum-ink">Tanpa Rasa Bersalah</p>
-                <p className="text-xs font-semibold text-plum-ink/80">Fokus tukar pintar</p>
+                <p className="text-xs text-[#6A5A6C]">Fokus tukar pintar</p>
               </div>
-              <div className="rounded-2xl border-2 border-plum-ink/20 bg-candy-blush/35 px-3.5 py-2.5">
+              <div className="rounded-xl border border-[#E6DFE5] bg-white px-3.5 py-2.5">
                 <p className="font-display text-sm font-bold text-plum-ink">Ramah Anak 6–13</p>
-                <p className="text-xs font-semibold text-plum-ink/80">100% dunia monster lucu</p>
+                <p className="text-xs text-[#6A5A6C]">100% dunia monster lucu</p>
               </div>
             </div>
           </div>
@@ -88,11 +85,11 @@ export default function HomePage() {
       <SugarVisualizer />
 
       {/* CHAPTER 3: Monster Dex (4 Launch Villains Bento Grid) */}
-      <section id="daftar-monster" aria-labelledby="monster-dex-heading" className="bg-canvas-cream py-16 sm:py-20">
+      <section id="daftar-monster" aria-labelledby="monster-dex-heading" className="bg-[#FAF8F6] py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-2xl">
-              <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-plum-ink bg-candy-blush/60 px-3.5 py-1 font-display text-xs font-bold uppercase tracking-wide text-plum-ink">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E6DFE5] bg-white px-3.5 py-1 font-display text-xs font-bold uppercase tracking-wide text-[#5B4C5D]">
                 Arsip Monster Minuman · Gelombang 1
               </span>
               <h2
@@ -123,12 +120,12 @@ export default function HomePage() {
       {/* CHAPTER 4: Flagship YouTube Shorts Hub */}
       <section
         aria-labelledby="shorts-hub-heading"
-        className="border-t-[3px] border-plum-ink bg-sugar-cream/55 py-16 sm:py-20"
+        className="border-t border-[#E6DFE5] bg-white py-16 sm:py-20"
       >
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-2xl">
-              <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-plum-ink bg-canvas-cream px-3.5 py-1 font-display text-xs font-bold uppercase tracking-wide text-plum-ink">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E6DFE5] bg-[#FAF8F6] px-3.5 py-1 font-display text-xs font-bold uppercase tracking-wide text-[#5B4C5D]">
                 <YoutubeLogo size={15} weight="fill" aria-hidden="true" className="text-wrapper-coral-dark" />
                 <span>YouTube Shorts · Nonton Bareng Anak</span>
               </span>
@@ -163,11 +160,11 @@ export default function HomePage() {
       </section>
 
       {/* CHAPTER 5 (ACT 3): Zero-Guilt Parent Trust & Empowerment Strip */}
-      <section aria-labelledby="parent-trust-heading" className="bg-canvas-cream py-16 sm:py-20">
+      <section aria-labelledby="parent-trust-heading" className="border-t border-[#E6DFE5] bg-[#FAF8F6] py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mx-auto max-w-3xl text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-plum-ink bg-mint-glow px-3.5 py-1 font-display text-xs font-bold uppercase tracking-wide text-plum-ink">
-              <CheckCircle size={15} weight="bold" aria-hidden="true" />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3.5 py-1 font-display text-xs font-bold uppercase tracking-wide text-emerald-900">
+              <CheckCircle size={15} weight="bold" aria-hidden="true" className="text-emerald-700" />
               <span>Untuk Ayah &amp; Bunda</span>
             </span>
             <h2
@@ -176,60 +173,60 @@ export default function HomePage() {
             >
               Buka Mata Tanpa Menghakimi
             </h2>
-            <p className="mt-2.5 text-base font-medium text-plum-ink/85">
+            <p className="mt-2.5 text-base font-medium text-[#5B4C5D]">
               Tenang, Ayah/Bunda — monster gula memang jago menyamar. Misi kami bukan melarang semua yang
               manis, tapi menemani keluarga memilih lebih sadar.
             </p>
           </div>
 
           <div className="mt-10 grid gap-6 md:grid-cols-3">
-            <article className="sim-card bg-sugar-cream/55 p-6">
-              <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border-[3px] border-plum-ink bg-mint-glow text-plum-ink">
-                <ShieldCheck size={26} weight="bold" aria-hidden="true" />
+            <article className="sim-card bg-white p-6">
+              <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200">
+                <ShieldCheck size={24} weight="bold" aria-hidden="true" />
               </span>
               <h3 className="mt-4 font-display text-xl font-bold text-plum-ink">
                 Berbasis Kemenkes RI &amp; WHO
               </h3>
-              <p className="mt-2 text-sm font-medium leading-relaxed text-plum-ink/85">
+              <p className="mt-2 text-sm leading-relaxed text-[#5B4C5D]">
                 Mengacu pada Permenkes No. 30/2013 (G4-G1-L5) dan batas gula tambahan anak WHO, diterjemahkan
-                ke satuan <strong>sendok teh (sdt)</strong> yang gampang dibayangkan, dengan kebiasaan
+                ke satuan <strong className="text-plum-ink">sendok teh (sdt)</strong> yang gampang dibayangkan, dengan kebiasaan
                 tinjauan Ahli Gizi.
               </p>
             </article>
 
-            <article className="sim-card bg-candy-blush/30 p-6">
-              <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border-[3px] border-plum-ink bg-caramel-drip text-plum-ink">
-                <Heart size={26} weight="bold" aria-hidden="true" />
+            <article className="sim-card bg-white p-6">
+              <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-amber-50 text-amber-800 border border-amber-200">
+                <Heart size={24} weight="bold" aria-hidden="true" />
               </span>
               <h3 className="mt-4 font-display text-xl font-bold text-plum-ink">
                 Buah Utuh Bukan Monster!
               </h3>
-              <p className="mt-2 text-sm font-medium leading-relaxed text-plum-ink/85">
-                Beda sama buah utuh — yang kita bongkar adalah <strong>gula tambahan tersembunyi</strong>{" "}
+              <p className="mt-2 text-sm leading-relaxed text-[#5B4C5D]">
+                Beda sama buah utuh — yang kita bongkar adalah <strong className="text-plum-ink">gula tambahan tersembunyi</strong>{" "}
                 (sirup, gula pasir, kental manis) pada minuman jajanan. Buah segar kaya serat justru jadi
                 teman baik anak.
               </p>
             </article>
 
-            <article className="sim-card bg-mint-glow/25 p-6">
-              <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border-[3px] border-plum-ink bg-sugar-cream text-plum-ink">
-                <ChatCenteredText size={26} weight="bold" aria-hidden="true" />
+            <article className="sim-card bg-white p-6">
+              <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#F3EDF2] text-[#4B264D] border border-[#E6DFE5]">
+                <ChatCenteredText size={24} weight="bold" aria-hidden="true" />
               </span>
               <h3 className="mt-4 font-display text-xl font-bold text-plum-ink">
                 Skrip Ngobrol Santai Sama Anak
               </h3>
-              <p className="mt-2 text-sm font-medium leading-relaxed text-plum-ink/85">
+              <p className="mt-2 text-sm leading-relaxed text-[#5B4C5D]">
                 Jadikan nama monster (<em>&ldquo;Eh, itu Si Jumbo!&rdquo;</em>) sebagai kode seru saat jajan,
-                agar anak merasa berdaya memilih <strong>tawar</strong> atau <strong>less sugar</strong>{" "}
+                agar anak merasa berdaya memilih <strong className="text-plum-ink">tawar</strong> atau <strong className="text-plum-ink">less sugar</strong>{" "}
                 tanpa merasa diceramahi.
               </p>
             </article>
           </div>
 
           <div className="mt-8 text-center">
-            <TactileLink href="/panduan-orang-tua" variant="mint" size="md">
+            <TactileLink href="/panduan-orang-tua" variant="cream" size="md">
               <span>Buka Panduan Lengkap Orang Tua</span>
-              <ArrowRight size={18} weight="bold" aria-hidden="true" />
+              <ArrowRight size={17} weight="bold" aria-hidden="true" />
             </TactileLink>
           </div>
         </div>

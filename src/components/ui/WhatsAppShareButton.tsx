@@ -49,7 +49,7 @@ export function WhatsAppShareButton({
             meta: { method: "whatsapp_link" },
           })
         }
-        className="sim-tactile-sm inline-flex items-center gap-2 rounded-2xl border-[3px] border-plum-ink bg-mint-glow px-4 py-2.5 font-display text-sm font-bold text-plum-ink shadow-[0_4px_0_#311832]"
+        className="sim-tactile-sm inline-flex items-center gap-2 rounded-xl border border-emerald-700 bg-emerald-700 px-4 py-2.5 font-display text-sm font-bold text-white hover:bg-emerald-800"
       >
         <ShareNetwork size={18} weight="bold" aria-hidden="true" />
         <span>{label}</span>
@@ -57,7 +57,7 @@ export function WhatsAppShareButton({
       <button
         type="button"
         onClick={handleCopyFallback}
-        className="sim-tactile-sm inline-flex cursor-pointer items-center gap-1.5 rounded-2xl border-[3px] border-plum-ink bg-canvas-cream px-3.5 py-2.5 text-xs font-bold text-plum-ink shadow-[0_3px_0_#311832]"
+        className="sim-tactile-sm inline-flex cursor-pointer items-center gap-1.5 rounded-xl border border-[#DDD4DC] bg-white px-3.5 py-2.5 text-xs font-semibold text-plum-ink hover:bg-[#FAF8F6]"
       >
         {copied ? (
           <>

@@ -57,10 +57,10 @@ export function UnmaskStage() {
   return (
     <div
       ref={stageRef}
-      className={`sim-card relative overflow-hidden p-4 sm:p-6 transition-colors duration-300 ${
+      className={`sim-card relative overflow-hidden p-4 sm:p-5 transition-colors duration-300 ${
         unmasked
           ? "sim-dark-surface bg-plum-ink text-canvas-cream"
-          : "bg-sugar-cream text-plum-ink"
+          : "bg-white text-plum-ink"
       }`}
     >
       {/* Top Status Strip */}
@@ -142,10 +142,10 @@ export function UnmaskStage() {
         {/* Floating Sugar Counter Badge */}
         <div
           ref={badgeRef}
-          className={`absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 rounded-2xl border-[3px] px-3.5 py-2.5 ${
+          className={`absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 ${
             unmasked
-              ? "border-canvas-cream bg-wrapper-coral text-canvas-cream shadow-[0_4px_0_#1a0a1b]"
-              : "border-plum-ink bg-canvas-cream/95 text-plum-ink shadow-[0_4px_0_#311832]"
+              ? "border-rose-300/40 bg-wrapper-coral-dark text-white"
+              : "border-[#E6DFE5] bg-white/95 text-plum-ink backdrop-blur-xs"
           }`}
         >
           <div>
@@ -249,14 +249,14 @@ export function UnmaskStage() {
                 role="tab"
                 aria-selected={active}
                 onClick={() => setSelectedIndex(idx)}
-                className={`cursor-pointer rounded-xl border-2 px-2.5 py-2 text-left text-xs font-bold transition ${
+                className={`cursor-pointer rounded-xl border px-2.5 py-2 text-left text-xs font-semibold transition ${
                   active
                     ? unmasked
                       ? "border-mint-glow bg-mint-glow text-plum-ink"
-                      : "border-plum-ink bg-caramel-drip text-plum-ink"
+                      : "border-plum-ink bg-plum-ink text-white"
                     : unmasked
                       ? "border-monster-plum bg-monster-plum/40 text-canvas-cream hover:border-canvas-cream/50"
-                      : "border-plum-ink/25 bg-canvas-cream text-plum-ink hover:border-plum-ink"
+                      : "border-[#E6DFE5] bg-[#FAF8F6] text-plum-ink hover:border-[#B8A8B9]"
                 }`}
               >
                 <span className="block font-display text-xs font-bold">{item.monsterName}</span>

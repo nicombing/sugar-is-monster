@@ -17,20 +17,20 @@
 }
 
 :root {
-  --sim-header-offset: 88px;
+  --sim-header-offset: 84px;
 }
 
 html {
   scroll-behavior: smooth;
   scroll-padding-top: var(--sim-header-offset);
-  background-color: var(--sim-canvas-cream);
+  background-color: #faf8f6;
   color: var(--sim-plum-ink);
   overflow-x: clip;
 }
 
 body {
   font-family: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-  background-color: var(--sim-canvas-cream);
+  background-color: #faf8f6;
   color: var(--sim-plum-ink);
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
@@ -44,102 +44,102 @@ h4,
   font-family: var(--font-fredoka), "Fredoka", system-ui, -apple-system, sans-serif;
 }
 
-/* Tactile Cartoon Sticker Surfaces (Brand Guidelines v1.0) */
+/* Calm, Refined Card Surfaces (Let Monster Art & Logo Be the Color Focal Point) */
 .sim-card {
-  border: var(--sim-border-cartoon);
-  border-radius: var(--sim-radius-lg);
-  box-shadow: var(--sim-shadow-cartoon);
+  border: 1.5px solid rgba(49, 24, 50, 0.14);
+  border-radius: 22px;
+  box-shadow: 0 4px 18px rgba(49, 24, 50, 0.05);
 }
 
 .sim-card-md {
-  border: var(--sim-border-cartoon);
-  border-radius: var(--sim-radius-md);
-  box-shadow: 0 4px 0 var(--sim-plum-ink);
+  border: 1.5px solid rgba(49, 24, 50, 0.14);
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(49, 24, 50, 0.04);
 }
 
 .sim-card-dark {
-  border: 3px solid var(--sim-monster-plum);
-  border-radius: var(--sim-radius-lg);
-  box-shadow: 0 6px 0 #1c0c1d;
+  border: 1.5px solid rgba(254, 253, 249, 0.14);
+  border-radius: 22px;
+  box-shadow: 0 8px 24px rgba(24, 10, 26, 0.25);
 }
 
+/* Subtle Tactile Press Feedback (Reserved for Interactive Buttons) */
 .sim-tactile {
-  transition: transform 160ms cubic-bezier(0.34, 1.56, 0.64, 1),
-    box-shadow 160ms ease,
-    background-color 160ms ease,
-    color 160ms ease;
+  transition: transform 150ms ease,
+    box-shadow 150ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease;
 }
 
 .sim-tactile:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 0 var(--sim-plum-ink);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 0 rgba(49, 24, 50, 0.85);
 }
 
 .sim-tactile:active {
-  transform: translateY(4px) scale(0.985);
-  box-shadow: 0 2px 0 var(--sim-plum-ink);
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 rgba(49, 24, 50, 0.85);
 }
 
 .sim-tactile-sm {
-  transition: transform 150ms cubic-bezier(0.34, 1.56, 0.64, 1),
-    box-shadow 150ms ease,
-    background-color 150ms ease;
+  transition: transform 140ms ease,
+    box-shadow 140ms ease,
+    background-color 140ms ease,
+    border-color 140ms ease;
 }
 
 .sim-tactile-sm:hover {
   transform: translateY(-1px);
-  box-shadow: 0 5px 0 var(--sim-plum-ink);
 }
 
 .sim-tactile-sm:active {
-  transform: translateY(3px) scale(0.98);
-  box-shadow: 0 1px 0 var(--sim-plum-ink);
+  transform: translateY(1px);
 }
 
-/* Accessible Diagonal Stripe Pattern for Overload Bars (never color alone) */
+/* Accessible Pattern Fills for Comparison Bars (never color alone) */
 .sim-stripe-danger {
   background-image: repeating-linear-gradient(
     -45deg,
-    var(--sim-wrapper-coral),
-    var(--sim-wrapper-coral) 10px,
-    var(--sim-wrapper-coral-dark) 10px,
-    var(--sim-wrapper-coral-dark) 20px
+    #d6454d,
+    #d6454d 10px,
+    #b93840 10px,
+    #b93840 20px
   );
 }
 
 .sim-stripe-safe {
   background-image: repeating-linear-gradient(
     -45deg,
-    var(--sim-mint-glow),
-    var(--sim-mint-glow) 10px,
-    #66b385 10px,
-    #66b385 20px
+    #2e9b63,
+    #2e9b63 10px,
+    #238050 10px,
+    #238050 20px
   );
 }
 
-/* Subtle Candy Dot Background Pattern */
+/* Very Subtle Dot Texture */
 .sim-dots-cream {
-  background-image: radial-gradient(rgba(49, 24, 50, 0.08) 1.5px, transparent 1.5px);
-  background-size: 22px 22px;
-}
-
-.sim-dots-dark {
-  background-image: radial-gradient(rgba(252, 235, 209, 0.1) 1.5px, transparent 1.5px);
+  background-image: radial-gradient(rgba(49, 24, 50, 0.04) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
-/* Accessible Keyboard Focus Rings (WCAG 2.2 AA Focus Not Obscured + Focus Appearance) */
+.sim-dots-dark {
+  background-image: radial-gradient(rgba(254, 253, 249, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Accessible Keyboard Focus Rings (WCAG 2.2 AA) */
 :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
-  outline: 3px solid var(--sim-plum-ink);
-  outline-offset: 3px;
+  outline: 2.5px solid var(--sim-plum-ink);
+  outline-offset: 2px;
 }
 
 .sim-dark-surface :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
-  outline: 3px solid var(--sim-mint-glow);
-  outline-offset: 3px;
+  outline: 2.5px solid var(--sim-mint-glow);
+  outline-offset: 2px;
 }
 
-/* Respect Reduced Motion Globally */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

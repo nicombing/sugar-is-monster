@@ -46,32 +46,32 @@ export function LoginClient({ supabaseEnabled, passcodeEnabled }: LoginClientPro
   };
 
   return (
-    <div className="sim-dark-surface flex min-h-[75vh] items-center justify-center bg-[#1E0D1F] px-4 py-12 text-canvas-cream">
-      <div className="w-full max-w-md rounded-[24px] border-2 border-monster-plum bg-[#3B1E3E] p-6 shadow-[0_6px_0_#140815] sm:p-8">
+    <div className="flex min-h-[75vh] items-center justify-center bg-[#FAF8F6] px-4 py-12 text-[#2D182E]">
+      <div className="w-full max-w-md rounded-2xl border border-[#E6DFE5] bg-white p-6 shadow-sm sm:p-8">
         <div className="flex items-center gap-3">
           <img
             src="/images/logo/sugar-is-monster-icon-o.svg"
             alt=""
             aria-hidden="true"
-            className="h-12 w-12"
+            className="h-11 w-11"
           />
           <div>
-            <h1 className="font-display text-2xl font-bold text-canvas-cream">
+            <h1 className="font-display text-2xl font-bold text-[#2D182E]">
               Masuk Mission Control
             </h1>
-            <p className="text-xs font-medium text-sugar-cream/80">
+            <p className="text-xs text-[#6A5A6C]">
               Area internal pemilik Sugar Is Monster
             </p>
           </div>
         </div>
 
         {supabaseEnabled && passcodeEnabled && (
-          <div className="mt-5 grid grid-cols-2 gap-2 rounded-xl bg-plum-ink p-1">
+          <div className="mt-5 grid grid-cols-2 gap-1.5 rounded-xl bg-[#FAF8F6] p-1 border border-[#E6DFE5]">
             <button
               type="button"
               onClick={() => setMode("supabase")}
-              className={`cursor-pointer rounded-lg py-2 text-xs font-bold ${
-                mode === "supabase" ? "bg-mint-glow text-plum-ink" : "text-sugar-cream"
+              className={`cursor-pointer rounded-lg py-2 text-xs font-semibold ${
+                mode === "supabase" ? "bg-[#311832] text-white" : "text-[#5B4C5D]"
               }`}
             >
               Akun Supabase
@@ -79,8 +79,8 @@ export function LoginClient({ supabaseEnabled, passcodeEnabled }: LoginClientPro
             <button
               type="button"
               onClick={() => setMode("passcode")}
-              className={`cursor-pointer rounded-lg py-2 text-xs font-bold ${
-                mode === "passcode" ? "bg-mint-glow text-plum-ink" : "text-sugar-cream"
+              className={`cursor-pointer rounded-lg py-2 text-xs font-semibold ${
+                mode === "passcode" ? "bg-[#311832] text-white" : "text-[#5B4C5D]"
               }`}
             >
               Kode Akses Admin
@@ -91,9 +91,9 @@ export function LoginClient({ supabaseEnabled, passcodeEnabled }: LoginClientPro
         {error && (
           <div
             role="alert"
-            className="mt-4 flex items-center gap-2 rounded-xl border border-wrapper-coral bg-wrapper-coral-dark px-3.5 py-2.5 text-xs font-bold text-canvas-cream"
+            className="mt-4 flex items-center gap-2 rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2.5 text-xs font-semibold text-rose-800"
           >
-            <WarningCircle size={18} weight="bold" aria-hidden="true" />
+            <WarningCircle size={17} weight="bold" aria-hidden="true" className="text-rose-600" />
             <span>{error}</span>
           </div>
         )}
@@ -101,7 +101,7 @@ export function LoginClient({ supabaseEnabled, passcodeEnabled }: LoginClientPro
         <form onSubmit={handleSubmit} className="mt-5 space-y-4">
           {mode === "supabase" ? (
             <>
-              <label className="block text-xs font-bold text-sugar-cream">
+              <label className="block text-xs font-semibold text-[#4A3B4C]">
                 <span>Email Admin</span>
                 <input
                   type="email"
@@ -109,11 +109,11 @@ export function LoginClient({ supabaseEnabled, passcodeEnabled }: LoginClientPro
                   autoComplete="username"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="mt-1.5 w-full rounded-xl border-2 border-monster-plum bg-plum-ink px-3.5 py-2.5 text-sm text-canvas-cream placeholder:text-sugar-cream/40"
+                  className="mt-1.5 w-full rounded-xl border border-[#DDD4DC] bg-[#FAF8F6] px-3.5 py-2.5 text-sm text-[#2D182E] placeholder:text-[#9A8B9C]"
                   placeholder="admin@sugarismonster.my.id"
                 />
               </label>
-              <label className="block text-xs font-bold text-sugar-cream">
+              <label className="block text-xs font-semibold text-[#4A3B4C]">
                 <span>Kata Sandi</span>
                 <input
                   type="password"
@@ -121,12 +121,12 @@ export function LoginClient({ supabaseEnabled, passcodeEnabled }: LoginClientPro
                   autoComplete="current-password"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="mt-1.5 w-full rounded-xl border-2 border-monster-plum bg-plum-ink px-3.5 py-2.5 text-sm text-canvas-cream"
+                  className="mt-1.5 w-full rounded-xl border border-[#DDD4DC] bg-[#FAF8F6] px-3.5 py-2.5 text-sm text-[#2D182E]"
                 />
               </label>
             </>
           ) : (
-            <label className="block text-xs font-bold text-sugar-cream">
+            <label className="block text-xs font-semibold text-[#4A3B4C]">
               <span>Kode Akses Pemilik</span>
               <input
                 type="password"
@@ -134,7 +134,7 @@ export function LoginClient({ supabaseEnabled, passcodeEnabled }: LoginClientPro
                 autoComplete="current-password"
                 value={passcode}
                 onChange={(e) => setPasscode(e.target.value)}
-                className="mt-1.5 w-full rounded-xl border-2 border-monster-plum bg-plum-ink px-3.5 py-2.5 text-sm text-canvas-cream"
+                className="mt-1.5 w-full rounded-xl border border-[#DDD4DC] bg-[#FAF8F6] px-3.5 py-2.5 text-sm text-[#2D182E]"
                 placeholder="Masukkan DASHBOARD_ADMIN_PASSCODE"
               />
             </label>
@@ -143,9 +143,9 @@ export function LoginClient({ supabaseEnabled, passcodeEnabled }: LoginClientPro
           <button
             type="submit"
             disabled={loading}
-            className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl border-2 border-canvas-cream bg-mint-glow px-4 py-3 font-display text-base font-bold text-plum-ink disabled:opacity-60"
+            className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#311832] px-4 py-3 font-display text-base font-bold text-white hover:bg-[#4B264D] disabled:opacity-60"
           >
-            <LockKey size={20} weight="bold" aria-hidden="true" />
+            <LockKey size={19} weight="bold" aria-hidden="true" />
             <span>{loading ? "Memverifikasi…" : "Buka Mission Control"}</span>
           </button>
         </form>
