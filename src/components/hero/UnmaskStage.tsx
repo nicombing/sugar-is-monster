@@ -6,6 +6,7 @@ import { MagnifyingGlass, Eye, EyeSlash, Sparkle, Warning, ArrowRight } from "@p
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { SUGAR_MONSTERS } from "@/data/monsters";
+import { trackWebEvent } from "@/lib/mission-control/track-client";
 
 gsap.registerPlugin(useGSAP);
 
@@ -185,7 +186,17 @@ export function UnmaskStage() {
       <div className="mt-4 flex flex-col gap-2.5 sm:flex-row">
         <button
           type="button"
-          onClick={() => setUnmasked((prev) => !prev)}
+          onClick={() => {
+            const next = !unmasked;
+            setUnmasked(next);
+            if (next) {
+              trackWebEvent({
+                event_name: "hero_unmask",
+                monster_slug: monster.slug,
+                meta: { monsterName: monster.monsterName },
+              });
+            }
+          }}
           aria-pressed={unmasked}
           className={`sim-tactile-sm flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-2xl border-[3px] px-4 py-3 font-display text-base font-bold ${
             unmasked

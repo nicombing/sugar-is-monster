@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { PageViewTracker } from "@/components/telemetry/PageViewTracker";
 import { BRAND_META } from "@/data/guidelines";
 
 const fredoka = localFont({
@@ -20,7 +21,7 @@ const plusJakartaSans = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sugarismonster.id"),
+  metadataBase: new URL("https://sugarismonster.my.id"),
   title: {
     default: `${BRAND_META.name} — ${BRAND_META.tagline}`,
     template: `%s | ${BRAND_META.name}`,
@@ -74,6 +75,7 @@ export default function RootLayout({
         >
           Langsung ke konten utama
         </a>
+        <PageViewTracker />
         <Navbar />
         <main id="konten-utama" className="flex-1">
           {children}

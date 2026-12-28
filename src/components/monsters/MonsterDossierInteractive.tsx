@@ -200,7 +200,11 @@ export function MonsterDossierInteractive({ monster }: MonsterDossierInteractive
           </div>
 
           <div className="mt-5">
-            <WhatsAppShareButton message={shareMessage} label={`Bagikan Fakta ${monster.monsterName}`} />
+            <WhatsAppShareButton
+              message={shareMessage}
+              monsterSlug={monster.slug}
+              label={`Bagikan Fakta ${monster.monsterName}`}
+            />
           </div>
         </div>
 

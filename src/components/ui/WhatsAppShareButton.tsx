@@ -2,16 +2,19 @@
 
 import { useState } from "react";
 import { ShareNetwork, Check } from "@phosphor-icons/react";
+import { trackWebEvent } from "@/lib/mission-control/track-client";
 
 interface WhatsAppShareButtonProps {
   message: string;
   label?: string;
+  monsterSlug?: string | null;
   className?: string;
 }
 
 export function WhatsAppShareButton({
   message,
   label = "Bagikan ke WhatsApp Orang Tua",
+  monsterSlug = null,
   className = "",
 }: WhatsAppShareButtonProps) {
   const [copied, setCopied] = useState(false);
@@ -22,6 +25,11 @@ export function WhatsAppShareButton({
     try {
       await navigator.clipboard.writeText(message);
       setCopied(true);
+      trackWebEvent({
+        event_name: "whatsapp_share",
+        monster_slug: monsterSlug,
+        meta: { method: "copy" },
+      });
       setTimeout(() => setCopied(false), 2500);
     } catch {
       // Clipboard unavailable; link still opens WhatsApp
@@ -34,6 +42,13 @@ export function WhatsAppShareButton({
         href={shareUrl}
         target="_blank"
         rel="noopener noreferrer"
+        onClick={() =>
+          trackWebEvent({
+            event_name: "whatsapp_share",
+            monster_slug: monsterSlug,
+            meta: { method: "whatsapp_link" },
+          })
+        }
         className="sim-tactile-sm inline-flex items-center gap-2 rounded-2xl border-[3px] border-plum-ink bg-mint-glow px-4 py-2.5 font-display text-sm font-bold text-plum-ink shadow-[0_4px_0_#311832]"
       >
         <ShareNetwork size={18} weight="bold" aria-hidden="true" />

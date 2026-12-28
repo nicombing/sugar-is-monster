@@ -17,6 +17,7 @@ import {
 import { SUGAR_MONSTERS, type SweetnessLevel } from "@/data/monsters";
 import { NutritionDisclaimer } from "@/components/ui/NutritionDisclaimer";
 import { WhatsAppShareButton } from "@/components/ui/WhatsAppShareButton";
+import { trackWebEvent } from "@/lib/mission-control/track-client";
 
 const SWEETNESS_OPTIONS: { id: SweetnessLevel; label: string; sub: string }[] = [
   { id: "normal", label: "Manis Normal", sub: "Mode Monster" },
@@ -139,7 +140,14 @@ export function SugarVisualizer() {
                         type="button"
                         role="radio"
                         aria-checked={active}
-                        onClick={() => setSelectedMonsterSlug(item.slug)}
+                        onClick={() => {
+                          setSelectedMonsterSlug(item.slug);
+                          trackWebEvent({
+                            event_name: "cek_gula_run",
+                            monster_slug: item.slug,
+                            meta: { age: selectedAgeId, sweetness },
+                          });
+                        }}
                         className={`sim-tactile-sm flex cursor-pointer items-center gap-2.5 rounded-2xl border-[3px] p-2.5 text-left ${
                           active
                             ? "border-plum-ink bg-caramel-drip text-plum-ink shadow-[0_4px_0_#311832]"
@@ -186,7 +194,14 @@ export function SugarVisualizer() {
                         type="button"
                         role="radio"
                         aria-checked={active}
-                        onClick={() => setSweetness(opt.id)}
+                        onClick={() => {
+                          setSweetness(opt.id);
+                          trackWebEvent({
+                            event_name: "cek_gula_run",
+                            monster_slug: monster.slug,
+                            meta: { age: selectedAgeId, sweetness: opt.id },
+                          });
+                        }}
                         className={`sim-tactile-sm cursor-pointer rounded-2xl border-[3px] px-3 py-2.5 text-left ${
                           active
                             ? `border-plum-ink shadow-[0_4px_0_#311832] ${activeBg}`
@@ -433,7 +448,7 @@ export function SugarVisualizer() {
 
               {/* Share & Mandatory Disclaimer */}
               <div className="mt-5 space-y-3 border-t-2 border-current/15 pt-4">
-                <WhatsAppShareButton message={whatsappMessage} />
+                <WhatsAppShareButton message={whatsappMessage} monsterSlug={monster.slug} />
                 <NutritionDisclaimer dark={isOverLimit && !isSafeSwap} compact />
               </div>
             </div>
