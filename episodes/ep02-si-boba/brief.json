@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "1.0",
+  "episodeId": "ep-02",
+  "slug": "ep02-si-boba",
+  "monsterId": "si-boba",
+  "monsterNumber": "#02",
+  "titleWorking": "Mutiara Berkedip! Rahasia Gula Berlapis Si Boba (Boba Milk Tea)",
+  "status": "LOCKED_FOR_PRODUCTION",
+  "lockedDate": "2026-12-29",
+  "language": "id-ID",
+  "brandLockupLanguage": "en",
+  "format": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "targetDurationSeconds": 55,
+    "platforms": ["youtube-shorts", "tiktok", "instagram-reels"]
+  },
+  "safeZones": {
+    "topClearPx": [0, 180],
+    "rightRailClearPx": { "x": [920, 1080], "y": [950, 1650] },
+    "bottomClearPx": [1520, 1920],
+    "primaryVisualBoxPx": { "x": [80, 900], "y": [220, 1260] },
+    "subtitleZonePx": { "x": [80, 900], "y": [1280, 1480] }
+  },
+  "brandRules": {
+    "monsterOnlyUniverse": true,
+    "zeroHumanCharacters": true,
+    "strictNonTargetingPolicy": true,
+    "zeroRealBrands": true,
+    "zeroParentShaming": true,
+    "wholeFruitFriendly": true
+  },
+  "referenceAssets": {
+    "brandGuidelines": "docs/brand-guidelines.md",
+    "designTokensJson": "assets/design-tokens.json",
+    "designTokensCss": "assets/design-tokens.css",
+    "primaryLogo": "assets/logo/sugar-is-monster-logo.jpg",
+    "darkStickerLogo": "assets/logo/sugar-is-monster-logo-dark.png",
+    "transparentLogo": "assets/logo/sugar-is-monster-logo-transparent.png",
+    "avatarMascotO": "assets/logo/sugar-is-monster-avatar-youtube.png",
+    "transparentIconO": "assets/logo/sugar-is-monster-icon-transparent.png",
+    "characterSheetPrompts": "assets/monsters/si-boba-prompts.md",
+    "existingDisguiseSvg": "assets/monsters/ep02-si-boba-disguise.svg",
+    "existingRevealSvg": "assets/monsters/ep02-si-boba-reveal.svg"
+  },
+  "palette": {
+    "deepPlumInk": "#311832",
+    "monsterPlum": "#6D4467",
+    "canvasCream": "#FEFDF9",
+    "sugarCream": "#FCEBD1",
+    "candyBlush": "#F6B0B0",
+    "wrapperCoral": "#E75B62",
+    "caramelDrip": "#DA934B",
+    "mintGlow": "#7EC499"
+  },
+  "typography": {
+    "displayFont": "Fredoka",
+    "displayFontPath": "src/app/fonts/Fredoka-Variable.woff2",
+    "bodyFont": "Plus Jakarta Sans",
+    "bodyFontPath": "src/app/fonts/PlusJakartaSans-Variable.woff2",
+    "subtitleSpec": {
+      "fontWeight": 700,
+      "sizePx": [64, 76],
+      "fill": "#FEFDF9",
+      "highlightNumbers": "#E75B62",
+      "strokeColor": "#311832",
+      "strokePx": 9,
+      "shadow": "0 6px 0 #311832",
+      "maxWordsPerBeat": 5
+    }
+  },
+  "nutritionFacts": {
+    "genericDrink": "Boba Milk Tea",
+    "servingSize": "±450–600 ml (reguler–large)",
+    "gramsRange": [35, 60],
+    "teaspoonsRange": [9, 15],
+    "conversionNote": "1 sdt ≈ 4 g · 1 sdm ≈ 12,5 g",
+    "kids2To6Limit": { "grams": "19–25 g", "teaspoons": "4–6 sdt", "source": "WHO / gizi anak" },
+    "adultMaxLimit": { "grams": "50 g", "teaspoons": "4 sdm (≈ 12 sdt)", "source": "Kemenkes RI (Permenkes No. 30/2013)" },
+    "sugarLayers": [
+      "Lapisan 1: Sirup pemanis dalam teh susu",
+      "Lapisan 2: Sirup brown sugar & krimer manis di dinding gelas",
+      "Lapisan 3: Mutiara boba kenyal yang direndam cairan gula merah"
+    ],
+    "scaryOutputs": [
+      "Gula & sirup lengket menempel lebih lama di gigi → bakteri mulut ubah jadi asam pengikis enamel (gigi gampang bolong)",
+      "Kalori kosong tanpa serat bikin perut cepat kosong lagi lalu energi mendadak ambruk (Sugar Crash)"
+    ],
+    "smartSwapOrder": "25% sugar, tanpa sirup dinding gelas, porsi kecil—atau bagi berdua, ya!"
+  },
+  "packaging": {
+    "recommendedTitle": "Mutiara Berkedip! Rahasia Gula Berlapis Si Boba 👀",
+    "altTitles": [
+      "1 Gelas Boba Milk Tea = 15 Sendok Gula?! 😱",
+      "Udah Less Sugar Kok Boba Masih Manis? Ini Rahasianya!"
+    ],
+    "thumbnailOverlayText": "GULA BERLAPIS?!",
+    "thumbnailKeyframe": "shot-04",
+    "hashtags": [
+      "#SugarIsMonster",
+      "#BobaMilkTea",
+      "#GulaTersembunyi",
+      "#EdukasiAnak",
+      "#ParentingIndonesia",
+      "#AnimasiEdukasi"
+    ],
+    "pinnedComment": "Ayah/Bunda & Detektif Cilik: Kalau pesan minuman boba, biasanya pilih level gula berapa persen? Tulis di komentar—sekalian kasih usul Monster minuman manis apa lagi yang wajib kita bongkar! 👇",
+    "disclaimer": "Catatan: Konten ini dibuat murni untuk edukasi keluarga mengenai gula tersembunyi dan tidak merujuk pada merek, perusahaan, atau institusi tertentu. Takaran gula tiap minuman dapat berbeda-beda; informasi ini mengacu pada panduan gizi umum dan bukan pengganti saran medis atau ahli gizi."
+  },
+  "beats": [
+    {
+      "id": "beat-01",
+      "shotIds": ["shot-01"],
+      "startSec": 0,
+      "endSec": 3,
+      "act": "Act 1 · Bait",
+      "paletteState": "warm-daylight",
+      "speaker": "Si Boba (Disguise)",
+      "dialogue": "Bloop… pop! Lucu kan mutiaraku? Kenyal, wangi, creamy banget!",
+      "onScreenText": "GULA BERLAPIS?!",
+      "sfx": "Bubbly bloop-pop + thick boba straw slurp + cute sparkle chime"
+    },
+    {
+      "id": "beat-02",
+      "shotIds": ["shot-02", "shot-03"],
+      "startSec": 3,
+      "endSec": 11,
+      "act": "Act 1 · Bait",
+      "paletteState": "warm-daylight",
+      "speaker": "Si Boba (Disguise) & Permen Monster \"O\"",
+      "dialogue": "Warnaku pastel kalem kayak susu biasa kok—nggak mungkin gulaku banyak! | Eits! Kok mutiaramu di bawah kedip-kedip sendiri?!",
+      "onScreenText": "MUTIARANYA KEDIP?!",
+      "sfx": "Cute bubbly harp + eerie tiny blink-blink SFX + quick whoosh"
+    },
+    {
+      "id": "beat-03",
+      "shotIds": ["shot-04", "shot-05"],
+      "startSec": 11,
+      "endSec": 20,
+      "act": "Act 2 · Unmasking",
+      "paletteState": "deep-plum-reveal",
+      "speaker": "Permen Monster \"O\" & Si Boba (Monster)",
+      "dialogue": "Tarik segelnya… POP! | Hehe, ketahuan deh! Aku bukan cuma satu lapis manis—aku punya TIGA lapis gula tersembunyi!",
+      "onScreenText": "MONSTER #02: SI BOBA",
+      "sfx": "Record scratch + seal peel zip + loud POP + mischievous boing brass hit"
+    },
+    {
+      "id": "beat-04",
+      "shotIds": ["shot-06"],
+      "startSec": 20,
+      "endSec": 32,
+      "act": "Act 2 · 3-Layer Teaspoon Avalanche",
+      "paletteState": "deep-plum-reveal",
+      "speaker": "Narator Monster",
+      "dialogue": "Lapis satu dari sirup teh susu, lapis dua sirup dinding gelas, lapis tiga mutiara rendaman gula! Totalnya bisa 35 sampai 60 gram—setara 9 sampai 15 sendok teh gula!",
+      "onScreenText": "3 LAPIS: 9–15 sdt! (±35–60 g)",
+      "sfx": "Three heavy layer-drop thumps + rapid pinball ting-ting-ting counter cascade"
+    },
+    {
+      "id": "beat-05",
+      "shotIds": ["shot-07", "shot-08"],
+      "startSec": 32,
+      "endSec": 43,
+      "act": "Act 2 · Scary Output & Daily Limit",
+      "paletteState": "deep-plum-reveal",
+      "speaker": "Narator Monster",
+      "dialogue": "Manis kenyal di lidah, tapi sirup lengketnya bikin gigi gampang bolong dan kalorinya menumpuk tanpa bikin kenyang lama! Padahal jatah anak 2–6 tahun cuma 4–6 sendok teh sehari—sekali sedot langsung bablas dua kali lipat!",
+      "onScreenText": "LENGKET & BABLAS 2X!",
+      "sfx": "Sticky squelch + cartoon tooth-alarm ding + warm informative marimba"
+    },
+    {
+      "id": "beat-06",
+      "shotIds": ["shot-09"],
+      "startSec": 43,
+      "endSec": 51,
+      "act": "Act 3 · Smart Swap",
+      "paletteState": "mint-fresh",
+      "speaker": "Permen Monster \"O\"",
+      "dialogue": "Tetap boleh sesekali kok—tinggal bilang: '25% sugar, tanpa sirup dinding gelas, porsi kecil, atau bagi berdua!' Dah, Monster!",
+      "onScreenText": "\"25% SUGAR / BAGI BERDUA!\"",
+      "sfx": "Bright DING + crisp sparkle pop + tiny squeaky pearl bounce-away"
+    },
+    {
+      "id": "beat-07",
+      "shotIds": ["shot-10"],
+      "startSec": 51,
+      "endSec": 55,
+      "act": "Outro · Teaser & Brand Sting",
+      "paletteState": "deep-plum-outro",
+      "speaker": "Bayangan Si Aren & Brand VO",
+      "dialogue": "Tenang… aku kan pakai gula aren alami~ | Eh, alami berarti bebas?! Sugar Is Monster — Bongkar gulanya, lindungi cerianya!",
+      "onScreenText": "EP 03: SI AREN?!",
+      "sfx": "Sneaky caramel drip + curious chime + candy-crunch brand sting"
+    }
+  ],
+  "productionOutputs": {
+    "baseDir": "episodes/ep02-si-boba/outputs",
+    "requiredFiles": [
+      "sheets/ep02-si-boba-disguise.png",
+      "sheets/ep02-si-boba-reveal.png",
+      "keyframes/shot-01.png",
+      "keyframes/shot-04-thumbnail.png",
+      "keyframes/shot-05.png",
+      "keyframes/shot-06.png",
+      "keyframes/shot-07.png",
+      "keyframes/shot-09.png",
+      "keyframes/shot-10.png",
+      "audio/ep02-master-mix.wav",
+      "video/ep02-si-boba-9x16.mp4",
+      "video/ep02-thumbnail.png",
+      "carousel/slide-01.png",
+      "carousel/slide-02.png",
+      "carousel/slide-03.png",
+      "carousel/slide-04.png",
+      "carousel/slide-05.png",
+      "carousel/slide-06.png"
+    ]
+  }
+}

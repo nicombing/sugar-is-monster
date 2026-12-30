@@ -10,7 +10,7 @@
 | Episode | Folder | Status | Deliverables Locked | Target Output Folder (for Production) |
 | :---: | --- | :---: | --- | --- |
 | **EP 01** | [`ep01-si-jumbo/`](./ep01-si-jumbo/) | **`READY_TO_PUBLISH`** | `brief.json`, `script-and-storyboard.md`, `carousel-6-slide.md` | `episodes/ep01-si-jumbo/outputs/` |
-| **EP 02** | `ep02-si-boba/` | `PLANNED` | Teased in Ep 01; research in [`docs/content-research.md`](../docs/content-research.md) | — |
+| **EP 02** | [`ep02-si-boba/`](./ep02-si-boba/) | **`IN_PRODUCTION`** | `brief.json`, `script-and-storyboard.md`, `carousel-6-slide.md` | `episodes/ep02-si-boba/outputs/` |
 | **EP 03** | `ep03-si-aren/` | `PLANNED` | Research in [`docs/content-research.md`](../docs/content-research.md) | — |
 | **EP 04** | `ep04-si-krim/` | `PLANNED` | Research in [`docs/content-research.md`](../docs/content-research.md) | — |
 
@@ -62,10 +62,18 @@ Before generating ANY image, voice clip, caption, or video frame, Production MUS
 
 ---
 
-## 4. Quick Kickoff Prompt for Conversation `5) Production`
+## 4. Quick Kickoff Prompts for Conversation `5) Production`
 
-Copy and paste this into your new **Production** conversation to start immediately:
+Copy and paste the prompt for the next locked episode into your **Production** conversation:
 
+### EP 02 — Si Boba (`LOCKED_FOR_PRODUCTION`)
+```text
+5) Production — Produce EP 02 (Si Boba).
+Read episodes/README.md, episodes/ep02-si-boba/brief.json, episodes/ep02-si-boba/script-and-storyboard.md, episodes/ep02-si-boba/carousel-6-slide.md, and assets/monsters/si-boba-prompts.md first.
+Save all generated assets under episodes/ep02-si-boba/outputs/ following the folder contract and brand guardrails.
+```
+
+### EP 01 — Si Jumbo (`READY_TO_PUBLISH`)
 ```text
 5) Production — Produce EP 01 (Si Jumbo).
 Read episodes/README.md, episodes/ep01-si-jumbo/brief.json, episodes/ep01-si-jumbo/script-and-storyboard.md, and assets/monsters/si-jumbo-prompts.md first.
