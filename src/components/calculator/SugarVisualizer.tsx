@@ -128,9 +128,14 @@ export function SugarVisualizer() {
 
               {/* Step 2: Drink Monster */}
               <div>
-                <p className="font-display text-sm font-bold uppercase tracking-wide text-monster-plum">
-                  2. Pilih minuman jajanan
-                </p>
+                <div className="flex items-center justify-between gap-2">
+                  <p className="font-display text-sm font-bold uppercase tracking-wide text-monster-plum">
+                    2. Pilih minuman jajanan &amp; kemasan
+                  </p>
+                  <span className="text-[11px] font-bold text-[#6A5A6C]">
+                    {SUGAR_MONSTERS.length} pilihan
+                  </span>
+                </div>
                 <div className="mt-2.5 grid grid-cols-2 gap-2" role="radiogroup" aria-label="Pilih jenis minuman">
                   {SUGAR_MONSTERS.map((item) => {
                     const active = item.slug === monster.slug;
@@ -148,7 +153,7 @@ export function SugarVisualizer() {
                             sweetness,
                           });
                         }}
-                        className={`flex cursor-pointer items-center gap-2.5 rounded-xl border-2 p-2.5 text-left transition ${
+                        className={`flex cursor-pointer items-center gap-2 rounded-xl border-2 p-2 text-left transition ${
                           active
                             ? "border-plum-ink bg-[#F3EDF2] text-plum-ink"
                             : "border-[#E6DFE5] bg-white text-plum-ink hover:border-[#B8A8B9]"
@@ -158,13 +163,13 @@ export function SugarVisualizer() {
                           src={active && !isSafeSwap ? item.revealImage : item.disguiseImage}
                           alt=""
                           aria-hidden="true"
-                          className="h-11 w-11 shrink-0 rounded-xl border-2 border-plum-ink object-cover"
+                          className="h-9 w-9 shrink-0 rounded-lg border border-plum-ink/40 object-cover"
                         />
                         <div className="min-w-0">
-                          <span className="block truncate font-display text-sm font-bold">
+                          <span className="block truncate font-display text-xs font-bold sm:text-sm">
                             {item.monsterName}
                           </span>
-                          <span className="block truncate text-[11px] font-bold opacity-85">
+                          <span className="block truncate text-[11px] font-semibold opacity-80">
                             {item.drinkName}
                           </span>
                         </div>

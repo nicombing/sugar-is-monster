@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Botol Teh — Wajah Asli Monster Gula">
+  <defs>
+    <radialGradient id="bg-botol-r" cx="50%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#6D4467"/>
+      <stop offset="60%" stop-color="#452348"/>
+      <stop offset="100%" stop-color="#311832"/>
+    </radialGradient>
+    <linearGradient id="monster-botol" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8A4B7C"/>
+      <stop offset="52%" stop-color="#63365E"/>
+      <stop offset="100%" stop-color="#421F45"/>
+    </linearGradient>
+    <linearGradient id="amber-ooze" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6C36B"/>
+      <stop offset="100%" stop-color="#DA934B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-botol-r)"/>
+  <circle cx="240" cy="252" r="180" fill="none" stroke="#7EC499" stroke-width="4" stroke-dasharray="14 14" opacity="0.32"/>
+
+  <!-- Flying sugar cubes -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="5" stroke-linejoin="round">
+    <rect x="64" y="136" width="26" height="26" rx="6" transform="rotate(-18 77 149)"/>
+    <rect x="384" y="128" width="24" height="24" rx="6" transform="rotate(20 396 140)"/>
+    <rect x="392" y="298" width="22" height="22" rx="5" transform="rotate(-10 403 309)"/>
+    <rect x="70" y="320" width="24" height="24" rx="5" transform="rotate(14 82 332)"/>
+  </g>
+
+  <!-- Popped flying cap -->
+  <g transform="translate(306 76) rotate(28)">
+    <rect x="-40" y="-18" width="80" height="32" rx="10" fill="#7EC499" stroke="#311832" stroke-width="6"/>
+    <line x1="-18" y1="-10" x2="-18" y2="6" stroke="#311832" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="-10" x2="0" y2="6" stroke="#311832" stroke-width="4" stroke-linecap="round"/>
+    <line x1="18" y1="-10" x2="18" y2="6" stroke="#311832" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Sticky syrup tentacles -->
+  <path d="M150 286 C96 274 82 224 104 202 C118 188 134 208 122 224 C114 234 126 254 152 258" fill="url(#amber-ooze)" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M330 286 C384 274 398 224 376 202 C362 188 346 208 358 224 C366 234 354 254 328 258" fill="url(#amber-ooze)" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Jagged crystal horns bursting out of bottle neck -->
+  <g fill="#7EC499" stroke="#311832" stroke-width="7" stroke-linejoin="round">
+    <path d="M188 154 L154 78 L224 122 Z"/>
+    <path d="M292 154 L318 88 L256 122 Z"/>
+  </g>
+
+  <!-- Monster Bottle Body with sticker rim -->
+  <path d="M196 130 H284 C284 154 334 176 334 220 V388 C334 412 310 424 240 424 C170 424 146 412 146 388 V220 C146 176 196 154 196 130 Z" fill="url(#monster-botol)" stroke="#FEFDF9" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M196 130 H284 C284 154 334 176 334 220 V388 C334 412 310 424 240 424 C170 424 146 412 146 388 V220 C146 176 196 154 196 130 Z" fill="url(#monster-botol)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Dripping amber sugar crown -->
+  <path d="M190 132 H290 C294 154 316 170 326 194 C312 198 308 228 294 228 C280 228 282 198 264 198 C248 198 246 218 232 218 C218 218 216 196 198 196 C182 196 180 226 166 226 C154 226 156 198 150 192 C164 168 186 154 190 132 Z" fill="url(#amber-ooze)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Torn label corners -->
+  <path d="M148 352 L172 340 L162 372 Z" fill="#FEFDF9" stroke="#311832" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M332 348 L308 338 L318 370 Z" fill="#FEFDF9" stroke="#311832" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Glowing mint monster eyes -->
+  <g stroke="#311832" stroke-width="7" stroke-linejoin="round">
+    <path d="M170 256 L228 276 C220 300 186 302 170 280 Z" fill="#7EC499"/>
+    <path d="M310 256 L252 276 C260 300 294 302 310 280 Z" fill="#7EC499"/>
+  </g>
+  <circle cx="202" cy="278" r="9" fill="#311832"/>
+  <circle cx="278" cy="278" r="9" fill="#311832"/>
+  <circle cx="198" cy="274" r="3.5" fill="#FEFDF9"/>
+  <circle cx="274" cy="274" r="3.5" fill="#FEFDF9"/>
+
+  <!-- Jagged sugar-crystal grin -->
+  <path d="M174 326 Q240 310 306 326 Q298 392 240 392 Q182 392 174 326 Z" fill="#311832" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M184 328 L198 352 L214 325 L230 354 L248 324 L264 354 L280 326 L294 350 L300 328 Z" fill="#FEFDF9" stroke="#311832" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M206 382 Q240 362 274 382 Q240 392 206 382 Z" fill="#E75B62"/>
+</svg>

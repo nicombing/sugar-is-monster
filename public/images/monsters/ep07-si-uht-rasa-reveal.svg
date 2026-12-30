@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si UHT Rasa — Wajah Asli Monster Gula">
+  <defs>
+    <radialGradient id="bg-uht-r" cx="50%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#6D4467"/>
+      <stop offset="60%" stop-color="#452348"/>
+      <stop offset="100%" stop-color="#311832"/>
+    </radialGradient>
+    <linearGradient id="monster-uht" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B573C"/>
+      <stop offset="48%" stop-color="#6A3856"/>
+      <stop offset="100%" stop-color="#411E44"/>
+    </linearGradient>
+    <linearGradient id="choco-ooze" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6B0B0"/>
+      <stop offset="100%" stop-color="#DA7A7F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-uht-r)"/>
+  <circle cx="240" cy="252" r="180" fill="none" stroke="#7EC499" stroke-width="4" stroke-dasharray="14 14" opacity="0.32"/>
+
+  <!-- Flying sugar cubes -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="5" stroke-linejoin="round">
+    <rect x="66" y="136" width="26" height="26" rx="6" transform="rotate(-16 79 149)"/>
+    <rect x="382" y="122" width="24" height="24" rx="6" transform="rotate(22 394 134)"/>
+    <rect x="394" y="302" width="22" height="22" rx="5" transform="rotate(-12 405 313)"/>
+    <rect x="68" y="316" width="24" height="24" rx="5" transform="rotate(14 80 328)"/>
+  </g>
+
+  <!-- Snapped crooked straw -->
+  <path d="M276 146 V86 L342 66 L350 88 L300 104 V146 Z" fill="#E75B62" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Spiky carton horns -->
+  <g fill="#7EC499" stroke="#311832" stroke-width="7" stroke-linejoin="round">
+    <path d="M168 156 L136 78 L212 134 Z"/>
+    <path d="M312 156 L344 78 L268 134 Z"/>
+  </g>
+
+  <!-- Sticky syrup tentacles -->
+  <path d="M144 286 C90 272 76 222 98 200 C112 186 128 206 116 222 C108 232 120 252 146 256" fill="url(#choco-ooze)" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M336 286 C390 272 404 222 382 200 C368 186 352 206 364 222 C372 232 360 252 334 256" fill="url(#choco-ooze)" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Monster Carton Body with cream sticker outline -->
+  <rect x="144" y="148" width="192" height="270" rx="20" fill="url(#monster-uht)" stroke="#FEFDF9" stroke-width="14" stroke-linejoin="round"/>
+  <rect x="144" y="148" width="192" height="270" rx="20" fill="url(#monster-uht)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Dripping pink-choco syrup crown -->
+  <path d="M142 154 H338 C340 176 330 186 320 186 C308 186 306 218 294 218 C280 218 282 186 264 186 C248 186 246 206 232 206 C218 206 216 184 198 184 C180 184 178 220 164 220 C150 220 144 186 142 154 Z" fill="url(#choco-ooze)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Glowing mint monster eyes -->
+  <g stroke="#311832" stroke-width="7" stroke-linejoin="round">
+    <path d="M168 250 L228 272 C220 296 184 298 168 274 Z" fill="#7EC499"/>
+    <path d="M312 250 L252 272 C260 296 296 298 312 274 Z" fill="#7EC499"/>
+  </g>
+  <circle cx="200" cy="272" r="9" fill="#311832"/>
+  <circle cx="280" cy="272" r="9" fill="#311832"/>
+  <circle cx="196" cy="268" r="3.5" fill="#FEFDF9"/>
+  <circle cx="276" cy="268" r="3.5" fill="#FEFDF9"/>
+
+  <!-- Jagged sugar-crystal grin -->
+  <path d="M170 322 Q240 304 310 322 Q302 390 240 390 Q178 390 170 322 Z" fill="#311832" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M180 324 L196 350 L212 321 L230 352 L248 320 L266 352 L284 322 L298 348 L304 324 Z" fill="#FEFDF9" stroke="#311832" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M204 380 Q240 358 276 380 Q240 390 204 380 Z" fill="#E75B62"/>
+</svg>

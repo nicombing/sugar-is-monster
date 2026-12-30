@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Kaleng Kental — Wajah Asli Monster Gula">
+  <defs>
+    <radialGradient id="bg-kaleng-r" cx="50%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#6D4467"/>
+      <stop offset="60%" stop-color="#452348"/>
+      <stop offset="100%" stop-color="#311832"/>
+    </radialGradient>
+    <linearGradient id="monster-kaleng" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B4E7C"/>
+      <stop offset="50%" stop-color="#693863"/>
+      <stop offset="100%" stop-color="#411D44"/>
+    </linearGradient>
+    <linearGradient id="skm-ooze" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7E2"/>
+      <stop offset="100%" stop-color="#F6C36B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-kaleng-r)"/>
+  <circle cx="240" cy="252" r="182" fill="none" stroke="#7EC499" stroke-width="4" stroke-dasharray="14 14" opacity="0.32"/>
+
+  <!-- Flying sugar cubes -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="5" stroke-linejoin="round">
+    <rect x="64" y="132" width="26" height="26" rx="6" transform="rotate(-18 77 145)"/>
+    <rect x="384" y="120" width="24" height="24" rx="6" transform="rotate(20 396 132)"/>
+    <rect x="394" y="302" width="22" height="22" rx="5" transform="rotate(-10 405 313)"/>
+    <rect x="68" y="318" width="24" height="24" rx="5" transform="rotate(14 80 330)"/>
+  </g>
+
+  <!-- Peeled curly tin lid flipped up at back -->
+  <path d="M150 154 C146 92 206 58 272 78 C312 90 326 124 316 154 Z" fill="#EAE4EC" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M180 128 C196 96 236 86 270 98" fill="none" stroke="#311832" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Sticky condensed-sugar tentacles -->
+  <path d="M134 286 C82 272 68 220 92 198 C106 184 124 204 110 220 C102 230 114 252 140 256" fill="url(#skm-ooze)" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M346 286 C398 272 412 220 388 198 C374 184 356 204 370 220 C378 230 366 252 340 256" fill="url(#skm-ooze)" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Oversized dripping spoon in right tentacle -->
+  <g transform="translate(364 156) rotate(24)">
+    <rect x="-6" y="28" width="12" height="62" rx="6" fill="#FCEBD1" stroke="#311832" stroke-width="5"/>
+    <ellipse cx="0" cy="14" rx="22" ry="15" fill="#FFF7E2" stroke="#311832" stroke-width="5"/>
+    <path d="M-16 10 Q0 -12 16 10 Z" fill="#F6C36B" stroke="#311832" stroke-width="4"/>
+  </g>
+
+  <!-- Monster Tin Body with cream sticker rim -->
+  <path d="M134 166 H346 V390 C346 412 300 426 240 426 C180 426 134 412 134 390 Z" fill="url(#monster-kaleng)" stroke="#FEFDF9" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M134 166 H346 V390 C346 412 300 426 240 426 C180 426 134 412 134 390 Z" fill="url(#monster-kaleng)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Thick gooey condensed sugar crown overflowing rim -->
+  <path d="M126 168 C128 140 176 124 240 124 C304 124 352 140 354 168 C354 190 342 198 330 198 C318 198 318 234 304 234 C290 234 290 198 272 198 C256 198 254 222 240 222 C226 222 224 198 206 198 C188 198 186 236 172 236 C158 236 158 198 144 198 C132 198 126 188 126 168 Z" fill="url(#skm-ooze)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Glowing mint monster eyes -->
+  <g stroke="#311832" stroke-width="7" stroke-linejoin="round">
+    <path d="M168 258 L228 278 C220 302 184 304 168 282 Z" fill="#7EC499"/>
+    <path d="M312 258 L252 278 C260 302 296 304 312 282 Z" fill="#7EC499"/>
+  </g>
+  <circle cx="200" cy="280" r="9" fill="#311832"/>
+  <circle cx="280" cy="280" r="9" fill="#311832"/>
+  <circle cx="196" cy="276" r="3.5" fill="#FEFDF9"/>
+  <circle cx="276" cy="276" r="3.5" fill="#FEFDF9"/>
+
+  <!-- Jagged sugar-crystal grin -->
+  <path d="M168 328 Q240 310 312 328 Q304 396 240 396 Q176 396 168 328 Z" fill="#311832" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M178 330 L194 356 L210 327 L228 358 L246 326 L264 358 L282 328 L298 354 L306 330 Z" fill="#FEFDF9" stroke="#311832" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M204 386 Q240 364 276 386 Q240 396 204 386 Z" fill="#E75B62"/>
+</svg>

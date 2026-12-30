@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Sachet — Wajah Menyamar (Minuman Serbuk Sachet Instan)">
+  <defs>
+    <radialGradient id="bg-sachet-d" cx="50%" cy="50%" r="56%">
+      <stop offset="0%" stop-color="#FEFDF9"/>
+      <stop offset="68%" stop-color="#FCEBD1"/>
+      <stop offset="100%" stop-color="#F7D7BE"/>
+    </radialGradient>
+    <linearGradient id="sachet-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8A85A"/>
+      <stop offset="52%" stop-color="#EF7B52"/>
+      <stop offset="100%" stop-color="#D9534F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-sachet-d)"/>
+
+  <!-- Sparkles -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M88 124 l7 16 l16 7 l-16 7 l-7 16 l-7 -16 l-16 -7 l16 -7 z"/>
+    <path d="M394 146 l6 13 l13 6 l-13 6 l-6 13 l-6 -13 l-13 -6 l13 -6 z"/>
+    <circle cx="390" cy="300" r="8" fill="#F6C36B"/>
+    <circle cx="92" cy="312" r="7" fill="#7EC499"/>
+  </g>
+
+  <!-- Ground shadow -->
+  <ellipse cx="240" cy="426" rx="116" ry="16" fill="#311832" opacity="0.16"/>
+
+  <!-- Cute waving arms -->
+  <path d="M134 274 C92 268 78 246 72 222 C68 206 88 200 96 216 C100 226 106 238 126 244" fill="#F8A85A" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M346 274 C382 280 400 300 398 324 C396 340 376 340 374 324 C372 310 364 300 344 298" fill="#EF7B52" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Crimped Sachet Packet Silhouette -->
+  <path d="M124 94 L144 106 L164 94 L184 106 L204 94 L224 106 L240 94 L256 106 L276 94 L296 106 L316 94 L336 106 L356 94 L356 124 C350 162 350 318 356 364 L356 394 L336 382 L316 394 L296 382 L276 394 L256 382 L240 394 L224 382 L204 394 L184 382 L164 394 L144 382 L124 394 L124 364 C130 318 130 162 124 124 Z" fill="url(#sachet-body)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Top & bottom crimp ridges -->
+  <line x1="130" y1="126" x2="350" y2="126" stroke="#311832" stroke-width="5" stroke-dasharray="10 8"/>
+  <line x1="130" y1="362" x2="350" y2="362" stroke="#311832" stroke-width="5" stroke-dasharray="10 8"/>
+
+  <!-- Playful citrus splash emblem on packet -->
+  <circle cx="240" cy="248" r="88" fill="#FEFDF9" stroke="#311832" stroke-width="6"/>
+  <path d="M180 186 Q240 162 300 186" fill="none" stroke="#F6C36B" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Glossy sheen -->
+  <path d="M148 152 V326" stroke="#FEFDF9" stroke-width="8" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Kawaii face inside emblem -->
+  <ellipse cx="186" cy="276" rx="16" ry="9.5" fill="#F6B0B0" opacity="0.9"/>
+  <ellipse cx="294" cy="276" rx="16" ry="9.5" fill="#F6B0B0" opacity="0.9"/>
+
+  <circle cx="204" cy="246" r="21" fill="#311832"/>
+  <circle cx="197" cy="239" r="7.5" fill="#FEFDF9"/>
+  <circle cx="212" cy="253" r="3.5" fill="#FEFDF9"/>
+
+  <circle cx="276" cy="246" r="21" fill="#311832"/>
+  <circle cx="269" cy="239" r="7.5" fill="#FEFDF9"/>
+  <circle cx="284" cy="253" r="3.5" fill="#FEFDF9"/>
+
+  <path d="M224 268 Q240 274 256 268 Q254 294 240 294 Q226 294 224 268 Z" fill="#311832" stroke="#311832" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M230 282 Q240 291 250 282 Q240 277 230 282 Z" fill="#E75B62"/>
+</svg>

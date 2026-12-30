@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Kaleng Kental — Wajah Menyamar (Susu Kental Manis)">
+  <defs>
+    <radialGradient id="bg-kaleng-d" cx="50%" cy="50%" r="56%">
+      <stop offset="0%" stop-color="#FEFDF9"/>
+      <stop offset="68%" stop-color="#FCEBD1"/>
+      <stop offset="100%" stop-color="#F6DFBF"/>
+    </radialGradient>
+    <linearGradient id="kaleng-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF7E6"/>
+      <stop offset="48%" stop-color="#F9DF9F"/>
+      <stop offset="100%" stop-color="#E5B763"/>
+    </linearGradient>
+    <linearGradient id="kaleng-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EAE4EC"/>
+      <stop offset="50%" stop-color="#FEFDF9"/>
+      <stop offset="100%" stop-color="#CFC6D1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-kaleng-d)"/>
+
+  <!-- Sparkles -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M90 132 l7 16 l16 7 l-16 7 l-7 16 l-7 -16 l-16 -7 l16 -7 z"/>
+    <path d="M390 156 l6 13 l13 6 l-13 6 l-6 13 l-6 -13 l-13 -6 l13 -6 z"/>
+    <circle cx="386" cy="300" r="8" fill="#F6C36B"/>
+    <circle cx="96" cy="308" r="7" fill="#F6B0B0"/>
+  </g>
+
+  <!-- Ground shadow -->
+  <ellipse cx="240" cy="424" rx="116" ry="18" fill="#311832" opacity="0.16"/>
+
+  <!-- Cute waving arms -->
+  <path d="M138 294 C96 288 80 266 74 242 C70 226 90 220 98 236 C102 246 108 258 130 264" fill="#F9DF9F" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M342 294 C378 300 396 320 394 344 C392 360 372 360 370 344 C368 330 360 322 340 320" fill="#E5B763" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Tin Can Body -->
+  <path d="M136 164 H344 V386 C344 406 300 420 240 420 C180 420 136 406 136 386 Z" fill="url(#kaleng-gold)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Creamy top ribbon on label -->
+  <path d="M136 226 Q190 206 240 226 Q290 246 344 226 V356 Q290 374 240 356 Q190 338 136 356 Z" fill="#FEFDF9" stroke="#311832" stroke-width="6"/>
+
+  <!-- Silver Metal Top Rim -->
+  <ellipse cx="240" cy="164" rx="108" ry="26" fill="url(#kaleng-rim)" stroke="#311832" stroke-width="7"/>
+  <ellipse cx="240" cy="164" rx="86" ry="16" fill="#FCEBD1" stroke="#311832" stroke-width="5"/>
+
+  <!-- Glossy sheen -->
+  <path d="M158 242 V344" stroke="#F9DF9F" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Kawaii face -->
+  <ellipse cx="184" cy="316" rx="16" ry="9.5" fill="#F6B0B0" opacity="0.9"/>
+  <ellipse cx="296" cy="316" rx="16" ry="9.5" fill="#F6B0B0" opacity="0.9"/>
+
+  <circle cx="204" cy="288" r="21" fill="#311832"/>
+  <circle cx="197" cy="281" r="7.5" fill="#FEFDF9"/>
+  <circle cx="212" cy="295" r="3.5" fill="#FEFDF9"/>
+
+  <circle cx="276" cy="288" r="21" fill="#311832"/>
+  <circle cx="269" cy="281" r="7.5" fill="#FEFDF9"/>
+  <circle cx="284" cy="295" r="3.5" fill="#FEFDF9"/>
+
+  <path d="M224 310 Q240 316 256 310 Q254 334 240 334 Q226 334 224 310 Z" fill="#311832" stroke="#311832" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M230 324 Q240 332 250 324 Q240 319 230 324 Z" fill="#E75B62"/>
+</svg>

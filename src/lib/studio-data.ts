@@ -461,7 +461,9 @@ export function getStudioDashboardData(): StudioDashboardData {
       columns: {
         done: [
           "Live Next.js site deployed at sugarismonster.my.id (Vercel)",
-          "Interactive Hero UnmaskStage, Cek Gula calculator & 4 Monster Dossiers",
+          "Interactive Hero UnmaskStage, Cek Gula calculator & Arc 1 Monster Dossiers (#01–#08)",
+          "EP 01 Si Jumbo production PNG sheets live on website",
+          "Interactive BPOM Nutri-Level A–D calculator on /panduan-orang-tua",
           "Calm low-eye-strain palette refresh + self-hosted Fredoka & Plus Jakarta Sans",
           "Umami Cloud analytics (7fc2d78f...) + custom events live & verified",
           "Internal /studio Project Status & Production Flow Dashboard (noindex)",
@@ -470,8 +472,7 @@ export function getStudioDashboardData(): StudioDashboardData {
           "Preparing YouTube Shorts youtubeId embed slots in src/data/episodes.ts",
         ],
         notBuiltYet: [
-          "BPOM Nutri-Level A–D interactive lookup on /panduan-orang-tua",
-          "Monster Dossier pages for Arc 1–4 expansion (EP 05–28)",
+          "Monster Dossier pages for Arc 2–4 expansion (EP 09–28)",
           "YouTube / IG / TikTok profile bio & UTM campaign rollout",
         ],
       },

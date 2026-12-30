@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Botol Teh — Wajah Menyamar (Teh Kemasan Botol)">
+  <defs>
+    <radialGradient id="bg-botol-d" cx="50%" cy="50%" r="56%">
+      <stop offset="0%" stop-color="#FEFDF9"/>
+      <stop offset="68%" stop-color="#FCEBD1"/>
+      <stop offset="100%" stop-color="#F5DFC4"/>
+    </radialGradient>
+    <linearGradient id="botol-tea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EBA752"/>
+      <stop offset="55%" stop-color="#C97D33"/>
+      <stop offset="100%" stop-color="#9E571F"/>
+    </linearGradient>
+    <linearGradient id="botol-cap" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8FD4A9"/>
+      <stop offset="55%" stop-color="#7EC499"/>
+      <stop offset="100%" stop-color="#589E73"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-botol-d)"/>
+
+  <!-- Sparkles -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M96 122 l7 16 l16 7 l-16 7 l-7 16 l-7 -16 l-16 -7 l16 -7 z"/>
+    <path d="M388 156 l6 13 l13 6 l-13 6 l-6 13 l-6 -13 l-13 -6 l13 -6 z"/>
+    <circle cx="384" cy="290" r="8" fill="#7EC499"/>
+    <circle cx="102" cy="306" r="7" fill="#F6B0B0"/>
+  </g>
+
+  <!-- Ground shadow -->
+  <ellipse cx="240" cy="426" rx="100" ry="16" fill="#311832" opacity="0.16"/>
+
+  <!-- Cute waving arms -->
+  <path d="M158 292 C116 286 100 264 94 240 C90 222 110 216 118 232 C122 242 128 254 146 262" fill="#EBA752" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M322 292 C358 298 378 316 376 340 C374 356 354 356 352 340 C350 326 342 318 322 316" fill="#EBA752" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Bottle neck & shoulder -->
+  <path d="M204 106 H276 V136 C276 154 326 176 326 218 V384 C326 406 306 420 240 420 C174 420 154 406 154 384 V218 C154 176 204 154 204 136 Z" fill="url(#botol-tea)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Cap -->
+  <rect x="196" y="72" width="88" height="36" rx="12" fill="url(#botol-cap)" stroke="#311832" stroke-width="7"/>
+  <line x1="214" y1="80" x2="214" y2="100" stroke="#311832" stroke-width="4" stroke-linecap="round"/>
+  <line x1="240" y1="80" x2="240" y2="100" stroke="#311832" stroke-width="4" stroke-linecap="round"/>
+  <line x1="266" y1="80" x2="266" y2="100" stroke="#311832" stroke-width="4" stroke-linecap="round"/>
+  <!-- Neck ring -->
+  <rect x="198" y="108" width="84" height="12" rx="6" fill="#FEFDF9" stroke="#311832" stroke-width="5"/>
+
+  <!-- Cute Cream Label Band -->
+  <rect x="154" y="232" width="172" height="132" fill="#FEFDF9" stroke="#311832" stroke-width="7"/>
+  <!-- Leaf emblem on top of label -->
+  <path d="M240 244 C252 244 260 250 262 258 C252 260 242 258 240 244 Z" fill="#7EC499" stroke="#311832" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M240 244 C228 244 220 250 218 258 C228 260 238 258 240 244 Z" fill="#7EC499" stroke="#311832" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Glossy highlights -->
+  <path d="M174 206 C176 184 192 168 206 160" fill="none" stroke="#FEFDF9" stroke-width="8" stroke-linecap="round" opacity="0.65"/>
+  <path d="M172 376 V396" fill="none" stroke="#FEFDF9" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Cold droplets -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="4">
+    <path d="M304 194 C304 194 313 206 313 212 A9 9 0 1 1 295 212 C295 206 304 194 304 194 Z"/>
+  </g>
+
+  <!-- Kawaii face on label -->
+  <ellipse cx="186" cy="322" rx="16" ry="9.5" fill="#F6B0B0" opacity="0.9"/>
+  <ellipse cx="294" cy="322" rx="16" ry="9.5" fill="#F6B0B0" opacity="0.9"/>
+
+  <circle cx="204" cy="296" r="20" fill="#311832"/>
+  <circle cx="197" cy="289" r="7" fill="#FEFDF9"/>
+  <circle cx="211" cy="303" r="3.5" fill="#FEFDF9"/>
+
+  <circle cx="276" cy="296" r="20" fill="#311832"/>
+  <circle cx="269" cy="289" r="7" fill="#FEFDF9"/>
+  <circle cx="283" cy="303" r="3.5" fill="#FEFDF9"/>
+
+  <path d="M225 316 Q240 322 255 316 Q253 340 240 340 Q227 340 225 316 Z" fill="#311832" stroke="#311832" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M231 330 Q240 338 249 330 Q240 325 231 330 Z" fill="#E75B62"/>
+</svg>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { YoutubeLogo, InstagramLogo, TiktokLogo, ShieldCheck } from "@phosphor-icons/react/dist/ssr";
 import { BRAND_META } from "@/data/guidelines";
+import { SUGAR_MONSTERS } from "@/data/monsters";
 
 export function Footer() {
   return (
@@ -70,7 +71,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/#daftar-monster" className="hover:text-mint-glow hover:underline">
-                  Daftar Monster (4 Minuman)
+                  Daftar Monster ({SUGAR_MONSTERS.length} Minuman)
                 </Link>
               </li>
               <li>
@@ -89,29 +90,19 @@ export function Footer() {
           {/* Monster Quick Links */}
           <div className="md:col-span-4 space-y-3">
             <h2 className="font-display text-base font-bold uppercase tracking-wide text-caramel-drip">
-              Arsip Monster Minuman
+              Arsip Monster Minuman (Arc 1)
             </h2>
-            <ul className="space-y-2.5 text-sm font-semibold text-canvas-cream/90">
-              <li>
-                <Link href="/monster/es-teh-jumbo" className="hover:text-sugar-cream hover:underline">
-                  #01 Si Jumbo — Es Teh Manis Jumbo
-                </Link>
-              </li>
-              <li>
-                <Link href="/monster/boba-milk-tea" className="hover:text-sugar-cream hover:underline">
-                  #02 Si Boba — Boba Milk Tea
-                </Link>
-              </li>
-              <li>
-                <Link href="/monster/kopi-susu-gula-aren" className="hover:text-sugar-cream hover:underline">
-                  #03 Si Aren — Kopi Susu Gula Aren
-                </Link>
-              </li>
-              <li>
-                <Link href="/monster/es-krim-minuman-kekinian" className="hover:text-sugar-cream hover:underline">
-                  #04 Si Krim — Es Krim &amp; Minuman Kekinian
-                </Link>
-              </li>
+            <ul className="grid grid-cols-1 gap-x-4 gap-y-2 text-sm font-semibold text-canvas-cream/90 sm:grid-cols-2">
+              {SUGAR_MONSTERS.map((monster) => (
+                <li key={monster.slug}>
+                  <Link
+                    href={`/monster/${monster.slug}`}
+                    className="hover:text-sugar-cream hover:underline"
+                  >
+                    {monster.number} {monster.monsterName}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
@@ -132,12 +123,20 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 flex flex-col gap-2 border-t border-monster-plum/70 pt-6 text-xs text-canvas-cream/70 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 flex flex-col gap-3 border-t border-monster-plum/70 pt-6 text-xs text-canvas-cream/70 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {new Date().getFullYear()} {BRAND_META.name} ({BRAND_META.handle}). Semua monster adalah
             karakter fiksi edukatif tanpa merujuk merek minuman tertentu.
           </p>
-          <p className="font-display font-semibold text-sugar-cream">{BRAND_META.hashtag}</p>
+          <div className="flex flex-wrap items-center gap-4">
+            <Link href="/privacy" className="hover:text-mint-glow hover:underline">
+              Privasi
+            </Link>
+            <Link href="/terms" className="hover:text-mint-glow hover:underline">
+              Ketentuan
+            </Link>
+            <span className="font-display font-semibold text-sugar-cream">{BRAND_META.hashtag}</span>
+          </div>
         </div>
       </div>
     </footer>

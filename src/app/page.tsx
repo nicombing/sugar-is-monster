@@ -84,19 +84,19 @@ export default function HomePage() {
       {/* CHAPTER 2: Interactive Cek Gula / Teaspoon Visualizer */}
       <SugarVisualizer />
 
-      {/* CHAPTER 3: Monster Dex (4 Launch Villains Bento Grid) */}
+      {/* CHAPTER 3: Monster Dex (Arc 1 — 8 Villains Bento Grid) */}
       <section id="daftar-monster" aria-labelledby="monster-dex-heading" className="bg-[#FAF8F6] py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-2xl">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E6DFE5] bg-white px-3.5 py-1 font-display text-xs font-bold uppercase tracking-wide text-[#5B4C5D]">
-                Arsip Monster Minuman · Gelombang 1
+                Arsip Monster Minuman · Arc 1 Lengkap (#01–#08)
               </span>
               <h2
                 id="monster-dex-heading"
                 className="mt-3 font-display text-3xl font-bold tracking-tight text-plum-ink sm:text-4xl"
               >
-                Kenali 4 Monster Jajanan Favorit
+                Kenali 8 Monster Jajanan &amp; Kemasan Favorit
               </h2>
               <p className="mt-2 text-base font-medium text-plum-ink/85">
                 Klik tombol <strong className="font-extrabold">Bongkar Wajah Asli!</strong> di tiap kartu

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si Sachet — Wajah Asli Monster Gula">
+  <defs>
+    <radialGradient id="bg-sachet-r" cx="50%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#6D4467"/>
+      <stop offset="60%" stop-color="#452348"/>
+      <stop offset="100%" stop-color="#311832"/>
+    </radialGradient>
+    <linearGradient id="monster-sachet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9A496F"/>
+      <stop offset="50%" stop-color="#6D3762"/>
+      <stop offset="100%" stop-color="#441E46"/>
+    </linearGradient>
+    <linearGradient id="powder-burst" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FEFDF9"/>
+      <stop offset="100%" stop-color="#F6C36B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-sachet-r)"/>
+  <circle cx="240" cy="252" r="182" fill="none" stroke="#7EC499" stroke-width="4" stroke-dasharray="14 14" opacity="0.32"/>
+
+  <!-- Bursting sugar crystal cloud at top -->
+  <path d="M132 162 C126 110 170 84 206 102 C220 72 264 70 282 100 C318 82 362 110 348 162 Z" fill="url(#powder-burst)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Flying sugar crystals -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="5" stroke-linejoin="round">
+    <rect x="64" y="114" width="24" height="24" rx="5" transform="rotate(-22 76 126)"/>
+    <rect x="386" y="106" width="26" height="26" rx="5" transform="rotate(24 399 119)"/>
+    <rect x="228" y="42" width="22" height="22" rx="5" transform="rotate(14 239 53)"/>
+    <rect x="394" y="302" width="22" height="22" rx="5" transform="rotate(-14 405 313)"/>
+    <rect x="66" y="314" width="24" height="24" rx="5" transform="rotate(16 78 326)"/>
+  </g>
+
+  <!-- Sticky coral-syrup tentacles -->
+  <path d="M130 280 C82 268 70 218 92 198 C106 184 122 204 110 220 C102 230 114 248 136 254" fill="#E75B62" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M350 280 C398 268 410 218 388 198 C374 184 358 204 370 220 C378 230 366 248 344 254" fill="#E75B62" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Ripped Sachet Monster Body with cream sticker rim -->
+  <path d="M126 154 L164 176 L202 146 L240 178 L278 146 L316 176 L354 154 L354 398 L334 386 L314 398 L294 386 L274 398 L254 386 L240 398 L226 386 L206 398 L186 386 L166 398 L146 386 L126 398 Z" fill="url(#monster-sachet)" stroke="#FEFDF9" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M126 154 L164 176 L202 146 L240 178 L278 146 L316 176 L354 154 L354 398 L334 386 L314 398 L294 386 L274 398 L254 386 L240 398 L226 386 L206 398 L186 386 L166 398 L146 386 L126 398 Z" fill="url(#monster-sachet)" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Neon coral warning stripes -->
+  <path d="M132 192 H348" stroke="#E75B62" stroke-width="10" stroke-dasharray="22 14" opacity="0.75"/>
+
+  <!-- Glowing mint monster eyes -->
+  <g stroke="#311832" stroke-width="7" stroke-linejoin="round">
+    <path d="M164 238 L226 260 C218 286 180 288 164 264 Z" fill="#7EC499"/>
+    <path d="M316 238 L254 260 C262 286 300 288 316 264 Z" fill="#7EC499"/>
+  </g>
+  <circle cx="198" cy="262" r="9.5" fill="#311832"/>
+  <circle cx="282" cy="262" r="9.5" fill="#311832"/>
+  <circle cx="194" cy="258" r="3.5" fill="#FEFDF9"/>
+  <circle cx="278" cy="258" r="3.5" fill="#FEFDF9"/>
+
+  <!-- Jagged sugar-crystal grin -->
+  <path d="M166 306 Q240 290 314 306 Q306 374 240 374 Q174 374 166 306 Z" fill="#311832" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M176 308 L192 334 L208 305 L226 336 L244 304 L262 336 L280 306 L296 332 L306 308 Z" fill="#FEFDF9" stroke="#311832" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M202 364 Q240 342 278 364 Q240 374 202 364 Z" fill="#E75B62"/>
+</svg>

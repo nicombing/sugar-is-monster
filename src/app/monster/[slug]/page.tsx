@@ -48,10 +48,15 @@ export default async function MonsterDetailPage({ params }: MonsterPageProps) {
   }
 
   const relatedEpisode = SHORT_EPISODES.find((ep) => ep.monsterSlug === monster.slug);
-  const otherMonsters = SUGAR_MONSTERS.filter((item) => item.slug !== monster.slug);
+  const currentIdx = SUGAR_MONSTERS.findIndex((item) => item.slug === monster.slug);
+  const rotatedOthers = [
+    ...SUGAR_MONSTERS.slice(currentIdx + 1),
+    ...SUGAR_MONSTERS.slice(0, currentIdx),
+  ];
+  const otherMonsters = rotatedOthers.slice(0, relatedEpisode ? 3 : 4);
 
   return (
-    <div className="bg-canvas-cream py-10 sm:py-14">
+    <div className="bg-[#FAF8F6] py-10 sm:py-14">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         {/* Breadcrumb / Back Link */}
         <div className="mb-6">
@@ -95,17 +100,26 @@ export default async function MonsterDetailPage({ params }: MonsterPageProps) {
           )}
 
           <div className={relatedEpisode ? "lg:col-span-8" : "lg:col-span-12"}>
-            <h2 className="mb-4 font-display text-2xl font-bold text-plum-ink">
-              Bongkar Monster Minuman Lainnya
-            </h2>
-            <div className="grid gap-4 sm:grid-cols-3">
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+              <h2 className="font-display text-2xl font-bold text-plum-ink">
+                Bongkar Monster Minuman Lainnya
+              </h2>
+              <Link
+                href="/#daftar-monster"
+                className="inline-flex items-center gap-1 text-xs font-bold text-monster-plum hover:underline"
+              >
+                <span>Lihat semua {SUGAR_MONSTERS.length} monster</span>
+                <ArrowRight size={13} weight="bold" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className={`grid gap-4 sm:grid-cols-2 ${relatedEpisode ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
               {otherMonsters.map((item) => (
                 <Link
                   key={item.slug}
                   href={`/monster/${item.slug}`}
-                  className="sim-card-md sim-tactile-sm group flex flex-col overflow-hidden bg-sugar-cream/55"
+                  className="sim-card-md sim-tactile-sm group flex flex-col overflow-hidden bg-white"
                 >
-                  <div className="aspect-square overflow-hidden border-b-[3px] border-plum-ink">
+                  <div className="aspect-square overflow-hidden border-b border-[#E6DFE5]">
                     <img
                       src={item.disguiseImage}
                       alt={item.monsterName}

@@ -22,7 +22,8 @@ export function UnmaskStage() {
   const stageRef = useRef<HTMLDivElement>(null);
   const badgeRef = useRef<HTMLDivElement>(null);
 
-  const monster = SUGAR_MONSTERS[selectedIndex];
+  const heroMonsters = SUGAR_MONSTERS.slice(0, 4);
+  const monster = heroMonsters[selectedIndex] ?? heroMonsters[0];
   const normalSugar = monster.sweetness.normal;
 
   useGSAP(
@@ -229,17 +230,27 @@ export function UnmaskStage() {
         </Link>
       </div>
 
-      {/* Quick Monster Selector Strip */}
+      {/* Quick Monster Selector Strip (Top 4 Flagship Villains) */}
       <div className="mt-4 border-t-2 border-current/15 pt-3.5">
-        <p
-          className={`mb-2 text-xs font-bold ${
-            unmasked ? "text-canvas-cream/80" : "text-plum-ink/75"
-          }`}
-        >
-          Pilih minuman lain untuk dibongkar:
-        </p>
+        <div className="mb-2 flex items-center justify-between gap-2">
+          <p
+            className={`text-xs font-bold ${
+              unmasked ? "text-canvas-cream/80" : "text-plum-ink/75"
+            }`}
+          >
+            Pilih minuman lain untuk dibongkar:
+          </p>
+          <Link
+            href="/#daftar-monster"
+            className={`text-xs font-bold underline underline-offset-2 ${
+              unmasked ? "text-mint-glow" : "text-monster-plum"
+            }`}
+          >
+            Lihat semua {SUGAR_MONSTERS.length} →
+          </Link>
+        </div>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4" role="tablist" aria-label="Pilih monster minuman">
-          {SUGAR_MONSTERS.map((item, idx) => {
+          {heroMonsters.map((item, idx) => {
             const active = idx === selectedIndex;
             return (
               <button

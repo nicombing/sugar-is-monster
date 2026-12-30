@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Si UHT Rasa — Wajah Menyamar (Susu UHT Rasa Cokelat dan Stroberi)">
+  <defs>
+    <radialGradient id="bg-uht-d" cx="50%" cy="50%" r="56%">
+      <stop offset="0%" stop-color="#FEFDF9"/>
+      <stop offset="68%" stop-color="#FCEBD1"/>
+      <stop offset="100%" stop-color="#F6D8D0"/>
+    </radialGradient>
+    <linearGradient id="uht-choco" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B07A57"/>
+      <stop offset="55%" stop-color="#8B573C"/>
+      <stop offset="100%" stop-color="#6B3D29"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bg-uht-d)"/>
+
+  <!-- Sparkles -->
+  <g fill="#FEFDF9" stroke="#311832" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M90 128 l7 16 l16 7 l-16 7 l-7 16 l-7 -16 l-16 -7 l16 -7 z"/>
+    <path d="M390 150 l6 13 l13 6 l-13 6 l-6 13 l-6 -13 l-13 -6 l13 -6 z"/>
+    <circle cx="386" cy="300" r="8" fill="#F6B0B0"/>
+    <circle cx="94" cy="308" r="7" fill="#7EC499"/>
+  </g>
+
+  <!-- Ground shadow -->
+  <ellipse cx="240" cy="426" rx="110" ry="16" fill="#311832" opacity="0.16"/>
+
+  <!-- Cute waving arms -->
+  <path d="M148 286 C106 280 90 258 84 234 C80 218 100 212 108 228 C112 238 118 250 138 256" fill="#FEFDF9" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M332 286 C368 292 386 312 384 336 C382 352 362 352 360 336 C358 322 350 314 332 312" fill="#FEFDF9" stroke="#311832" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Bent Straw -->
+  <path d="M276 154 V96 C276 82 288 76 302 80 L342 94 L334 114 L300 102 V154 Z" fill="#F6B0B0" stroke="#311832" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- UHT Milk Carton Box -->
+  <rect x="148" y="148" width="184" height="266" rx="18" fill="#FEFDF9" stroke="#311832" stroke-width="7"/>
+  <!-- Top flap triangles -->
+  <path d="M148 166 L124 190 L148 196 Z" fill="#F6B0B0" stroke="#311832" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M332 166 L356 190 L332 196 Z" fill="#F6B0B0" stroke="#311832" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Chocolate & strawberry splash waves -->
+  <path d="M148 214 Q194 194 240 214 Q286 234 332 214 V396 C332 406 324 414 314 414 H166 C156 414 148 406 148 396 Z" fill="url(#uht-choco)" stroke="#311832" stroke-width="7"/>
+  <path d="M148 166 C148 156 156 148 166 148 H314 C324 148 332 156 332 166 V196 Q286 212 240 196 Q194 180 148 196 Z" fill="#F6B0B0" stroke="#311832" stroke-width="7"/>
+
+  <!-- Cream badge circle for cute face -->
+  <rect x="166" y="238" width="148" height="132" rx="28" fill="#FEFDF9" stroke="#311832" stroke-width="6"/>
+
+  <!-- Kawaii face -->
+  <ellipse cx="192" cy="322" rx="15" ry="9" fill="#F6B0B0" opacity="0.9"/>
+  <ellipse cx="288" cy="322" rx="15" ry="9" fill="#F6B0B0" opacity="0.9"/>
+
+  <circle cx="208" cy="296" r="19" fill="#311832"/>
+  <circle cx="202" cy="290" r="6.5" fill="#FEFDF9"/>
+  <circle cx="215" cy="303" r="3" fill="#FEFDF9"/>
+
+  <circle cx="272" cy="296" r="19" fill="#311832"/>
+  <circle cx="266" cy="290" r="6.5" fill="#FEFDF9"/>
+  <circle cx="279" cy="303" r="3" fill="#FEFDF9"/>
+
+  <path d="M226 316 Q240 322 254 316 Q252 338 240 338 Q228 338 226 316 Z" fill="#311832" stroke="#311832" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M232 329 Q240 336 248 329 Q240 324 232 329 Z" fill="#E75B62"/>
+</svg>
