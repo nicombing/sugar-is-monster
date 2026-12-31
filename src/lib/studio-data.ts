@@ -118,9 +118,32 @@ export interface WorkstreamRow {
   columns: WorkstreamColumn;
 }
 
+export interface LaunchScheduleItem {
+  id: string;
+  dateLabel: string;
+  dayTag: string;
+  postingTimeWib: string;
+  episodeNumber: number;
+  deliverable: string;
+  formatType: "Short" | "Carousel";
+  platforms: string[];
+  behindTheScenes: string;
+  status: PipelineStage;
+}
+
+export interface WeeklyCadenceSlot {
+  day: string;
+  timeWib: string;
+  deliverable: string;
+  windowNote: string;
+  platforms: string;
+}
+
 export interface StudioDashboardData {
   scannedAt: string;
   pipelineCounts: Record<PipelineStage, number>;
+  launchSchedule: LaunchScheduleItem[];
+  weeklyCadence: WeeklyCadenceSlot[];
   episodes: AutoSyncedEpisode[];
   arcs: RoadmapArc[];
   totalRoadmapEpisodes: number;
@@ -481,9 +504,105 @@ export function getStudioDashboardData(): StudioDashboardData {
 
   const totalRoadmapEpisodes = arcs.reduce((sum, arc) => sum + arc.episodes.length, 0);
 
+  const stageByEpNum = new Map<number, PipelineStage>();
+  for (const ep of episodes) {
+    stageByEpNum.set(ep.episodeNumber, ep.status);
+  }
+  const getStage = (epNum: number): PipelineStage => stageByEpNum.get(epNum) ?? "PLANNED";
+
+  const launchSchedule: LaunchScheduleItem[] = [
+    {
+      id: "launch-ep01-short",
+      dateLabel: "Fri, Jan 1, 2027",
+      dayTag: "Day 1 — Launch!",
+      postingTimeWib: "09:30 or 16:00 WIB",
+      episodeNumber: 1,
+      deliverable: "EP 01 Short (Si Jumbo)",
+      formatType: "Short",
+      platforms: ["YouTube Shorts", "TikTok", "IG Reels"],
+      behindTheScenes: "Launch! Pin the voting comment; let it breathe for 48h.",
+      status: getStage(1),
+    },
+    {
+      id: "launch-ep01-carousel",
+      dateLabel: "Sun, Jan 3, 2027",
+      dayTag: "Day 3",
+      postingTimeWib: "19:30 WIB",
+      episodeNumber: 1,
+      deliverable: "EP 01 6-Slide Carousel (Si Jumbo)",
+      formatType: "Carousel",
+      platforms: ["IG Carousel", "TikTok Photo Mode", "WhatsApp"],
+      behindTheScenes:
+        "Captures saves & family forwards while 5) Production finishes EP 02 (Si Boba).",
+      status: getStage(1),
+    },
+    {
+      id: "launch-ep02-short",
+      dateLabel: "Tue, Jan 5, 2027",
+      dayTag: "Day 5",
+      postingTimeWib: "16:00 WIB",
+      episodeNumber: 2,
+      deliverable: "EP 02 Short (Si Boba)",
+      formatType: "Short",
+      platforms: ["YouTube Shorts", "TikTok", "IG Reels"],
+      behindTheScenes: "Check Ep 01 retention & top comments to tune EP 03 (Si Aren).",
+      status: getStage(2),
+    },
+    {
+      id: "launch-ep02-carousel",
+      dateLabel: "Thu, Jan 7, 2027",
+      dayTag: "Day 7",
+      postingTimeWib: "19:30 WIB",
+      episodeNumber: 2,
+      deliverable: "EP 02 6-Slide Carousel (Si Boba)",
+      formatType: "Carousel",
+      platforms: ["IG Carousel", "TikTok Photo Mode", "WhatsApp"],
+      behindTheScenes: "Lock EP 03 in Content + produce in Production.",
+      status: getStage(2),
+    },
+    {
+      id: "launch-ep03-short",
+      dateLabel: "Sat, Jan 9, 2027",
+      dayTag: "Day 9",
+      postingTimeWib: "09:30 WIB",
+      episodeNumber: 3,
+      deliverable: "EP 03 Short (Si Aren)",
+      formatType: "Short",
+      platforms: ["YouTube Shorts", "TikTok", "IG Reels"],
+      behindTheScenes: "Now tuned using real Ep 01 & Ep 02 performance data!",
+      status: getStage(3),
+    },
+  ];
+
+  const weeklyCadence: WeeklyCadenceSlot[] = [
+    {
+      day: "Tuesday",
+      timeWib: "16:00 WIB",
+      deliverable: "New Monster Short #1",
+      windowNote: "After-school & commute window",
+      platforms: "YouTube Shorts · TikTok · IG Reels",
+    },
+    {
+      day: "Thursday",
+      timeWib: "19:30 WIB",
+      deliverable: "Companion 6-Slide Carousel",
+      windowNote: "Family wind-down & save window",
+      platforms: "IG Carousel · TikTok Photo · WhatsApp",
+    },
+    {
+      day: "Saturday",
+      timeWib: "09:30 WIB",
+      deliverable: "New Monster Short #2",
+      windowNote: "Weekend jajan window (on pace for Feb 8 Ramadan Arc)",
+      platforms: "YouTube Shorts · TikTok · IG Reels",
+    },
+  ];
+
   return {
     scannedAt: new Date().toISOString(),
     pipelineCounts,
+    launchSchedule,
+    weeklyCadence,
     episodes,
     arcs,
     totalRoadmapEpisodes,

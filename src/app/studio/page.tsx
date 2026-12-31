@@ -13,6 +13,7 @@ import {
   BookOpenText,
   Globe,
   FileText,
+  CalendarCheck,
 } from "@phosphor-icons/react/dist/ssr";
 import {
   getStudioDashboardData,
@@ -181,14 +182,135 @@ export default function StudioPage() {
           </div>
         </section>
 
-        {/* SECTION 2: Workstreams Board (Done / Undergoing / Not Built Yet across Brand, Content, Production, Website) */}
+        {/* SECTION 2: Launch Calendar & Posting Schedule (Synced from Content Research) */}
+        <section aria-labelledby="launch-calendar-heading" className="space-y-3.5">
+          <div className="flex flex-wrap items-end justify-between gap-2">
+            <div>
+              <h2
+                id="launch-calendar-heading"
+                className="flex items-center gap-2 font-display text-xl font-bold text-plum-ink sm:text-2xl"
+              >
+                <CalendarCheck size={22} weight="duotone" aria-hidden="true" className="text-wrapper-coral-dark" />
+                <span>2. Jadwal Launch &amp; Posting (Mulai Jum, 1 Jan 2027)</span>
+              </h2>
+              <p className="mt-0.5 text-xs text-[#6A5A6C] sm:text-sm">
+                Kalender tayang awal dari <strong>Content Research</strong> (jeda 48 jam antar Shorts agar algoritma
+                bernafas) dengan status produksi yang tersinkronisasi otomatis.
+              </p>
+            </div>
+            <span className="rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-[11px] font-semibold text-amber-900">
+              YouTube: pilih &ldquo;No, it&apos;s not made for kids&rdquo; agar komentar aktif
+            </span>
+          </div>
+
+          <div className="sim-card overflow-hidden bg-white">
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[820px] border-collapse text-left text-xs sm:text-sm">
+                <thead>
+                  <tr className="border-b border-[#E6DFE5] bg-[#FAF8F6] text-[11px] uppercase tracking-wide text-[#6A5A6C]">
+                    <th scope="col" className="px-4 py-3 font-bold">Date</th>
+                    <th scope="col" className="px-4 py-3 font-bold">Posting Time (WIB)</th>
+                    <th scope="col" className="px-4 py-3 font-bold">What to Post</th>
+                    <th scope="col" className="px-4 py-3 font-bold">Platform</th>
+                    <th scope="col" className="px-4 py-3 font-bold">Status</th>
+                    <th scope="col" className="px-4 py-3 font-bold">What Happens Behind the Scenes</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#F2ECEF]">
+                  {data.launchSchedule.map((item) => (
+                    <tr
+                      key={item.id}
+                      className={
+                        item.dayTag.includes("Launch")
+                          ? "bg-emerald-50/35 hover:bg-emerald-50/55"
+                          : "hover:bg-[#FAF8F6]/80"
+                      }
+                    >
+                      <td className="whitespace-nowrap px-4 py-3.5 align-top">
+                        <p className="font-display font-bold text-plum-ink">{item.dateLabel}</p>
+                        <p className="mt-0.5 text-[11px] font-semibold text-wrapper-coral-dark">
+                          {item.dayTag}
+                        </p>
+                      </td>
+                      <td className="whitespace-nowrap px-4 py-3.5 align-top">
+                        <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#E6DFE5] bg-[#FAF8F6] px-2.5 py-1 font-display text-xs font-bold tabular-nums text-plum-ink">
+                          <Clock size={13} weight="bold" aria-hidden="true" className="text-monster-plum" />
+                          <span>{item.postingTimeWib}</span>
+                        </span>
+                      </td>
+                      <td className="px-4 py-3.5 align-top">
+                        <p className="font-semibold text-plum-ink">{item.deliverable}</p>
+                        <span
+                          className={`mt-1 inline-block rounded-md px-2 py-0.5 text-[10px] font-bold uppercase ${
+                            item.formatType === "Short"
+                              ? "bg-[#F3EDF2] text-plum-ink"
+                              : "bg-amber-50 text-amber-900 border border-amber-200"
+                          }`}
+                        >
+                          {item.formatType}
+                        </span>
+                      </td>
+                      <td className="px-4 py-3.5 align-top">
+                        <div className="flex flex-wrap gap-1">
+                          {item.platforms.map((platform) => (
+                            <span
+                              key={platform}
+                              className="rounded-md border border-[#E6DFE5] bg-white px-2 py-0.5 text-[11px] font-medium text-[#4A3B4C]"
+                            >
+                              {platform}
+                            </span>
+                          ))}
+                        </div>
+                      </td>
+                      <td className="whitespace-nowrap px-4 py-3.5 align-top">
+                        <StageStatusPill status={item.status} />
+                      </td>
+                      <td className="max-w-[260px] px-4 py-3.5 align-top text-xs leading-relaxed text-[#4A3B4C]">
+                        {item.behindTheScenes}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            {/* Ongoing Weekly Rhythm (Week 2+) */}
+            <div className="border-t border-[#E6DFE5] bg-[#FAF8F6] px-5 py-4">
+              <p className="mb-2.5 font-display text-xs font-bold uppercase tracking-wide text-[#5B4C5D]">
+                Ritme Rutin Mingguan (Minggu ke-2 &amp; Seterusnya · 2 Shorts + 1 Carousel / Minggu)
+              </p>
+              <div className="grid gap-3 md:grid-cols-3">
+                {data.weeklyCadence.map((slot) => (
+                  <div
+                    key={slot.day}
+                    className="rounded-xl border border-[#E6DFE5] bg-white px-3.5 py-2.5"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-display text-sm font-bold text-plum-ink">{slot.day}</span>
+                      <span className="rounded-md bg-[#F3EDF2] px-2 py-0.5 font-display text-xs font-bold tabular-nums text-plum-ink">
+                        {slot.timeWib}
+                      </span>
+                    </div>
+                    <p className="mt-1 text-xs font-semibold text-wrapper-coral-dark">
+                      {slot.deliverable}
+                    </p>
+                    <p className="mt-0.5 text-[11px] text-[#5B4C5D]">{slot.windowNote}</p>
+                    <p className="mt-1 text-[10px] font-medium text-[#6A5A6C]">{slot.platforms}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* SECTION 3: Workstreams Board (Done / Undergoing / Not Built Yet across Brand, Content, Production, Website) */}
         <section aria-labelledby="workstreams-heading" className="space-y-3.5">
           <div>
             <h2
               id="workstreams-heading"
               className="font-display text-xl font-bold text-plum-ink sm:text-2xl"
             >
-              2. Papan Status Workstream
+              3. Papan Status Workstream
             </h2>
             <p className="mt-0.5 text-xs text-[#6A5A6C] sm:text-sm">
               Ringkasan progres lintas 4 pilar utama: <strong>Brand</strong>, <strong>Content</strong>,{" "}
@@ -285,7 +407,7 @@ export default function StudioPage() {
                 className="flex items-center gap-2 font-display text-xl font-bold text-plum-ink sm:text-2xl"
               >
                 <FolderOpen size={22} weight="duotone" aria-hidden="true" className="text-wrapper-coral-dark" />
-                <span>3. Auto-Synced Episode Tracker</span>
+                <span>4. Auto-Synced Episode Tracker</span>
               </h2>
               <p className="mt-0.5 text-xs text-[#6A5A6C] sm:text-sm">
                 Membaca langsung setiap <code className="rounded bg-white px-1.5 py-0.5 text-[11px] border border-[#E6DFE5]">{"episodes/*/brief.json"}</code> dan memverifikasi keberadaan file di{" "}
@@ -454,7 +576,7 @@ export default function StudioPage() {
               className="flex items-center gap-2 font-display text-xl font-bold text-plum-ink sm:text-2xl"
             >
               <CalendarBlank size={22} weight="duotone" aria-hidden="true" className="text-[#4B264D]" />
-              <span>4. Roadmap 90 Hari ({data.totalRoadmapEpisodes} Episode · Arc 1–4)</span>
+              <span>5. Roadmap 90 Hari ({data.totalRoadmapEpisodes} Episode · Arc 1–4)</span>
             </h2>
             <p className="mt-0.5 text-xs text-[#6A5A6C] sm:text-sm">
               Diparsing langsung dari{" "}
